@@ -1,0 +1,17 @@
+# Contribute
+* [Getting started](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Getting-started)
+* [How to contribute as a non-coder](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/How-to-contribute-as-a-non-coder)
+* [Set up local environment](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Set-up-local-environment)
+* [Getting help](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Getting-help)
+* [How to's](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/How-to's)
+    * [Building a new parser](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Building-a-new-parser)
+    * [Fixing a broken parser](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Fixing-a-broken-parser)
+    * [Changes to the frontend](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Changes-to-the-frontend)
+    * [Find data sources](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Find-data-sources)
+    * [Verify data sources](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Verify-data-sources)
+    * [Translating electricitymap.org](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Translating-electricitymap.org)
+* [Troubleshooting](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Troubleshooting)
+# Methodology
+* [Data sources](https://github.com/brokenlink.com)
+* [Carbon intensity calculations](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Carbon-intensity-calculations)
+* [Emission factors](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Emission-factors)
