@@ -1,1 +1,1 @@
-wip
+We've made a list of how to's of the most common issues that contributors are working on. You can check them out in the sidebar! If you think one should be added, feel free to create a [new discussion](https://github.com/tmrowco/electricitymap-contrib/discussions) or an issue on Github.

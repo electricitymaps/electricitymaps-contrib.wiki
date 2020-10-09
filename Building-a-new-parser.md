@@ -26,7 +26,7 @@ def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=N
 
 It contains the following objects:
 
-  - `session`: a [python request](http://docs.python-requests.org/en/master/) session that you can re-use to make HTTP requests.
+  - `session`: a [python request](https://2.python-requests.org/en/master/) session that you can re-use to make HTTP requests.
   - `target_datetime`: used to fetch historical data when available.
   - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
 
@@ -58,6 +58,7 @@ For more info, check out the [example parser](https://github.com/tmrowco/electri
    python test_parser.py FR  # defaults to production if no data type is given
    # test a specific datetime (parser needs to be able to fetch past datetimes)
    python test_parser.py DE --target_datetime 2018-01-01T08:00
+   python test_parser.py "CH->FR" exchange # get the exchange data between Switzerland & France
    ```
 
 Many of the tests require API keys of the data or web service providers, and therefore fail with an error message like

@@ -1,0 +1,1 @@
+If you want to update or add production capacities for a region, go to the [zones file](https://github.com/tmrowco/electricitymap-contrib/blob/master/config/zones.json) and make changes to the `capacity` map. Values are in MW. The zones use [ISO 3166-1 codes](https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes) as identifiers.

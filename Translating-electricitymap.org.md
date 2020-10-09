@@ -11,7 +11,7 @@ There are two ways of updating translations. If you are making bigger changes, t
 
 
 # Using the translation helper tool
-_This requires that you have cloned the repository and knows how to use git. See [Getting started](https://github.com/FelixDQ/emap-contrib-wiki-test/wiki/Getting-started) for more information._
+_This requires that you have cloned the repository and knows how to use git. See [Getting started](https://github.com/tmrowco/electricitymap-contrib/wiki/Getting-started) for more information._
 
 We wrote a little tool for this task:  
 ```bash

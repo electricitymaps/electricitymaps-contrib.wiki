@@ -1,0 +1,1 @@
+_Do you have a question or an idea for improvements? Open a new discussion [here](https://github.com/tmrowco/electricitymap-contrib/discussions)_
