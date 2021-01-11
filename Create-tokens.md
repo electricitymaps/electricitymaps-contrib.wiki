@@ -1,9 +1,7 @@
 ## ENTSOE_TOKEN
 
 1. Register on the platform
-
 2. Send an email to transparency@entsoe.eu with “Restful API access” in the subject line. Indicate the email address you entered during registration in the email body. 
-
 3. Once access has been granted, users will find, after logging in, their token under Account Settings on TP.
 
 Full information at https://transparency.entsoe.eu/content/static_content/Static%20content/web%20api/Guide.html
@@ -11,5 +9,12 @@ Full information at https://transparency.entsoe.eu/content/static_content/Static
 ## RESEAUX_ENERGIES_TOKEN
 
 1. Register at https://opendata.reseaux-energies.fr/pages/accueil/
-
 2. Add a key at https://opendata.reseaux-energies.fr/account/api-keys/
+
+
+## ELEXON_TOKEN
+
+1. Register at https://www.elexonportal.co.uk/news/latest?cachebust=kzqna6qyz3
+2. Click on "My Profile" and get your token denoted as "Scripting Key"
+
+Full information at https://www.elexon.co.uk/documents/training-guidance/bsc-guidance-notes/bmrs-api-and-data-push-user-guide-2/
