@@ -27,3 +27,7 @@ https://www.esios.ree.es/en/page/api
 ## PJM_TOKEN
 
 Sign-in at https://apiportal.pjm.com/
+
+## EIA_KEY
+
+https://www.eia.gov/opendata/register.php
