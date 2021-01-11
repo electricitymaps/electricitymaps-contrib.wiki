@@ -30,4 +30,4 @@ Sign-in at https://apiportal.pjm.com/
 
 ## EIA_KEY
 
-https://www.eia.gov/opendata/register.php
+https://github.com/systemcatch/eiapy#setting-up-your-api-key
