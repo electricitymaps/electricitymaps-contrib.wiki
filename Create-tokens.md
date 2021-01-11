@@ -18,3 +18,12 @@ Full information at https://transparency.entsoe.eu/content/static_content/Static
 2. Click on "My Profile" and get your token denoted as "Scripting Key"
 
 Full information at https://www.elexon.co.uk/documents/training-guidance/bsc-guidance-notes/bmrs-api-and-data-push-user-guide-2/
+
+## ESIOS_TOKEN
+
+To use API you must request a personal token by mailing to consultasios@ree.es, due to public current token changes often.
+https://www.esios.ree.es/en/page/api
+
+## PJM_TOKEN
+
+Sign-in at https://apiportal.pjm.com/
