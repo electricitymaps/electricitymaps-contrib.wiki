@@ -11,6 +11,7 @@
     * [Verify data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources)
     * [Translating electricitymap.org](https://github.com/tmrowco/electricitymap-contrib/wiki/Translating-electricitymap.org)
     * [Updating region capacities](https://github.com/tmrowco/electricitymap-contrib/wiki/Update-region-capacities)
+    * [Getting API tokens](https://github.com/tmrowco/electricitymap-contrib/wiki/Create-tokens)
 * [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting)
 # Methodology
 * [Data sources](https://github.com/tmrowco/electricitymap-contrib/blob/master/DATA_SOURCES.md)
