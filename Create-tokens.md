@@ -1,6 +1,6 @@
 ## ENTSOE_TOKEN
 
-1. Register on the platform
+1. Register on the platform: https://transparency.entsoe.eu/dashboard/show
 2. Send an email to transparency@entsoe.eu with “Restful API access” in the subject line. Indicate the email address you entered during registration in the email body. 
 3. Once access has been granted, users will find, after logging in, their token under Account Settings on TP.
 
