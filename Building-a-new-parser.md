@@ -17,6 +17,9 @@ def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=N
           'geothermal': 0.0,
           'unknown': 0.0
       },
+      'capacity': {
+          'hydro': 500
+      },
       'storage': {
           'hydro': -10.0,
       },
@@ -30,8 +33,10 @@ It contains the following objects:
   - `target_datetime`: used to fetch historical data when available.
   - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
 
-The production values should never be negative. Use `None`, or omit the key if a specific production mode is not known.
-Storage values can be both positive (when storing energy) or negative (when the storage is emptied).
+The `production` values (MW) should never be negative. Use `None`, or omit the key if a specific production mode is not known.
+`storage` values can be both positive (when storing energy) or negative (when the storage is emptied).
+`capacity` values represent the installed capacity (MW) for each production mode.
+
 
 The parser can also return an array of objects if multiple time values can be fetched. The backend will automatically update past values properly.
 
