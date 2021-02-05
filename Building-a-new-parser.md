@@ -42,23 +42,24 @@ The parser can also return an array of objects if multiple time values can be fe
 
 Once you're done, add your parser to the [zones.json](https://github.com/tmrowco/electricitymap-contrib/tree/master/config/zones.json) and [exchanges.json](https://github.com/tmrowco/electricitymap-contrib/tree/master/config/exchanges.json) configuration files. Finally update the [real-time sources](https://github.com/tmrowco/electricitymap-contrib/blob/master/DATA_SOURCES.md).
 
-Run all of the parser tests with the following command from the root directory:
+After setting up your local [development environment](./Set-up-local-environment.md), you can run all of the parser tests with the following command from the root directory:
 ```
-python -m unittest discover parsers/test/
+poetry run test
 ```
 
 For more info, check out the [example parser](https://github.com/tmrowco/electricitymap-contrib/tree/master/parsers/example.py) or browse existing [parsers](https://github.com/tmrowco/electricitymap-contrib/tree/master/parsers).
 
 ### Test parsers locally
 
-1. Make sure you have installed the required modules as described in [parsers/requirements.txt](https://github.com/tmrowco/electricitymap-contrib/blob/master/parsers/requirements.txt), and are using python 3.6 (consider using a [virtual environment](https://docs.python.org/3/library/venv.html) for python). To confirm this, run:
-
+1. Set up your local [development environment](./Set-up-local-environment.md)
+2. Ensure dependencies are installed:
    ```
-   pip install -r parsers/requirements.txt
+   poetry install -E parsers
    ```
 2. From the root folder, use the `test_parser.py` command line utility:
 
    ```python
+   poetry shell # activate virtual environment
    python test_parser.py FR price  # get latest price parser for France
    python test_parser.py FR  # defaults to production if no data type is given
    # test a specific datetime (parser needs to be able to fetch past datetimes)
