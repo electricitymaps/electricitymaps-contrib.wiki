@@ -15,6 +15,8 @@ poetry run lint # linting
 poetry run test # run unit tests
 ```
 
+You might need to have `zlib` and `libjpeg` installed on your machine.
+
 ## Running and testing parsers locally
 
 1. Follow the steps mentioned in the section above to setup your Python development environment
