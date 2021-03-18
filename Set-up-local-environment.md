@@ -63,4 +63,4 @@ Notes:
    - These steps only build with the English language (which will be faster as not all languages need to be built). To build all languages, change the `command` of the `web-watch-en` section of docker-compose.yml from `command: npm run watch-en` to `command: npm run watch`.
    - The backend handles the calculation of carbon emissions. The map data displayed comes from a mock server providing dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v3/state).
 
-See [Troubleshooting](Troubleshooting) below for common issues and fixes when building the map locally.
+See [Troubleshooting](Troubleshooting) for common issues and fixes when building the map locally.
