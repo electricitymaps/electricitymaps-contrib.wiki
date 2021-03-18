@@ -1,6 +1,6 @@
 ## Setup Python development environment
 
-1. Ensure you are using Python 3.6
+1. Ensure you are using Python 3.6 or Python 3.7
 
 2. Ensure you have the dependency management tool [Poetry](https://python-poetry.org) installed by this [guide](https://python-poetry.org/docs/#installation). The easiest is to do `pip install poetry`
 
