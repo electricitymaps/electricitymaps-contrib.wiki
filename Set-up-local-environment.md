@@ -38,7 +38,7 @@ Many of the tests require API keys of the data or web service providers, and the
 Exception: No ENTSOE_TOKEN found! Please add it into secrets.env!
 ```
 
-In such cases, please browse the website related to the provider and ask for an API key. Once you get hold of the API key, make it an environment variable. This fixes the error.
+In such cases, please browse the website related to the provider and ask for an API key. Once you get hold of the API key, make it an environment variable (Have a look [here](https://www.twilio.com/blog/2017/01/how-to-set-environment-variables.html) if you don't know how to.). This fixes the error.
 
 ## Running the frontend map
 
