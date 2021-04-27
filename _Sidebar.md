@@ -8,7 +8,7 @@
     * [Fixing a broken parser](https://github.com/tmrowco/electricitymap-contrib/wiki/Fixing-a-broken-parser)
     * [Changes to the frontend](https://github.com/tmrowco/electricitymap-contrib/wiki/Changes-to-the-frontend)
     * [Find data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Find-data-sources)
-    * [Verify data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources)
+    * [Requirements for data](https://github.com/tmrowco/electricitymap-contrib/wiki/Requirements-for-data)
     * [Translating electricitymap.org](https://github.com/tmrowco/electricitymap-contrib/wiki/Translating-electricitymap.org)
     * [Updating region capacities](https://github.com/tmrowco/electricitymap-contrib/wiki/Update-region-capacities)
     * [Getting API tokens](https://github.com/tmrowco/electricitymap-contrib/wiki/Create-tokens)
