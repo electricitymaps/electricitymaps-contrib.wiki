@@ -99,7 +99,33 @@ def fetch_consumption_forecast(zone_key, session=None, target_datetime=None,
 
 ### fetch_generation_forecast
 
+```python
+def fetch_generation_forecast(zone_key, session=None, target_datetime=None,
+                              logger=logging.getLogger(__name__)):
+    return {
+        'zoneKey': zone_key,
+        'datetime': '2017-01-01T00:00:00Z',
+        'value': 0.0,
+        'source': 'mysource.com'
+    }
+```
+
 ### fetch_wind_solar_forecasts
+
+```python
+def fetch_wind_solar_forecasts(zone_key, session=None, target_datetime=None,
+                               logger=logging.getLogger(__name__)):
+    return {
+        'zoneKey': zone_key,
+        'datetime': '2017-01-01T00:00:00Z',
+        'production': {
+            'solar': 0.0,
+            'wind': 0.0,
+        },
+        'source': 'mysource.com'
+    }
+```
+
 
 ## Exchange functions
 ### fetch_exchange
@@ -109,8 +135,9 @@ Return the cross-border flow at the current time, in the following format:
 ```python
 def fetch_exchange(zone_key1, zone_key2, session=None, target_datetime=None,
                    logger=logging.getLogger(__name__)):
+    sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     return {
-            'sortedZoneKeys': key,
+            'sortedZoneKeys': sortedZoneKeys,
             'datetime': '2017-01-01T00:00:00Z',
             'netFlow': 0.0,
             'source': 'mysource.com'
@@ -122,13 +149,17 @@ The `netFlow` value can be positive or negative, dictating the direction of the 
 
 ### fetch_exchange_forecast
 
-{
-'sortedZoneKeys': key,
-'datetime': exchange_date.datetime,
-'netFlow': netFlow if zone_key1[0] == sorted_zone_keys else -1 * netFlow,
-'source': 'entsoe.eu'
-}
-
+```python
+def fetch_exchange_forecast(zone_key1, zone_key2, session=None, target_datetime=None,
+                            logger=logging.getLogger(__name__)):
+    sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
+    return {
+        'sortedZoneKeys': sortedZoneKeys,
+        'datetime': '2017-01-01T00:00:00Z',
+        'netFlow': 0.0,
+        'source': 'mysource.com'
+    }
+```
 
 ## Final steps
 
