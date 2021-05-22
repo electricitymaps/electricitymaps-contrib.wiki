@@ -1,9 +1,58 @@
-A parser is a python3 script that defines the method `fetch_production` and returns the production mix at current time, in this format:
+A parser is a python3 script that defines one or more functions that fetch data for a particular zone and/or exchange. 
+
+A parser should return a dictionary or a list of dictionaries if multiple time values can be fetched. The backend will automatically update past values properly.
+
+Most of the functions contain the following arguments:
+
+  - `session`: a [python request](https://2.python-requests.org/en/master/) session that you can re-use to make HTTP requests.
+  - `target_datetime`: used to fetch historical data when available.
+  - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
+
+
+
+## Zone functions
+### fetch_consumption
+
+Return the consumption at the current time, in the following format:
+
+```python
+def fetch_consumption(zone_key, session=None, logger=None):
+    return {
+        'zoneKey': zone_key,
+        'datetime': '2017-01-01T00:00:00Z',
+        'consumption': 0.0,
+        'source': 'mysource.com'
+    }
+```
+
+The `consumption` values (MW) should never be negative.
+
+### fetch_price
+
+Return the day-ahead price, in the following format:
+
+```python
+def fetch_price(zone_key, session=None, target_datetime=None, logger=None):
+    return {
+        'zoneKey': zone_key,
+        'datetime': '2017-01-01T00:00:00Z',
+        'currency': 'EUR',
+        'price': 0.0,
+        'source': 'mysource.com'
+    }
+```
+
+The `currency` values should be a three letter string representing the currency of the `price` value. View the code-symbol [mapping](https://github.com/bengourley/currency-symbol-map/blob/master/map.js) from the _currency-symbol-map_ node package.
+`price` values can be both positive and negative and should, when possible, represent the day-ahead prices of the zone.
+
+### fetch_production
+
+Return the production mix at the current time, in the following format:
 
 ```python
 def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=None):
     return {
-      'zoneKey': 'FR',
+      'zoneKey': zone_key,
       'datetime': '2017-01-01T00:00:00Z',
       'production': {
           'biomass': 0.0,
@@ -18,27 +67,70 @@ def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=N
           'unknown': 0.0
       },
       'capacity': {
-          'hydro': 500
+          'hydro': 0.0
       },
       'storage': {
-          'hydro': -10.0,
+          'hydro': 0.0,
       },
       'source': 'mysource.com'
     }
 ```
 
-It contains the following objects:
-
-  - `session`: a [python request](https://2.python-requests.org/en/master/) session that you can re-use to make HTTP requests.
-  - `target_datetime`: used to fetch historical data when available.
-  - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
-
 The `production` values (MW) should never be negative. Use `None`, or omit the key if a specific production mode is not known.
 `storage` values can be both positive (when storing energy) or negative (when the storage is emptied).
 `capacity` values represent the installed capacity (MW) for each production mode.
 
+### fetch_production_mix
 
-The parser can also return an array of objects if multiple time values can be fetched. The backend will automatically update past values properly.
+Return the production mix at the current time, in the following format:
+
+### fetch_consumption_forecast
+
+```python
+def fetch_consumption_forecast(zone_key, session=None, target_datetime=None,
+                               logger=logging.getLogger(__name__)):
+    return {
+        'zoneKey': zone_key,
+        'datetime': '2017-01-01T00:00:00Z',
+        'value': 0.0,
+        'source': 'mysource.com'
+    }
+```
+
+### fetch_generation_forecast
+
+### fetch_wind_solar_forecasts
+
+## Exchange functions
+### fetch_exchange
+
+Return the cross-border flow at the current time, in the following format:
+
+```python
+def fetch_exchange(zone_key1, zone_key2, session=None, target_datetime=None,
+                   logger=logging.getLogger(__name__)):
+    return {
+            'sortedZoneKeys': key,
+            'datetime': '2017-01-01T00:00:00Z',
+            'netFlow': 0.0,
+            'source': 'mysource.com'
+    }
+```
+
+The `sortedZoneKeys` value should be a string in the format _zone_keyA->zone_keyB_ deciding which to put first based on alphabetical order.
+The `netFlow` value can be positive or negative, dictating the direction of the flow. Respecting the alphabetical sort of the zone keys, a positive value means the first zone is exporting to the second zone while a negative value means the first zone is importing from the second zone.
+
+### fetch_exchange_forecast
+
+{
+'sortedZoneKeys': key,
+'datetime': exchange_date.datetime,
+'netFlow': netFlow if zone_key1[0] == sorted_zone_keys else -1 * netFlow,
+'source': 'entsoe.eu'
+}
+
+
+## Final steps
 
 Once you're done, add your parser to the [zones.json](https://github.com/tmrowco/electricitymap-contrib/tree/master/config/zones.json) and [exchanges.json](https://github.com/tmrowco/electricitymap-contrib/tree/master/config/exchanges.json) configuration files. Finally update the [real-time sources](https://github.com/tmrowco/electricitymap-contrib/blob/master/DATA_SOURCES.md).
 
