@@ -83,10 +83,6 @@ The `production` values (MW) should never be negative. Use `None`, or omit the k
 
 `capacity` values represent the installed capacity (MW) for each production mode.
 
-### fetch_production_mix
-
-Return the production mix at the current time, in the following format:
-
 ### fetch_consumption_forecast
 
 ```python
@@ -148,6 +144,7 @@ def fetch_exchange(zone_key1, zone_key2, session=None, target_datetime=None,
 ```
 
 The `sortedZoneKeys` value should be a string in the format _zone_keyA->zone_keyB_ deciding which to put first based on alphabetical order.
+
 The `netFlow` value can be positive or negative, dictating the direction of the flow. Respecting the alphabetical sort of the zone keys, a positive value means the first zone is exporting to the second zone while a negative value means the first zone is importing from the second zone.
 
 ### fetch_exchange_forecast
