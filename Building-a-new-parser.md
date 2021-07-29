@@ -44,7 +44,7 @@ def fetch_price(zone_key, session=None, target_datetime=None, logger=None):
 
 The `currency` values should be a three letter string representing the currency of the `price` value. View the code-symbol [mapping](https://github.com/bengourley/currency-symbol-map/blob/master/map.js) from the _currency-symbol-map_ node package.
 
-`price` values can be both positive and negative and should, when possible, represent the day-ahead prices of the zone.
+`price` values is price per MWh and can be both positive and negative. It should, when possible, represent the day-ahead prices of the zone.
 
 ### fetch_production
 
