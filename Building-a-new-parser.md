@@ -29,7 +29,7 @@ The `consumption` values (MW) should never be negative.
 
 ### fetch_price
 
-Return the day-ahead price, in the following format:
+Return the day-ahead price per MWh, in the following format:
 
 ```python
 def fetch_price(zone_key, session=None, target_datetime=None, logger=None):
