@@ -4,7 +4,7 @@ Make sure to search old issues, to make sure that a data source doesn't already 
 
 ## Verifying the data source
 
-Before you share the data source, you'll need to make sure that it is trustworthy. [You can read more about how to assess and verify data here](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources). Also, if you found a data source that could be used as parser data, check out [Requirements for parser data](https://github.com/tmrowco/electricitymap-contrib/wiki/Requirements-for-parser-data)
+Before you share the data source, you'll need to make sure that it is trustworthy. [You can read more about how to assess and verify data here](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources). Also, if you found a data source that could be used as parser data, check out our [technical requirements for parser data](https://github.com/tmrowco/electricitymap-contrib/wiki/Technical-requirements-for-parser-data) and how we [verify data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources).
 
 ## Sharing the data source
 
