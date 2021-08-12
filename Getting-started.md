@@ -6,6 +6,7 @@ For different ways to help improve electricityMap. Here are some ways to contrib
 
 * [Find data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Find-data-sources)
 * [Verify data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources)
+* [Updating region capacities](https://github.com/tmrowco/electricitymap-contrib/wiki/Update-region-capacities)
 * [Building a new parser](https://github.com/tmrowco/electricitymap-contrib/wiki/Building-a-new-parser)
 * [Fixing a broken parser](https://github.com/tmrowco/electricitymap-contrib/wiki/Fixing-a-broken-parser)
 * [Changes to the frontend](https://github.com/tmrowco/electricitymap-contrib/wiki/Changes-to-the-frontend)
