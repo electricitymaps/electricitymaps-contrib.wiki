@@ -1,7 +1,7 @@
 Be sure to refer to this wiki page whenever a contributor suggests a data source so that we can make sure we are using the best and most reliable data possible.
 
 ## Why data source credibility is important
-In order for electricityMap to be as accurate and correct as possible, we need to verify that the data we use originate from the most credible sources available. A credible source is a source we can guarantee is trustworthy and of high-quality.
+In order for electricityMap to be as accurate and correct as possible, we need to verify that the data we use originates from the most credible sources available. A credible source is a source we can guarantee is trustworthy and of high-quality.
 
 ## Criteria to consider when evaluating source quality
 - **Authority**: Is the data provider verifiably an authority internationally/regionally, and recognised as a source of truth (e.g. a government energy ministry)?
