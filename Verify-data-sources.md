@@ -21,3 +21,4 @@ In order for electricityMap to be as accurate and correct as possible, we need t
 - **Europe**: [ENTSO-E](https://www.entsoe.eu/)
 - **India**: [POWER SYSTEM OPERATION CORPORATION LIMITED](https://posoco.in/)
 - **Netherlands**: [Statistics Netherlands](https://www.cbs.nl/)
+- **Japan**: [TEPCO - Tokyo Electric Power Company Holdings](https://www.tepco.co.jp/en/hd/index-e.html)
