@@ -1,0 +1,28 @@
+Be sure to refer to this wiki page whenever a contributor suggests a data source so that we can make sure we have the best data possible.
+
+---
+In order for electricityMap to be as accurate and correct as possible, we need to verify that the data sources we select originate from the most credible sources available. A credible source is a source we can guarantee is of high-quality and trustworthy.
+
+## Criteria to consider when evaluating source quality
+- **Authority**: Is the data provider verifiably an authority in a region or internationally (e.g. a government ministry of energy)?
+- **Regulation**: Is the data provider under any legal requirements regarding the provision and quality of data provided?
+- **Primary source**: Is the data provider (e.g. a utlity company that directly owns and runs the power plants)?
+- **Confirmability**: If the data provider is not the most authoritative source in a region, can it be verified against more credible sources?
+
+## Types of credible organisations
+- Government sources (e.g. ministry)
+- Government-affiliated sources (e.g. official statistical bureau)
+- Transmission/Distributor System Operators
+- Utility companies (directly generating or managing power)
+
+## Real-world examples of credible sources
+- **USA**: [EIA](https://www.eia.gov/)
+- **Europe**: [ENTSO-E](https://www.entsoe.eu/)
+- **India**: [POWER SYSTEM OPERATION CORPORATION LIMITED](https://posoco.in/)
+- **Netherlands**: [Statistics Netherlands](https://www.cbs.nl/)
+
+Reputability to me would entail either government-run
+government-affiliated
+TSO/DSO
+utility/distribution companies
+or other national/cross-national organisations recognised as a source of truth (eg ENTSO-E)
