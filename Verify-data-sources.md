@@ -4,7 +4,7 @@ Be sure to refer to this wiki page whenever a contributor suggests a data source
 In order for electricityMap to be as accurate and correct as possible, we need to verify that the data we use originate from the most credible sources available. A credible source is a source we can guarantee is trustworthy and of high-quality.
 
 ## Criteria to consider when evaluating source quality
-- **Authority**: Is the data provider verifiably an authority internationally or regionally and recognised as a source of truth (e.g. a government energy ministry)?
+- **Authority**: Is the data provider verifiably an authority internationally/regionally and recognised as a source of truth (e.g. a government energy ministry)?
 - **Accuracy**: Is the data provider reporting factual data or is it a more subjective analysis (e.g. individual posting scraped data on a project website)? Is there a clear explanation on how the data is collected and any methodologies used?
 - **Regulation**: Is the data provider under any legal requirements regarding the provision and quality of data provided?
 - **Primary source**: Is the data provider close to the energy data being collected (e.g. a utility company reporting on energy generation that directly owns and runs the power plants)?
