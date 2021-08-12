@@ -1,4 +1,4 @@
-## Requirements for data sources
+## Technical requirements for data sources
 * Updated in real-time with less than 2 hours of delay. 
 	* Can have a longer delay, but then the country won’t be colored on the map
 * Have a granularity of hourly or higher.
