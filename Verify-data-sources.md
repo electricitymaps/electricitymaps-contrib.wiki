@@ -1,7 +1,7 @@
 Be sure to refer to this wiki page whenever a contributor suggests a data source so that we can make sure we are using the best and most reliable data possible.
 
 ---
-In order for electricityMap to be as accurate and correct as possible, we need to verify that the data sources we select originate from the most credible sources available. A credible source is a source we can guarantee is of high-quality and trustworthy.
+In order for electricityMap to be as accurate and correct as possible, we need to verify that the data we use originate from the most credible sources available. A credible source is a source we can guarantee is of high-quality and trustworthy.
 
 ## Criteria to consider when evaluating source quality
 - **Authority**: Is the data provider verifiably an authority in a region or internationally (e.g. a government ministry of energy)?
