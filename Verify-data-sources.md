@@ -6,7 +6,7 @@ In order for electricityMap to be as accurate and correct as possible, we need t
 ## Criteria to consider when evaluating source quality
 - **Authority**: Is the data provider verifiably an authority in a region or internationally (e.g. a government ministry of energy)?
 - **Regulation**: Is the data provider under any legal requirements regarding the provision and quality of data provided?
-- **Primary source**: Is the data provider (e.g. a utlity company that directly owns and runs the power plants)?
+- **Primary source**: Is the data provider close to the energy data being collected (e.g. a utility company reporting on energy generation that directly owns and runs the power plants)?
 - **Confirmability**: If the data provider is not the most authoritative source in a region, can it be verified against more credible sources?
 
 ## Types of credible organisations
