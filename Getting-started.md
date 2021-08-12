@@ -4,11 +4,11 @@ Join us on Slack at [http://slack.tmrow.co](http://slack.tmrow.co) to see what w
 
 For different ways to help improve electricityMap. Here are some ways to contribute:
 
+* [Find data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Find-data-sources)
+* [Verify data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources)
 * [Building a new parser](https://github.com/tmrowco/electricitymap-contrib/wiki/Building-a-new-parser)
 * [Fixing a broken parser](https://github.com/tmrowco/electricitymap-contrib/wiki/Fixing-a-broken-parser)
 * [Changes to the frontend](https://github.com/tmrowco/electricitymap-contrib/wiki/Changes-to-the-frontend)
-* [Find data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Find-data-sources)
-* [Verify data sources](https://github.com/tmrowco/electricitymap-contrib/wiki/Verify-data-sources)
 * [Translating electricitymap.org](https://github.com/tmrowco/electricitymap-contrib/wiki/Translating-electricitymap.org)
 
 ### Steps to making a code contribution
