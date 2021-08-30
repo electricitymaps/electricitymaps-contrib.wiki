@@ -1,5 +1,6 @@
 # Contribute
 * [Getting started](https://github.com/tmrowco/electricitymap-contrib/wiki/Getting-started)
+* [Known parser issues](https://github.com/tmrowco/electricitymap-contrib/wiki/Parser-issues)
 * [How to contribute as a non-coder](https://github.com/tmrowco/electricitymap-contrib/wiki/How-to-contribute-as-a-non-coder)
 * [Set up local environment](https://github.com/tmrowco/electricitymap-contrib/wiki/Set-up-local-environment)
 * [Getting help](https://github.com/tmrowco/electricitymap-contrib/wiki/Getting-help)
