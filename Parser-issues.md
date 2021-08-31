@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Mon, 30 Aug 2021 06:00:36 +0000
+Last updated: Tue, 31 Aug 2021 06:00:36 +0000
 
 ### Zones with no recent electricity production data
 
@@ -11,7 +11,6 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3060'>**GB-NIR** – Northern Ireland</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3339'>**GT** – Guatemala</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3213'>**IN-UP** – India Uttar Pradesh</a>
-- <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3340'>**MK** – North Macedonia</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3278'>**MY-WM** – Malaysia Peninsula</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3342'>**US-FLA-NSB** – USA Utilities Commission Of New Smyrna Beach</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3343'>**US-MIDA-OVEC** – USA Ohio Valley Electric Corporation</a>
@@ -25,25 +24,19 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **AR**<br>Argentina | <ul><li>Data for `production` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
-| **AUS-NSW**<br>Australia New South Wales | <ul><li>Data for `price` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.8 hours (expected max 4 hours)</li></ul> |
-| **AUS-QLD**<br>Australia Queensland | <ul><li>Data for `price` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.8 hours (expected max 4 hours)</li></ul> |
-| **AUS-SA**<br>Australia South Australia | <ul><li>Data for `price` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.8 hours (expected max 4 hours)</li></ul> |
-| **AUS-TAS**<br>Australia Tasmania | <ul><li>Data for `price` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.8 hours (expected max 4 hours)</li></ul> |
-| **AUS-VIC**<br>Australia Victoria | <ul><li>Data for `price` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.8 hours (expected max 4 hours)</li></ul> |
-| **AUS-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 7.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.5 hours (expected max 4 hours)</li></ul> |
+| **AR**<br>Argentina | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
+| **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **GB-NIR**<br>Northern Ireland | <ul><li>Data for `consumption` parser was delayed with 24.5 hours (expected max 4 hours)</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **GB-NIR**<br>Northern Ireland | <ul><li>Data for `consumption` parser was delayed with 24.5 hours (expected max 4 hours)</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **IE**<br>Ireland | <ul><li>No recent data found for `generationForecast` parser</li><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IN-AP**<br>India Andhra Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -56,8 +49,9 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **LU**<br>Luxembourg | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>Data for `production` parser was delayed with 32.3 hours (expected max 4 hours)</li></ul> |
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
+| **NI**<br>Nicaragua | <ul><li>Data for `price` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -70,7 +64,7 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 | **UA**<br>Ukraine | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **US-CAL-BANC**<br>USA Balancing Authority Of Northern California | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-CAL-IID**<br>USA Imperial Irrigation District | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
-| **US-CAL-LDWP**<br>USA Los Angeles Department Of Water And Power | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
+| **US-CAL-LDWP**<br>USA Los Angeles Department Of Water And Power | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 4 hours)</li></ul> |
 | **US-CAL-TIDC**<br>USA Turlock Irrigation District | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-CAR-CPLE**<br>USA Duke Energy Progress East | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-CAR-CPLW**<br>USA Duke Energy Progress West | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
@@ -84,12 +78,13 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 | **US-FLA-FPL**<br>USA Florida Power & Light Company | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-GVL**<br>USA Gainesville Regional Utilities | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-HST**<br>USA City Of Homestead | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
-| **US-FLA-JEA**<br>USA JEA | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
+| **US-FLA-JEA**<br>USA JEA | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-FLA-SEC**<br>USA Seminole Electric Cooperative | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-TAL**<br>USA City Of Tallahassee | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-TEC**<br>USA Tampa Electric Company | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDA-OVEC**<br>USA Ohio Valley Electric Corporation | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-MIDA-PJM**<br>USA PJM Interconnection, Llc | <ul><li>Data for `production` parser was delayed with 19.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDW-AECI**<br>USA Associated Electric Cooperative, Inc. | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDW-GLHB**<br>USA GridLiance | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDW-LGEE**<br>USA Louisville Gas And Electric Company And Kentucky Utilities | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
@@ -112,7 +107,7 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 | **US-NW-SCL**<br>USA Seattle City Light | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-NW-TPWR**<br>USA City Of Tacoma, Department Of Public Utilities, Light Division | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-NW-WACM**<br>USA Western Area Power Administration - Rocky Mountain Region | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
-| **US-NW-WAUW**<br>USA Western Area Power Administration UGP West | <ul><li>Data for `production` parser was delayed with 38.0 hours (expected max 4 hours)</li><li>Data for `consumption` parser was delayed with 14.0 hours (expected max 4 hours)</li></ul> |
+| **US-NW-WAUW**<br>USA Western Area Power Administration UGP West | <ul><li>Data for `production` parser was delayed with 62.0 hours (expected max 4 hours)</li></ul> |
 | **US-NW-WWA**<br>USA Naturener Wind Watch, Llc | <ul><li>Data for `production` parser was delayed with 24.0 hours (expected max 4 hours)</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
 | **US-SE-SEPA**<br>USA Southeastern Power Administration | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
@@ -122,7 +117,7 @@ Last updated: Mon, 30 Aug 2021 06:00:36 +0000
 | **US-SW-EPE**<br>USA El Paso Electric Company | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-SW-GRIF**<br>USA Griffith Energy, LLC | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-SW-HGMA**<br>USA New Harquahala Generating Company, LLC | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
-| **US-SW-PNM**<br>USA Public Service Company Of New Mexico | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 4 hours)</li></ul> |
+| **US-SW-PNM**<br>USA Public Service Company Of New Mexico | <ul><li>Data for `production` parser was delayed with 71.0 hours (expected max 4 hours)</li></ul> |
 | **US-SW-SRP**<br>USA Salt River Project | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-SW-TEPC**<br>USA Tucson Electric Power Company | <ul><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
 | **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 46.0 hours (expected max 4 hours)</li></ul> |
