@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 07 Sep 2021 06:00:46 +0000
+Last updated: Wed, 08 Sep 2021 06:00:42 +0000
 
 ### Zones with no recent electricity production data
 
@@ -23,21 +23,21 @@ Last updated: Tue, 07 Sep 2021 06:00:46 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **AR**<br>Argentina | <ul><li>Data for `production` parser was delayed with 7.0 hours (expected max 4 hours)</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **AR**<br>Argentina | <ul><li>Data for `production` parser was delayed with 31.0 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
-| **DE**<br>Germany | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.0 hours (expected max 4 hours)</li></ul> |
+| **CL-SEN**<br>Chile Sistema Eléctrico Nacional | <ul><li>Data for `production` parser was delayed with 28.0 hours (expected max 24 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>Data for `consumption` parser was delayed with 24.5 hours (expected max 4 hours)</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GR**<br>Greece | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
+| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **IE**<br>Ireland | <ul><li>No recent data found for `generationForecast` parser</li><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IN-AP**<br>India Andhra Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -46,23 +46,24 @@ Last updated: Tue, 07 Sep 2021 06:00:46 +0000
 | **IN-PB**<br>India Punjab | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-UP**<br>India Uttar Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **JP-CB**<br>Japan Chūbu | <ul><li>Data for `production` parser was delayed with 37.3 hours (expected max 4 hours)</li></ul> |
-| **JP-CG**<br>Japan Chūgoku | <ul><li>Data for `production` parser was delayed with 37.3 hours (expected max 4 hours)</li></ul> |
-| **JP-HKD**<br>Japan Hokkaidō | <ul><li>Data for `production` parser was delayed with 36.9 hours (expected max 4 hours)</li></ul> |
-| **JP-HR**<br>Japan Hokuriku | <ul><li>Data for `production` parser was delayed with 37.2 hours (expected max 4 hours)</li></ul> |
-| **JP-KN**<br>Japan Kansai | <ul><li>Data for `production` parser was delayed with 39.7 hours (expected max 4 hours)</li></ul> |
-| **JP-KY**<br>Japan Kyūshū | <ul><li>Data for `production` parser was delayed with 36.8 hours (expected max 4 hours)</li></ul> |
+| **JP-CB**<br>Japan Chūbu | <ul><li>Data for `production` parser was delayed with 61.3 hours (expected max 4 hours)</li></ul> |
+| **JP-CG**<br>Japan Chūgoku | <ul><li>Data for `production` parser was delayed with 61.3 hours (expected max 4 hours)</li></ul> |
+| **JP-HKD**<br>Japan Hokkaidō | <ul><li>Data for `production` parser was delayed with 60.9 hours (expected max 4 hours)</li></ul> |
+| **JP-HR**<br>Japan Hokuriku | <ul><li>Data for `production` parser was delayed with 61.2 hours (expected max 4 hours)</li></ul> |
+| **JP-KN**<br>Japan Kansai | <ul><li>Data for `production` parser was delayed with 63.7 hours (expected max 4 hours)</li></ul> |
+| **JP-KY**<br>Japan Kyūshū | <ul><li>Data for `production` parser was delayed with 60.8 hours (expected max 4 hours)</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
-| **JP-SK**<br>Japan Shikoku | <ul><li>Data for `production` parser was delayed with 36.8 hours (expected max 4 hours)</li></ul> |
-| **JP-TH**<br>Japan Tōhoku | <ul><li>Data for `production` parser was delayed with 36.8 hours (expected max 4 hours)</li></ul> |
-| **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li><li>Data for `production` parser was delayed with 36.8 hours (expected max 4 hours)</li></ul> |
+| **JP-SK**<br>Japan Shikoku | <ul><li>Data for `production` parser was delayed with 60.8 hours (expected max 4 hours)</li></ul> |
+| **JP-TH**<br>Japan Tōhoku | <ul><li>Data for `production` parser was delayed with 60.8 hours (expected max 4 hours)</li></ul> |
+| **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li><li>Data for `production` parser was delayed with 60.8 hours (expected max 4 hours)</li></ul> |
 | **LU**<br>Luxembourg | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
+| **NI**<br>Nicaragua | <ul><li>Data for `production` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
 | **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **PR**<br>Puerto Rico | <ul><li>Data for `production` parser was delayed with 30.9 hours (expected max 4 hours)</li></ul> |
+| **PR**<br>Puerto Rico | <ul><li>Data for `production` parser was delayed with 54.9 hours (expected max 4 hours)</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
 | **RS**<br>Serbia | <ul><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
@@ -93,6 +94,7 @@ Last updated: Tue, 07 Sep 2021 06:00:46 +0000
 | **US-FLA-TAL**<br>USA City Of Tallahassee | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-TEC**<br>USA Tampa Electric Company | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDA-OVEC**<br>USA Ohio Valley Electric Corporation | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-MIDA-PJM**<br>USA PJM Interconnection, Llc | <ul><li>Data for `production` parser was delayed with 17.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDW-AECI**<br>USA Associated Electric Cooperative, Inc. | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDW-GLHB**<br>USA GridLiance | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDW-LGEE**<br>USA Louisville Gas And Electric Company And Kentucky Utilities | <ul><li>Data for `production` parser was delayed with 25.0 hours (expected max 4 hours)</li></ul> |
