@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 15 Sep 2021 06:00:44 +0000
+Last updated: Thu, 16 Sep 2021 06:00:38 +0000
 
 ### Zones with no recent electricity production data
 
@@ -12,6 +12,7 @@ Last updated: Wed, 15 Sep 2021 06:00:44 +0000
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3339'>**GT** – Guatemala</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3213'>**IN-UP** – India Uttar Pradesh</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3354'>**LU** – Luxembourg</a>
+- <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3385'>**MK** – North Macedonia</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3278'>**MY-WM** – Malaysia Peninsula</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3377'>**PR** – Puerto Rico</a>
 - <a href='https://github.com/tmrowco/electricitymap-contrib/issues/3342'>**US-FLA-NSB** – USA Utilities Commission Of New Smyrna Beach</a>
@@ -30,8 +31,8 @@ Last updated: Wed, 15 Sep 2021 06:00:44 +0000
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **CA-QC**<br>Canada Québec | <ul><li>Data for `production` parser was delayed with 5.5 hours (expected max 4 hours)</li></ul> |
-| **CY**<br>Cyprus | <ul><li>Data for `production` parser was delayed with 12.0 hours (expected max 4 hours)</li></ul> |
+| **CA-NS**<br>Canada Nova Scotia | <ul><li>Data for `production` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
+| **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
@@ -52,7 +53,7 @@ Last updated: Wed, 15 Sep 2021 06:00:44 +0000
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **LU**<br>Luxembourg | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 57.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -62,11 +63,14 @@ Last updated: Wed, 15 Sep 2021 06:00:44 +0000
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **SE**<br>Sweden | <ul><li>No recent data found for `price` parser</li></ul> |
+| **SV**<br>El Salvador | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-MIDA-OVEC**<br>USA Ohio Valley Electric Corporation | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-NW-GWA**<br>USA Naturener Power Watch, Llc (Gwa) | <ul><li>Data for `production` parser was delayed with 48.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-WWA**<br>USA Naturener Wind Watch, Llc | <ul><li>Data for `production` parser was delayed with 48.0 hours (expected max 30 hours)</li></ul> |
+| **US-MIDA-PJM**<br>USA PJM Interconnection, Llc | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **US-MIDW-LGEE**<br>USA Louisville Gas And Electric Company And Kentucky Utilities | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 30 hours)</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-SE-SOCO**<br>USA Southern Company Services, Inc. - Trans | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 30 hours)</li></ul> |
 | **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 46.0 hours (expected max 30 hours)</li></ul> |
+| **UY**<br>Uruguay | <ul><li>Data for `production` parser was delayed with 15.9 hours (expected max 4 hours)</li></ul> |
