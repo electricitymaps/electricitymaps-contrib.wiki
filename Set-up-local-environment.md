@@ -17,29 +17,6 @@ poetry run test # run unit tests
 
 You might need to have `zlib` and `libjpeg` installed on your machine.
 
-## Running and testing parsers locally
-
-1. Follow the steps mentioned in the section above to setup your Python development environment
-
-2. From the root folder, use the `test_parser.py` command line utility:
-
-   ```python
-   poetry shell # activate virtual environment
-
-   python test_parser.py FR price  # get latest price parser for France
-   python test_parser.py FR  # defaults to production if no data type is given
-   # test a specific datetime (parser needs to be able to fetch past datetimes)
-   python test_parser.py DE --target_datetime 2018-01-01T08:00
-   ```
-
-Many of the tests require API keys of the data or web service providers, and therefore fail with an error message like
-
-```
-Exception: No ENTSOE_TOKEN found! Please add it into secrets.env!
-```
-
-In such cases, please browse the website related to the provider and ask for an API key. Once you get hold of the API key, make it an environment variable (Have a look [here](https://www.twilio.com/blog/2017/01/how-to-set-environment-variables.html) if you don't know how to.). This fixes the error.
-
 ## Running the frontend map
 
 1. Install [docker](https://docs.docker.com/engine/install/)
