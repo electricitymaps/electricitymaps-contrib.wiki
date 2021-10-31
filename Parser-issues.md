@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sun, 31 Oct 2021 07:00:14 +0000
+Last updated: Sun, 31 Oct 2021 07:01:19 +0000
 
 ### Zones with no recent electricity production data
 
@@ -44,10 +44,10 @@ Last updated: Sun, 31 Oct 2021 07:00:14 +0000
 | **ES-CN-IG**<br>Spain Isla de la Gomera | <ul><li>Data for `consumption` parser was delayed with 7.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
 | **ES-CN-LP**<br>Spain La Palma | <ul><li>Data for `consumption` parser was delayed with 7.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
 | **ES-CN-TE**<br>Spain Tenerife | <ul><li>Data for `consumption` parser was delayed with 7.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-FO**<br>Spain Formentera | <ul><li>Data for `consumption` parser was delayed with 7.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-IZ**<br>Spain Ibiza | <ul><li>Data for `consumption` parser was delayed with 7.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-MA**<br>Spain Mallorca | <ul><li>Data for `consumption` parser was delayed with 7.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-ME**<br>Spain Menorca | <ul><li>Data for `consumption` parser was delayed with 7.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-FO**<br>Spain Formentera | <ul><li>Data for `consumption` parser was delayed with 7.4 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-IZ**<br>Spain Ibiza | <ul><li>Data for `consumption` parser was delayed with 7.4 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-MA**<br>Spain Mallorca | <ul><li>Data for `consumption` parser was delayed with 7.4 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-ME**<br>Spain Menorca | <ul><li>Data for `consumption` parser was delayed with 7.4 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
