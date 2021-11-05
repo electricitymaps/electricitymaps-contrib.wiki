@@ -17,6 +17,12 @@ poetry run test # run unit tests
 
 You might need to have `zlib` and `libjpeg` installed on your machine.
 
+### Having problems?
+
+First up, make sure you're using Python `3.7` (or `3.6`).
+
+If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
+
 ## Running the frontend map
 
 1. Install [docker](https://docs.docker.com/engine/install/)
