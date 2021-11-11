@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Thu, 11 Nov 2021 07:00:25 +0000
+Last updated: Thu, 11 Nov 2021 07:01:30 +0000
 
 ### Zones with no recent electricity production data
 
@@ -55,7 +55,7 @@ Last updated: Thu, 11 Nov 2021 07:00:25 +0000
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HKD**<br>Japan Hokkaidō | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HR**<br>Japan Hokuriku | <ul><li>No recent data found for `price` parser</li></ul> |
-| **JP-KN**<br>Japan Kansai | <ul><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 6.8 hours (expected max 4 hours)</li></ul> |
+| **JP-KN**<br>Japan Kansai | <ul><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 6.9 hours (expected max 4 hours)</li></ul> |
 | **JP-KY**<br>Japan Kyūshū | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-SK**<br>Japan Shikoku | <ul><li>No recent data found for `price` parser</li></ul> |
