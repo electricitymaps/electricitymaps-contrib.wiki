@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Thu, 18 Nov 2021 07:00:20 +0000
+Last updated: Thu, 18 Nov 2021 07:01:26 +0000
 
 ### Zones with no recent electricity production data
 
@@ -65,8 +65,8 @@ Last updated: Thu, 18 Nov 2021 07:00:20 +0000
 | **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
-| **NZ-NZN**<br>New Zealand North Island | <ul><li>Data for `production` parser was delayed with 52.8 hours (expected max 4 hours)</li></ul> |
-| **NZ-NZS**<br>New Zealand South Island | <ul><li>Data for `production` parser was delayed with 52.8 hours (expected max 4 hours)</li></ul> |
+| **NZ-NZN**<br>New Zealand North Island | <ul><li>Data for `production` parser was delayed with 52.9 hours (expected max 4 hours)</li></ul> |
+| **NZ-NZS**<br>New Zealand South Island | <ul><li>Data for `production` parser was delayed with 52.9 hours (expected max 4 hours)</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **PT**<br>Portugal | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
