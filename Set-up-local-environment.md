@@ -19,7 +19,7 @@ You might need to have `zlib` and `libjpeg` installed on your machine.
 
 ### Having problems?
 
-First up, make sure you're using Python `3.7` (or `3.6`).
+First up, make sure you're using Python `3.7` (or `3.6`). Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
 
 If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
 
@@ -46,4 +46,4 @@ Notes:
    - These steps only build with the English language (which will be faster as not all languages need to be built). To build all languages, change the `command` of the `web-watch-en` section of docker-compose.yml from `command: npm run watch-en` to `command: npm run watch`.
    - The backend handles the calculation of carbon emissions. The map data displayed comes from a mock server providing dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v3/state).
 
-See [Troubleshooting](Troubleshooting) for common issues and fixes when building the map locally.
+See [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for common issues and fixes when building the map locally.
