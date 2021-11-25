@@ -1,4 +1,4 @@
-There are sometimes changes to data sources which breaks the parsers. You can see the log files on our public [logs](https://storage.googleapis.com/electricitymap-parser-logs/index.html) to see if your parser(s) can fetch data successfully. The logs show warnings and errors for all parsers.
+There are sometimes changes to data sources which breaks the parsers. You can find an overview of all parser issues [here](https://github.com/tmrowco/electricitymap-contrib/wiki/Parser-issues). If you are looking at a specific zone, you can see the log files on our public logs: `https://storage.googleapis.com/electricitymap-parser-logs/{ZONE_KEY}.html` (replace `{ZONE_KEY}`) to see if your parser(s) can fetch data successfully. The logs show warnings and errors for all parsers.
 
 It might also be a good idea, to look through some old issues on [how other contributors have fixed parsers](https://github.com/tmrowco/electricitymap-contrib/issues?q=is%3Aclosed+is%3Aissue+label%3Aparser).
 
