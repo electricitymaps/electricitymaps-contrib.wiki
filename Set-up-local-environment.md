@@ -4,7 +4,9 @@
 
 2. Ensure you have the dependency management tool [Poetry](https://python-poetry.org) installed by this [guide](https://python-poetry.org/docs/#installation). The easiest is to do `pip install poetry`
 
-3. From the root folder, install the dependencies in a virtual environment:
+3. Ensure you have the dependency tool tesseract installed, following the instructions in [this guide](https://github.com/tesseract-ocr/tesseract).
+
+4. From the root folder, install the dependencies in a virtual environment:
    ```
    poetry install -E parsers
    ```
