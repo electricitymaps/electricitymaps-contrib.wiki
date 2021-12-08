@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 07 Dec 2021 07:00:53 +0000
+Last updated: Wed, 08 Dec 2021 07:00:48 +0000
 
 ### Zones with no recent electricity production data
 
@@ -22,7 +22,6 @@ Last updated: Tue, 07 Dec 2021 07:00:53 +0000
 - <a href='https://github.com/electricityMap/electricitymap-contrib/issues/3342'>**US-FLA-NSB** – USA Utilities Commission Of New Smyrna Beach</a>
 - <a href='https://github.com/electricityMap/electricitymap-contrib/issues/3343'>**US-MIDA-OVEC** – USA Ohio Valley Electric Corporation</a>
 - <a href='https://github.com/electricityMap/electricitymap-contrib/issues/3344'>**US-MIDW-EEI** – USA Electric Energy, Inc.</a>
-- <a href='https://github.com/electricityMap/electricitymap-contrib/issues/3588'>**US-NW-PGE** – USA Portland General Electric Company</a>
 - <a href='https://github.com/electricityMap/electricitymap-contrib/issues/3353'>**US-SE-AEC** – USA Powersouth Energy Cooperative</a>
 - <a href='https://github.com/electricityMap/electricitymap-contrib/issues/3345'>**US-SW-GRMA** – USA Gila River Power, LLC</a>
 
@@ -42,8 +41,8 @@ Last updated: Tue, 07 Dec 2021 07:00:53 +0000
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
-| **IE**<br>Ireland | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 15.0 hours (expected max 4 hours)</li></ul> |
+| **IE**<br>Ireland | <ul><li>No recent data found for `generationForecast` parser</li><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IN-AP**<br>India Andhra Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-CT**<br>India Chhattisgarh | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -61,7 +60,7 @@ Last updated: Tue, 07 Dec 2021 07:00:53 +0000
 | **JP-TH**<br>Japan Tōhoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **LU**<br>Luxembourg | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **LV**<br>Latvia | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
+| **LV**<br>Latvia | <ul><li>Data for `consumption` parser was delayed with 29.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 29.0 hours (expected max 4 hours)</li></ul> |
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -75,7 +74,7 @@ Last updated: Tue, 07 Dec 2021 07:00:53 +0000
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **SE**<br>Sweden | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **UA**<br>Ukraine | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-MIDA-OVEC**<br>USA Ohio Valley Electric Corporation | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-SW-PNM**<br>USA Public Service Company Of New Mexico | <ul><li>Data for `production` parser was delayed with 48.0 hours (expected max 30 hours)</li></ul> |
