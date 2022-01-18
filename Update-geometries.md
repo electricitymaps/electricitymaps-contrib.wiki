@@ -42,6 +42,9 @@ This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) als
 5. When you are done editing, select "Toggle editing" again and save the new file.
 6. You can now run "update-world" with the new world.geojson file.
 
+
+***
+
 Most edits can be done by a combination of the above sections. If you are stuck on an editing problem, please create a new discussion and provide screenshots of what you want to achieve.
 
 
