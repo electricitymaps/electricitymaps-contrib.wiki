@@ -10,7 +10,7 @@ To publish a new version of the world.geojson file, run "node update-world.js" w
 
 # Geojson edit tutorials
 
-The following sections contain examples of how to perform the most common edits to the world.geojson file. In these examples, the free tool QGIS is used.
+The following sections contain examples of how to perform the most common edits to the world.geojson file. In these examples, the free tool [QGIS](https://qgis.org/en/site/forusers/download.html)is used.
 
 ## Modifying an existing zone
 
