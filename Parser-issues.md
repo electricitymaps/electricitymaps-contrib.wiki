@@ -1,13 +1,12 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Mon, 17 Jan 2022 07:00:50 +0000
+Last updated: Tue, 18 Jan 2022 07:00:45 +0000
 
 ### Zones with no recent electricity production data
 
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3336'>**AL** – Albania</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3337'>**AM** – Armenia</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/2378'>**AR** – Argentina</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3612'>**AUS-TAS-KI** – Australia King Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3675'>**BA** – Bosnia and Herzegovina</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/934'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3677'>**CA-PE** – Canada Prince Edward Island</a>
@@ -21,9 +20,8 @@ Last updated: Mon, 17 Jan 2022 07:00:50 +0000
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3554'>**NZ-NZN** – New Zealand North Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3555'>**NZ-NZS** – New Zealand South Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3613'>**PR** – Puerto Rico</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/1055'>**PT** – Portugal</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3680'>**US-FLA-FPC** – USA Duke Energy Florida Inc</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3342'>**US-FLA-NSB** – USA Utilities Commission Of New Smyrna Beach</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3674'>**US-MIDA-OVEC** – USA Ohio Valley Electric Corporation</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3344'>**US-MIDW-EEI** – USA Electric Energy, Inc.</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3353'>**US-SE-AEC** – USA Powersouth Energy Cooperative</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3345'>**US-SW-GRMA** – USA Gila River Power, LLC</a>
@@ -34,12 +32,14 @@ Last updated: Mon, 17 Jan 2022 07:00:50 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **AUS-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 5.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 5.5 hours (expected max 4 hours)</li></ul> |
+| **AUS-TAS-KI**<br>Australia King Island | <ul><li>Data for `production` parser was delayed with 18.7 hours (expected max 4 hours)</li></ul> |
+| **AUS-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 11.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 19.5 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
+| **FO**<br>Faroe Islands | <ul><li>Data for `production` parser was delayed with 23.3 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
@@ -65,20 +65,17 @@ Last updated: Mon, 17 Jan 2022 07:00:50 +0000
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **LU**<br>Luxembourg | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **PT**<br>Portugal | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
+| **PT**<br>Portugal | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
 | **RS**<br>Serbia | <ul><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **SE**<br>Sweden | <ul><li>No recent data found for `price` parser</li></ul> |
-| **SI**<br>Slovenia | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-FLA-FPC**<br>USA Duke Energy Florida Inc | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 30 hours)</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-MIDA-OVEC**<br>USA Ohio Valley Electric Corporation | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
