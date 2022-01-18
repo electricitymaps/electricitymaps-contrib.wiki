@@ -6,7 +6,7 @@ All edits to geometries should be done directly to the world.geojson file.
 
 # Publish new changes
 
-To publish a new version of the world.geojson file, run "node update-world.js" which will validate and generate a new topojson file to be shown on the map.
+To publish a new version of the world.geojson file, run `yarn && yarn update-world` (in the `web` folder) which will validate and generate a new topojson file to be shown on the map.
 
 # Geojson edit tutorials
 
@@ -18,7 +18,7 @@ The following sections contain examples of how to perform the most common edits 
 2. Toggle editing on the file. Right click the layer and select "Toggle editing"
 3. Select Vertex Tool. You can now drag around the vertices of the polygons to modify the polygon.
 4. When you are done editing, select "Toggle editing" again and save the new file.
-5. You can now run "update-world" with the new world.geojson file.
+5. You can now run `yarn update-world`.
 
 Note that the validation script does not allow overlaps or gaps. This means that when modifying borders, make sure to also modify the neighboring polygons to ensure that there are no overlaps or gaps between them.
 
@@ -31,7 +31,7 @@ This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) als
 3. Select the "Add Polygon Feature" tool. You can now draw a new polygon. Close the polygon by right-clicking.
 4. A dialogue box appears asking you to input "zoneName", "countryKey", "countryName". Fill in the correct information. For example for France, the input would be "FR", "FR", "France".
 5. When you are done editing, select "Toggle editing" again and save the new file.
-6. You can now run "update-world" with the new world.geojson file.
+6. You can now run `yarn update-world`.
 
 ## Remove a geometry
 
@@ -40,7 +40,7 @@ This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) als
 3. Select the "Select Feature By Area or Single Click" tool. You can now select a polygon.
 4. When a polygon has been selected, you can hit the delete button to remove the polygon.
 5. When you are done editing, select "Toggle editing" again and save the new file.
-6. You can now run "update-world" with the new world.geojson file.
+6. You can now run `yarn update-world`.
 
 
 ***
