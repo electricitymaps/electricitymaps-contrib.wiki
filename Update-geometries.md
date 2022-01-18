@@ -18,6 +18,8 @@ The following sections contain examples of how to perform the most common edits 
 2. Toggle editing on the file. Right click the layer and select "Toggle editing"
 3. Select Vertex Tool. You can now drag around the vertices of the polygons to modify the polygon.
 
+Note that the validation script does not allow overlaps or gaps. This means that when modifying borders, make sure to also modify the neighboring polygons to ensure that there are no overlaps or gaps between them.
+
 This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) also shows the basics of the vertex tool.
 
 
