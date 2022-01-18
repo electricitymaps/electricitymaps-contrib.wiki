@@ -24,6 +24,25 @@ Note that the validation script does not allow overlaps or gaps. This means that
 
 This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) also shows the basics of the vertex tool.
 
+## Add a new geometry
+
+1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
+2. Toggle editing on the file. Right click the layer and select "Toggle editing"
+3. Select the "Add Polygon Feature" tool. You can now draw a new polygon. Close the polygon by right-clicking.
+4. A dialogue box appears asking you to input "zoneName", "countryKey", "countryName". Fill in the correct information. For example for France, the input would be "FR", "FR", "France".
+5. When you are done editing, select "Toggle editing" again and save the new file.
+6. You can now run "update-world" with the new world.geojson file.
+
+## Remove a geometry
+
+1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
+2. Toggle editing on the file. Right click the layer and select "Toggle editing"
+3. Select the "Select Feature By Area or Single Click" tool. You can now select a polygon.
+4. When a polygon has been selected, you can hit the delete button to remove the polygon.
+5. When you are done editing, select "Toggle editing" again and save the new file.
+6. You can now run "update-world" with the new world.geojson file.
+
+Most edits can be done by a combination of the above sections. If you are stuck on an editing problem, please create a new discussion and provide screenshots of what you want to achieve.
 
 
 
