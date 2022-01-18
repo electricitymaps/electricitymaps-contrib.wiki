@@ -1,8 +1,26 @@
 # How are the geometries set up?
 
-All geometries are stored in the [world.geojson](https://github.com/electricitymap/electricitymap-contrib/blob/master/web/geo/world.geojson). Each feature of the geojson file contains a property "zoneName" to map it the correct zone.
+All geometries are stored in the [world.geojson](https://github.com/electricitymap/electricitymap-contrib/blob/master/web/geo/world.geojson). Each feature of the geojson file contains a property "zoneName" to map it the correct zone. The geometries shown on the map is an automatically generated topojson file based on the geojson file.
 
-All edits to geometries should be done directly to the world.geojson file. To publish new changes, run update-world.js which validates the geometries and creates a new world file.
+All edits to geometries should be done directly to the world.geojson file.
+
+# Publish new changes
+
+To publish a new version of the world.geojson file, run "node update-world.js" which will validate and generate a new topojson file to be shown on the map.
+
+# Geojson edit tutorials
+
+The following sections contain examples of how to perform the most common edits to the world.geojson file. In these examples, the free tool QGIS is used.
+
+## Modifying an existing zone
+
+1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
+2. Toggle editing on the file. Right click the layer and select "Toggle editing"
+3. Select Vertex Tool. You can now drag around the vertices of the polygons to modify the polygon.
+
+This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) also shows the basics of the vertex tool.
+
+
 
 
 
