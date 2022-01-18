@@ -17,6 +17,8 @@ The following sections contain examples of how to perform the most common edits 
 1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
 2. Toggle editing on the file. Right click the layer and select "Toggle editing"
 3. Select Vertex Tool. You can now drag around the vertices of the polygons to modify the polygon.
+4. When you are done editing, select "Toggle editing" again and save the new file.
+5. You can now run "update-world" with the new world.geojson file.
 
 Note that the validation script does not allow overlaps or gaps. This means that when modifying borders, make sure to also modify the neighboring polygons to ensure that there are no overlaps or gaps between them.
 
