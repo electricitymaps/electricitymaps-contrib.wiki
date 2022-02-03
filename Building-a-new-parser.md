@@ -48,7 +48,7 @@ The `currency` values should be a three letter string representing the currency 
 
 ### fetch_production
 
-Return the production mix at the current time, in the following format:
+Return the production mix at the current time. It can either be a dictionary with the below fields, or a list of dictionaries if  multiple time values can be fetched.
 
 ```python
 def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=None):
