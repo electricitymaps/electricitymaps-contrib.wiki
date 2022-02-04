@@ -12,7 +12,7 @@ Here is an overview of the default emission factors used:
 | hydro             | 24                           | Renewable           | IPCC 2014                                   |
 | hydro discharge   | 301                          | Renewable (default) | World average intensity by electricityMap   |
 | nuclear           | 12                           | Low-carbon          | IPCC 2014                                   |
-| oil               | 650                          | Fossil              | UK Parliamentary Office of Science and Technology                                   |
+| oil               | 650                          | Fossil              | [UK Parliamentary Office of Science and Technology](https://researchbriefings.files.parliament.uk/documents/POST-PN-268/POST-PN-268.pdf)                                   |
 | solar             | 45                           | Renewable           | IPCC 2014                                   |
 | unknown           | 700                          | Fossil              | Assumes thermal (coal, gas, oil or biomass) |
 | wind              | 11                           | Renewable           | IPCC 2014                                   |
