@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 08 Feb 2022 07:00:59 +0000
+Last updated: Wed, 09 Feb 2022 07:02:00 +0000
 
 ### Zones with no recent electricity production data
 
@@ -10,65 +10,18 @@ Last updated: Tue, 08 Feb 2022 07:00:59 +0000
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3060'>**GB-NIR** – Northern Ireland</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3339'>**GT** – Guatemala</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3213'>**IN-UP** – India Uttar Pradesh</a>
-- **KR** – South Korea
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3785'>**KR** – South Korea</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3354'>**LU** – Luxembourg</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3278'>**MY-WM** – Malaysia Peninsula</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3651'>**NG** – Nigeria</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3554'>**NZ-NZN** – New Zealand North Island</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3555'>**NZ-NZS** – New Zealand South Island</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3786'>**NZ-NZN** – New Zealand North Island</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3787'>**NZ-NZS** – New Zealand South Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3613'>**PR** – Puerto Rico</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3768'>**US-CAL-BANC** – USA Balancing Authority Of Northern California</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3769'>**US-CAL-IID** – USA Imperial Irrigation District</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3770'>**US-CAL-LDWP** – USA Los Angeles Department Of Water And Power</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3771'>**US-CAL-TIDC** – USA Turlock Irrigation District</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3735'>**US-CAR-CPLE** – USA Duke Energy Progress East</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3736'>**US-CAR-CPLW** – USA Duke Energy Progress West</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3737'>**US-CAR-DUK** – USA Duke Energy Carolinas</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3738'>**US-CAR-SC** – USA South Carolina Public Service Authority</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3739'>**US-CAR-SCEG** – USA South Carolina Electric & Gas Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3733'>**US-CAR-YAD** – USA Alcoa Power Generating, Inc. Yadkin Division</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3740'>**US-CENT-SPA** – USA Southwestern Power Administration</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3741'>**US-FLA-FMPP** – USA Florida Municipal Power Pool</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3742'>**US-FLA-FPC** – USA Duke Energy Florida Inc</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3743'>**US-FLA-FPL** – USA Florida Power & Light Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3744'>**US-FLA-GVL** – USA Gainesville Regional Utilities</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3745'>**US-FLA-HST** – USA City Of Homestead</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3746'>**US-FLA-JEA** – USA Jacksonville Electric Authority</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3342'>**US-FLA-NSB** – USA Utilities Commission Of New Smyrna Beach</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3747'>**US-FLA-SEC** – USA Seminole Electric Cooperative</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3748'>**US-FLA-TAL** – USA City Of Tallahassee</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3749'>**US-MIDW-AECI** – USA Associated Electric Cooperative, Inc.</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3344'>**US-MIDW-EEI** – USA Electric Energy, Inc.</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3750'>**US-MIDW-GLHB** – USA GridLiance</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3751'>**US-MIDW-LGEE** – USA Louisville Gas And Electric Company And Kentucky Utilities</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3772'>**US-NW-AVA** – USA Avista Corporation</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3773'>**US-NW-AVRN** – USA Avangrid Renewables Cooperative</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3774'>**US-NW-GCPD** – USA PUD No. 2 Of Grant County, Washington</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3775'>**US-NW-GRID** – USA Gridforce Energy Management, Llc</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3752'>**US-NW-GWA** – USA Naturener Power Watch, Llc (Gwa)</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3776'>**US-NW-IPCO** – USA Idaho Power Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3777'>**US-NW-NEVP** – USA Nevada Power Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3753'>**US-NW-PACE** – USA Pacificorp East</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3778'>**US-NW-PACW** – USA Pacificorp West</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3779'>**US-NW-PGE** – USA Portland General Electric Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3754'>**US-NW-PSCO** – USA Public Service Company Of Colorado</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3780'>**US-NW-PSEI** – USA Puget Sound Energy</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3781'>**US-NW-TPWR** – USA City Of Tacoma, Department Of Public Utilities, Light Division</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3295'>**US-NW-WACM** – USA Western Area Power Administration - Rocky Mountain Region</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3755'>**US-NW-WAUW** – USA Western Area Power Administration UGP West</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3756'>**US-NW-WWA** – USA Naturener Wind Watch, Llc</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3353'>**US-SE-AEC** – USA Powersouth Energy Cooperative</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3757'>**US-SE-SEPA** – USA Southeastern Power Administration</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3758'>**US-SW-AZPS** – USA Arizona Public Service Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3759'>**US-SW-DEAA** – USA Arlington Valley, LLC</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3760'>**US-SW-EPE** – USA El Paso Electric Company</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3761'>**US-SW-GRIF** – USA Griffith Energy, LLC</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3345'>**US-SW-GRMA** – USA Gila River Power, LLC</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3762'>**US-SW-HGMA** – USA New Harquahala Generating Company, LLC</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3763'>**US-SW-PNM** – USA Public Service Company Of New Mexico</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3764'>**US-SW-SRP** – USA Salt River Project</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3765'>**US-SW-WALC** – USA Western Area Power Administration - Desert Southwest Region</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3766'>**US-TEN-TVA** – USA Tennessee Valley Authority</a>
 
 ### Zones with warnings
 
@@ -76,12 +29,13 @@ Last updated: Tue, 08 Feb 2022 07:00:59 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **BA**<br>Bosnia and Herzegovina | <ul><li>Data for `consumption` parser was delayed with 23.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 23.0 hours (expected max 4 hours)</li></ul> |
+| **BA**<br>Bosnia and Herzegovina | <ul><li>Data for `consumption` parser was delayed with 47.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 47.0 hours (expected max 4 hours)</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **DE**<br>Germany | <ul><li>Data for `production` parser was delayed with 32.3 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
+| **FR**<br>France | <ul><li>Data for `production` parser was delayed with 8.3 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
@@ -99,7 +53,7 @@ Last updated: Tue, 08 Feb 2022 07:00:59 +0000
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HKD**<br>Japan Hokkaidō | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HR**<br>Japan Hokuriku | <ul><li>No recent data found for `price` parser</li></ul> |
-| **JP-KN**<br>Japan Kansai | <ul><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 7.5 hours (expected max 4 hours)</li></ul> |
+| **JP-KN**<br>Japan Kansai | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-KY**<br>Japan Kyūshū | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-SK**<br>Japan Shikoku | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -119,33 +73,6 @@ Last updated: Tue, 08 Feb 2022 07:00:59 +0000
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **SE**<br>Sweden | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-CAR-CPLE**<br>USA Duke Energy Progress East | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-CAR-CPLW**<br>USA Duke Energy Progress West | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-CAR-DUK**<br>USA Duke Energy Carolinas | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-CAR-SC**<br>USA South Carolina Public Service Authority | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-CAR-SCEG**<br>USA South Carolina Electric & Gas Company | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-CENT-SPA**<br>USA Southwestern Power Administration | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-FMPP**<br>USA Florida Municipal Power Pool | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-FPC**<br>USA Duke Energy Florida Inc | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-FPL**<br>USA Florida Power & Light Company | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-GVL**<br>USA Gainesville Regional Utilities | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-HST**<br>USA City Of Homestead | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-JEA**<br>USA Jacksonville Electric Authority | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-SEC**<br>USA Seminole Electric Cooperative | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-TAL**<br>USA City Of Tallahassee | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-MIDA-PJM**<br>USA PJM Interconnection, Llc | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-MIDW-AECI**<br>USA Associated Electric Cooperative, Inc. | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-MIDW-LGEE**<br>USA Louisville Gas And Electric Company And Kentucky Utilities | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-NW-NWMT**<br>USA Northwestern Energy | <ul><li>Data for `production` parser was delayed with 48.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-PACE**<br>USA Pacificorp East | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-NW-PSCO**<br>USA Public Service Company Of Colorado | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-NW-WACM**<br>USA Western Area Power Administration - Rocky Mountain Region | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-NW-WAUW**<br>USA Western Area Power Administration UGP West | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-AZPS**<br>USA Arizona Public Service Company | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-EPE**<br>USA El Paso Electric Company | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-PNM**<br>USA Public Service Company Of New Mexico | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-SRP**<br>USA Salt River Project | <ul><li>Data for `consumption` parser was delayed with 67.0 hours (expected max 30 hours)</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-TEN-TVA**<br>USA Tennessee Valley Authority | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-SW-SRP**<br>USA Salt River Project | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
