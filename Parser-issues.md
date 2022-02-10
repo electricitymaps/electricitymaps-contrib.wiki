@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 09 Feb 2022 07:02:00 +0000
+Last updated: Thu, 10 Feb 2022 07:00:41 +0000
 
 ### Zones with no recent electricity production data
 
@@ -17,11 +17,6 @@ Last updated: Wed, 09 Feb 2022 07:02:00 +0000
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3786'>**NZ-NZN** – New Zealand North Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3787'>**NZ-NZS** – New Zealand South Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3613'>**PR** – Puerto Rico</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3342'>**US-FLA-NSB** – USA Utilities Commission Of New Smyrna Beach</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3344'>**US-MIDW-EEI** – USA Electric Energy, Inc.</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3353'>**US-SE-AEC** – USA Powersouth Energy Cooperative</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3345'>**US-SW-GRMA** – USA Gila River Power, LLC</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3764'>**US-SW-SRP** – USA Salt River Project</a>
 
 ### Zones with warnings
 
@@ -29,15 +24,15 @@ Last updated: Wed, 09 Feb 2022 07:02:00 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **BA**<br>Bosnia and Herzegovina | <ul><li>Data for `consumption` parser was delayed with 47.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 47.0 hours (expected max 4 hours)</li></ul> |
+| **AR**<br>Argentina | <ul><li>Data for `production` parser was delayed with 21.8 hours (expected max 4 hours)</li></ul> |
+| **BA**<br>Bosnia and Herzegovina | <ul><li>Data for `consumption` parser was delayed with 71.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 71.0 hours (expected max 4 hours)</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **DE**<br>Germany | <ul><li>Data for `production` parser was delayed with 32.3 hours (expected max 4 hours)</li></ul> |
+| **DE**<br>Germany | <ul><li>Data for `production` parser was delayed with 17.3 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
-| **FR**<br>France | <ul><li>Data for `production` parser was delayed with 8.3 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
+| **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>Data for `price` parser was delayed with 8.0 hours (expected max 4 hours)</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
