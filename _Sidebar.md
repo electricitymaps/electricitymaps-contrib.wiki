@@ -21,3 +21,4 @@
 * [Carbon intensity calculations](https://github.com/electricityMap/electricitymap-contrib/wiki/Carbon-intensity-calculations)
 * [Emission factors](https://github.com/electricityMap/electricitymap-contrib/wiki/Emission-factors)
 * [Estimation methods](https://github.com/electricityMap/electricitymap-contrib/wiki/Estimation-methods)
+    * [Time Slicer Average](https://github.com/electricitymap/electricitymap-contrib/wiki/Time-Slicer-Average)
