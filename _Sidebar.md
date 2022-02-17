@@ -22,6 +22,6 @@
 * [Emission factors](https://github.com/electricityMap/electricitymap-contrib/wiki/Emission-factors)
 * [Estimation methods](https://github.com/electricityMap/electricitymap-contrib/wiki/Estimation-methods)
     * [Time Slicer Average](https://github.com/electricitymap/electricitymap-contrib/wiki/Time-Slicer-Average)
-    * [Construct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/)
-    * [Reconstruct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/)
+    * [Construct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/Construct-Breakdown)
+    * [Reconstruct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/Reconstruct-Breakdown)
 
