@@ -1,12 +1,11 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 02 Mar 2022 07:00:33 +0000
+Last updated: Thu, 03 Mar 2022 07:00:42 +0000
 
 ### Zones with no recent electricity production data
 
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3336'>**AL** – Albania</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3337'>**AM** – Armenia</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3820'>**AUS-TAS-KI** – Australia King Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3791'>**BA** – Bosnia and Herzegovina</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/934'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3060'>**GB-NIR** – Northern Ireland</a>
@@ -25,18 +24,17 @@ Last updated: Wed, 02 Mar 2022 07:00:33 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **AW**<br>Aruba | <ul><li>Data for `production` parser was delayed with 4.3 hours (expected max 4 hours)</li></ul> |
+| **AUS-TAS-KI**<br>Australia King Island | <ul><li>Data for `production` parser was delayed with 5.3 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **CA-YT**<br>Canada Yukon | <ul><li>Data for `production` parser was delayed with 69.0 hours (expected max 4 hours)</li></ul> |
-| **CR**<br>Costa Rica | <ul><li>Data for `production` parser was delayed with 20.0 hours (expected max 4 hours)</li></ul> |
+| **CH**<br>Switzerland | <ul><li>Data for `consumption` parser was delayed with 13.0 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **GB-ORK**<br>Great Britain Orkney Islands | <ul><li>Data for `production` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **GB-ORK**<br>Great Britain Orkney Islands | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
@@ -72,5 +70,4 @@ Last updated: Wed, 02 Mar 2022 07:00:33 +0000
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-MIDA-PJM**<br>USA PJM Interconnection, Llc | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
