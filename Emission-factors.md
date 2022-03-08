@@ -29,15 +29,15 @@ Here is an overview of the default emission factors used:
 
 | Mode              | Emission factor (gCO2eq/kWh) | Category            | Source                                      |
 |-------------------|------------------------------|---------------------|---------------------------------------------|
-| battery discharge | 301                          | Renewable (default) | World average intensity by electricityMap   |
-| biomass           | 230                          | Renewable           | IPCC 2014                                   |
-| coal              | 820                          | Fossil              | IPCC 2014                                   |
-| gas               | 490                          | Fossil              | IPCC 2014                                   |
-| geothermal        | 38                           | Renewable           | IPCC 2014                                   |
-| hydro             | 24                           | Renewable           | IPCC 2014                                   |
-| hydro discharge   | 301                          | Renewable (default) | World average intensity by electricityMap   |
-| nuclear           | 12                           | Low-carbon          | IPCC 2014                                   |
-| oil               | 650                          | Fossil              | [UK Parliamentary Office of Science and Technology](https://researchbriefings.files.parliament.uk/documents/POST-PN-268/POST-PN-268.pdf)                                   |
-| solar             | 45                           | Renewable           | IPCC 2014                                   |
-| unknown           | 700                          | Fossil              | Assumes thermal (coal, gas, oil or biomass) |
-| wind              | 11                           | Renewable           | IPCC 2014                                   |
+| battery discharge | TBD                          | Renewable (default) | World average intensity by electricityMap   |
+| biomass           | 0                          | Renewable           | [BEIS 2021](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1049346/2021-ghg-conversion-factors-methodology.pdf)                                   |
+| coal              | 760                          | Fossil              | IPCC 2014                                   |
+| gas               | 370                          | Fossil              | IPCC 2014                                   |
+| geothermal        | 0                           | Renewable           | IPCC 2014                                   |
+| hydro             | 0                           | Renewable           | IPCC 2014                                   |
+| hydro discharge   | TBD                          | Renewable (default) | World average intensity by electricityMap   |
+| nuclear           | 0                           | Low-carbon          | IPCC 2014                                   |
+| oil               | 406                          | Fossil              | [EIA 2020/BEIS 2021](https://docs.google.com/spreadsheets/d/1n0WHf_p9x7pAU7H-HJjWlYzs8w-ibA9_KtXE9yeGC1E/edit?usp=sharing)                                   |
+| solar             | 0                           | Renewable           | IPCC 2014                                   |
+| unknown           | TBD                          | Fossil              | Assumes thermal (coal, gas, oil or biomass) |
+| wind              | 0                           | Renewable           | IPCC 2014                                   |
