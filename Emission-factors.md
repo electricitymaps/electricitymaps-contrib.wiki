@@ -16,7 +16,7 @@ Here is an overview of the life-cycle _(default)_ emission factors used:
 | nuclear           | 12                           | Low-carbon          | IPCC 2014                                   |
 | oil               | 650                          | Fossil              | [UK Parliamentary Office of Science and Technology](https://researchbriefings.files.parliament.uk/documents/POST-PN-268/POST-PN-268.pdf)                                   |
 | solar             | 45                           | Renewable           | IPCC 2014                                   |
-| unknown           | 700                          | Fossil              | Assumes thermal (coal, gas, oil or biomass) |
+| unknown           | 700                          | Fossil              | [Assumes thermal (coal, gas, oil)](https://docs.google.com/spreadsheets/d/1T83oWbqX0LzyuKB2BA4NetxoX-YTWguWsadFhI9bTnI/edit?usp=sharing) |
 | wind              | 11                           | Renewable           | IPCC 2014                                   |
 
 
@@ -39,5 +39,5 @@ Here is an overview of the default emission factors used:
 | nuclear           | 0                           | Low-carbon          | IPCC 2014                                   |
 | oil               | 406                          | Fossil              | [EIA 2020/BEIS 2021](https://docs.google.com/spreadsheets/d/1n0WHf_p9x7pAU7H-HJjWlYzs8w-ibA9_KtXE9yeGC1E/edit?usp=sharing)                                   |
 | solar             | 0                           | Renewable           | IPCC 2014                                   |
-| unknown           | TBD                          | Fossil              | Assumes thermal (coal, gas, oil or biomass) |
+| unknown           | 575                          | Fossil              | [Assumes thermal (coal, gas, oil)](https://docs.google.com/spreadsheets/d/1T83oWbqX0LzyuKB2BA4NetxoX-YTWguWsadFhI9bTnI/edit?usp=sharing) |
 | wind              | 0                           | Renewable           | IPCC 2014                                   |
