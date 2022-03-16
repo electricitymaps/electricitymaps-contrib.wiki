@@ -44,8 +44,14 @@ If it's still not working, please create an issue where you include the output f
 
 4. Go to [http://localhost:8000/](http://localhost:8000/) and you should now see the map!
 
+5. You can run the mockserver to color the map by running:
+
+   ```
+   yarn run mockserver
+   ```
+
 Notes:
    - These steps only build with the English language (which will be faster as not all languages need to be built). To build all languages, change the `command` of the `web-watch-en` section of docker-compose.yml from `command: npm run watch-en` to `command: npm run watch`.
-   - The backend handles the calculation of carbon emissions. The map data displayed comes from a mock server providing dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v3/state).
+   - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v4/state).
 
 See [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for common issues and fixes when building the map locally.
