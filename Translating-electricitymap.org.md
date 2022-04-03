@@ -35,7 +35,7 @@ zoneShortName.IQ-KUR.countryName [Iraq]: Irak
 
 ### Using the GitHub editor
 
-1. Find the translation file [here](https://github.com/tmrowco/electricitymap-contrib/tree/master/web/locales) and open it.
+1. Find the translation file [here](https://github.com/electricitymap/electricitymap-contrib/tree/master/web/public/locales) and open it.
 2. Press the edit icon
 3. Make changes to the translation
 4. Open a pull request with your changes
