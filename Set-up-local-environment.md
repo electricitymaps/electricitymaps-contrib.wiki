@@ -21,7 +21,7 @@ You might need to have `zlib` and `libjpeg` installed on your machine.
 
 ### Having problems?
 
-First up, make sure you're using Python `3.8` (or `3.7`). Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
+First up, make sure you're using Python `3.8`. Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
 
 If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
 
