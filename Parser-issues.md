@@ -1,13 +1,14 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 05 Apr 2022 06:00:57 +0000
+Last updated: Wed, 06 Apr 2022 06:00:44 +0000
 
 ### Zones with no recent electricity production data
 
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3336'>**AL** – Albania</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3337'>**AM** – Armenia</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3942'>**AUS-TAS-KI** – Australia King Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3791'>**BA** – Bosnia and Herzegovina</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/934'>**BY** – Belarus</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3943'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3060'>**GB-NIR** – Northern Ireland</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3339'>**GT** – Guatemala</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3213'>**IN-UP** – India Uttar Pradesh</a>
@@ -26,12 +27,10 @@ Last updated: Tue, 05 Apr 2022 06:00:57 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **AUS-TAS-KI**<br>Australia King Island | <ul><li>Data for `production` parser was delayed with 72.0 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **CA-NS**<br>Canada Nova Scotia | <ul><li>Data for `production` parser was delayed with 21.0 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
