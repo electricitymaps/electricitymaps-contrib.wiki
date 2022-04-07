@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 06 Apr 2022 06:00:44 +0000
+Last updated: Thu, 07 Apr 2022 06:00:42 +0000
 
 ### Zones with no recent electricity production data
 
@@ -13,8 +13,6 @@ Last updated: Wed, 06 Apr 2022 06:00:44 +0000
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3339'>**GT** – Guatemala</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3213'>**IN-UP** – India Uttar Pradesh</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3278'>**MY-WM** – Malaysia Peninsula</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3786'>**NZ-NZN** – New Zealand North Island</a>
-- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3787'>**NZ-NZS** – New Zealand South Island</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3613'>**PR** – Puerto Rico</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3844'>**RU** – Russia</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3845'>**RU-1** – Russia Europe-Ural</a>
@@ -32,13 +30,14 @@ Last updated: Wed, 06 Apr 2022 06:00:44 +0000
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
+| **FR**<br>France | <ul><li>Data for `production` parser was delayed with 15.3 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
-| **IE**<br>Ireland | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **IE**<br>Ireland | <ul><li>Data for `consumption` parser was delayed with 27.5 hours (expected max 4 hours)</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IN-AP**<br>India Andhra Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-CT**<br>India Chhattisgarh | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -69,4 +68,5 @@ Last updated: Wed, 06 Apr 2022 06:00:44 +0000
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **US-FLA-JEA**<br>USA Jacksonville Electric Authority | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 30 hours)</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-MIDA-PJM**<br>USA PJM Interconnection, Llc | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
