@@ -21,6 +21,7 @@ This affects solar, biomass and hydro production.
 * The solar production is highly variable depending on meteorological conditions. To account for these variations, we multiply the already reported solar production by a given factor, that ensures that the estimated total solar production matches the reported solar production + unreported solar production aggregated into unknown. See details [here](https://colab.research.google.com/drive/1z6iD9N6AwEROCHYa4iHjvFrffkBCOCgK)
 * For hydro and biomass, the part of unknown attributed to each renewable mode is directly substracted from unknown and added to the respective mode.
 
+<img width="1000vw" alt="CH mode breakdown" src="https://user-images.githubusercontent.com/32778266/165346091-bc52602c-b204-4823-a456-ca40c7f1aac8.png">
 
 Finally, it is necessary to update the emission factor for the unknown Swiss production, as following these estimates, its makeup is modified significantly. See calculations [here](https://docs.google.com/spreadsheets/d/1FLHQ6e9Es08BIqX654BM3SEb_fuAk4k4O-6cmRXyw_E) that lead to an **average unknown emission factor of 383 gCO2eq/kWh** (lifecycle)
 
