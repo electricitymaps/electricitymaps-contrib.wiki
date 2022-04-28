@@ -1,6 +1,7 @@
 ## Technical requirements for data sources
 * Updated in real-time with less than 2 hours of delay. 
-	* Can have a longer delay, but then the country won’t be colored on the map
+	* Can have a longer delay, but then the country may noy be colored on the map
+        * Delays are stored in [zones.json](https://github.com/electricitymap/electricitymap-contrib/blob/master/config/zones.json)
 * Have a granularity of hourly or higher.
 * Contain a full breakdown of the production mix. 
 	* It is acceptable to have thermal production sources grouped as unknown.
