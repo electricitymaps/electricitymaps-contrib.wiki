@@ -47,6 +47,12 @@ We would then be able to generate the following daily aggregates. Only the 1st a
 
 Finally, when computing the weekly averages ...
 
+TODO: 
+
+Figure out
+- Should we weight by the number of points used in each lower aggregate
+- What to do for values that are weighted average?
+
 ## Weighted averaging
 
 Some values' aggregation relies on weighting respective contributions based on another variable. For example, the carbon intensity hourly figures for a given zone must be weighted by the hourly total consumption. This is explained by the composite nature of the carbon intensity, which is computed as the ratio of total emissions divided by total consumption.
