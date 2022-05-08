@@ -4,7 +4,7 @@ It might also be a good idea, to look through some old issues on [how other cont
 
 ## Running and testing parsers locally
 
-1. Set up your local [development environment](https://github.com/tmrowco/electricitymap-contrib/wiki/Building-a-new-parser/Set-up-local-environment.md)
+1. Set up your local [development environment](https://github.com/electricityMap/electricitymap-contrib/wiki/Set-up-local-environment)
 2. Ensure dependencies are installed:
    ```
    poetry install -E parsers
