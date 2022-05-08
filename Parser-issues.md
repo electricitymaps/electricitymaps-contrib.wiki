@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sat, 07 May 2022 06:00:31 +0000
+Last updated: Sun, 08 May 2022 06:00:29 +0000
 
 ### Zones with no recent electricity production data
 
@@ -10,6 +10,12 @@ Last updated: Sat, 07 May 2022 06:00:31 +0000
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3943'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3060'>**GB-NIR** – Northern Ireland</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3213'>**IN-UP** – India Uttar Pradesh</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4096'>**IT-CNO** – Italy Central North</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4097'>**IT-CSO** – Italy Central South</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4098'>**IT-NO** – Italy North</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4099'>**IT-SAR** – Italy Sardinia</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4100'>**IT-SIC** – Italy Sicily</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4101'>**IT-SO** – Italy South</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3997'>**LK** – Sri Lanka</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3998'>**NL** – Netherlands</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3999'>**PR** – Puerto Rico</a>
@@ -25,9 +31,9 @@ Last updated: Sat, 07 May 2022 06:00:31 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
+| **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li><li>No recent data found for `generationForecast` parser</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -38,19 +44,17 @@ Last updated: Sat, 07 May 2022 06:00:31 +0000
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
-| **IE**<br>Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **IE**<br>Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `generationForecast` parser</li><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IN-AP**<br>India Andhra Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-CT**<br>India Chhattisgarh | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-GJ**<br>India Gujarat | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-UP**<br>India Uttar Pradesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IT-CNO**<br>Italy Central North | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 55.0 hours (expected max 4 hours)</li></ul> |
-| **IT-CSO**<br>Italy Central South | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 55.0 hours (expected max 4 hours)</li></ul> |
-| **IT-NO**<br>Italy North | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 55.0 hours (expected max 4 hours)</li></ul> |
-| **IT-SAR**<br>Italy Sardinia | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 55.0 hours (expected max 4 hours)</li></ul> |
-| **IT-SIC**<br>Italy Sicily | <ul><li>Data for `production` parser was delayed with 55.0 hours (expected max 4 hours)</li></ul> |
-| **IT-SO**<br>Italy South | <ul><li>Data for `production` parser was delayed with 55.0 hours (expected max 4 hours)</li></ul> |
+| **IT-CNO**<br>Italy Central North | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
+| **IT-CSO**<br>Italy Central South | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
+| **IT-NO**<br>Italy North | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
+| **IT-SAR**<br>Italy Sardinia | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HKD**<br>Japan Hokkaidō | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -64,22 +68,16 @@ Last updated: Sat, 07 May 2022 06:00:31 +0000
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
-| **NO**<br>??? | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **NO-NO1**<br>Norway Southeast Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO2**<br>Norway Southwest Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO3**<br>Norway Middle Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO4**<br>Norway North Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO5**<br>Norway West Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
+| **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **SE**<br>Sweden | <ul><li>No recent data found for `price` parser</li></ul> |
-| **SI**<br>Slovenia | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **TH**<br>Thailand | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-FLA-JEA**<br>USA Jacksonville Electric Authority | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 30 hours)</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-SE-SEPA**<br>USA Southeastern Power Administration | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 30 hours)</li></ul> |
