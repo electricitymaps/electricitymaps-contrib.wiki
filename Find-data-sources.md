@@ -1,3 +1,5 @@
+__Find the list of existing data sources [here](https://github.com/electricitymap/electricitymap-contrib/blob/master/DATA_SOURCES.md)__
+
 ## Before you start
 
 Make sure to search old issues, to make sure that a data source doesn't already exist! Additionally, make sure that we do not already have a data source in place. Just because a country is grey does not mean that we don't have a data source. It can just mean that the parser is down at the moment.
