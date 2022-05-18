@@ -15,6 +15,7 @@ You can now run a few different commands:
 ```
 poetry run lint # linting
 poetry run test # run unit tests
+poetry run check # run both linting and tests
 ```
 
 You might need to have `zlib` and `libjpeg` installed on your machine.
@@ -24,6 +25,22 @@ You might need to have `zlib` and `libjpeg` installed on your machine.
 First up, make sure you're using Python `3.8`. Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
 
 If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
+
+## Code formatting
+
+Your code contributions can't be merged with the codebase unless they respect the electricityMap contrib code formatting.
+
+To check whether you code respects the formatting, you can run 
+
+```bash
+poetry run check
+```
+
+If you see that your code fails the formatting check, you can autoformat it by running:
+
+```bash
+poetry run format
+```
 
 ## Running the frontend map
 
