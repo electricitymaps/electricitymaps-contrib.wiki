@@ -22,4 +22,15 @@ And voila 🪄
 
 ## JS code formatting
 
-TODO
+To manually format and lint things, use
+
+```bash
+yarn lint --fix 
+```
+
+Or add the following setting if using VSCode:
+```
+"editor.codeActionsOnSave": {
+  "source.fixAll.eslint": true
+}
+```
