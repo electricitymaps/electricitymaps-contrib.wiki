@@ -15,6 +15,7 @@
     * [Translating electricitymap.org](https://github.com/electricityMap/electricitymap-contrib/wiki/Translating-electricitymap.org)
     * [Getting API tokens](https://github.com/electricityMap/electricitymap-contrib/wiki/Create-tokens)
     * [Editing world geometries](https://github.com/electricitymap/electricitymap-contrib/wiki/Edit-world-geometries)
+    * [Format your code contribution](https://github.com/electricitymap/electricitymap-contrib/wiki/Format-your-code-contribution)
 * [Troubleshooting](https://github.com/electricityMap/electricitymap-contrib/wiki/Troubleshooting)
 # Methodology
 * [Data sources](https://github.com/electricityMap/electricitymap-contrib/blob/master/DATA_SOURCES.md)
