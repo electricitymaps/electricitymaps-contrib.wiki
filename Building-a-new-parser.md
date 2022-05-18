@@ -1,13 +1,54 @@
-A parser is a python3 script that defines one or more functions that fetch data for a particular zone and/or exchange. 
+A parser is a python script that defines one or more functions that fetch data for a particular zone and/or exchange. 
 
-A parser should return a dictionary or a list of dictionaries if multiple time values can be fetched. The backend will automatically update past values properly.
+## Return value signature
 
-Most of the functions contain the following arguments:
+A parser should return a **dictionary** or a **list of dictionaries** if multiple time values can be fetched. The backend will automatically update past values properly.
 
+Each dictionary represents a parser event, a data point that provides the value returned by the parser for a given datetime. The expected format for a parser event follows:
+
+```python
+{
+    'datetime': '2017-01-01T00:00:00Z',
+    'source': 'mysource.com',
+    ***values
+}
+```
+
+.
+
+For parsers that return data for only a given zone (ex: production data), a zone key identifier must also be provided,
+
+
+```python
+{
+    'zoneKey': 'DE',
+    'datetime': '2017-01-01T00:00:00Z',
+    'source': 'mysource.com',
+    ***values
+}
+```
+
+and for exchange parsers, the zone identifier are sorted zone keys,
+
+```python
+{
+    'sortedZoneKeys': 'DE->FR',
+    'datetime': '2017-01-01T00:00:00Z',
+    'source': 'mysource.com',
+    ***values
+}
+```
+
+## Parser arguments
+
+All parsers must contain the following arguments:
+
+  - zone key information. `zone_key` if the parser only fetches data for single zone. `zone_key1` and `zone_key2` if the parser fetches data for an exchange.
   - `session`: a [python request](https://2.python-requests.org/en/master/) session that you can re-use to make HTTP requests.
   - `target_datetime`: used to fetch historical data when available.
   - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
 
+See below for complete signatures
 
 
 ## Zone functions
@@ -16,7 +57,7 @@ Most of the functions contain the following arguments:
 Return the consumption at the current time, in the following format:
 
 ```python
-def fetch_consumption(zone_key, session=None, logger=None):
+def fetch_consumption(zone_key, session=None, target_datetime=None, logger=None):
     return {
         'zoneKey': zone_key,
         'datetime': '2017-01-01T00:00:00Z',
@@ -79,7 +120,7 @@ def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=N
 
 The `production` values (MW) should never be negative. Use `None`, or omit the key if a specific production mode is not known.
 
-`storage` values can be both positive (when storing energy) or negative (when the storage is emptied).
+`storage` values can be both positive (when storing energy) or negative (when the storage is discharged).
 
 `capacity` values represent the installed capacity (MW) for each production mode.
 
