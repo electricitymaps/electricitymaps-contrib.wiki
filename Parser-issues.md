@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sat, 11 Jun 2022 06:00:34 +0000
+Last updated: Sun, 12 Jun 2022 06:00:32 +0000
 
 ### Zones with no recent electricity production data
 
@@ -19,24 +19,24 @@ Last updated: Sat, 11 Jun 2022 06:00:34 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **AUS-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 26.0 hours (expected max 4 hours)</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AUS-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 50.0 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CH**<br>Switzerland | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
-| **ES-CN-FVLZ**<br>Spain Fuerteventura/Lanzarote | <ul><li>Data for `consumption` parser was delayed with 46.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-GC**<br>Spain Gran Canaria | <ul><li>Data for `consumption` parser was delayed with 46.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-HI**<br>Spain El Hierro | <ul><li>Data for `consumption` parser was delayed with 46.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-IG**<br>Spain Isla de la Gomera | <ul><li>Data for `consumption` parser was delayed with 46.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-LP**<br>Spain La Palma | <ul><li>Data for `consumption` parser was delayed with 46.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-TE**<br>Spain Tenerife | <ul><li>Data for `consumption` parser was delayed with 46.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-FO**<br>Spain Formentera | <ul><li>Data for `consumption` parser was delayed with 46.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-IZ**<br>Spain Ibiza | <ul><li>Data for `consumption` parser was delayed with 46.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-MA**<br>Spain Mallorca | <ul><li>Data for `consumption` parser was delayed with 46.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-ME**<br>Spain Menorca | <ul><li>Data for `consumption` parser was delayed with 46.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 46.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-FVLZ**<br>Spain Fuerteventura/Lanzarote | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-GC**<br>Spain Gran Canaria | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-HI**<br>Spain El Hierro | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-IG**<br>Spain Isla de la Gomera | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-LP**<br>Spain La Palma | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-TE**<br>Spain Tenerife | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-FO**<br>Spain Formentera | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-IZ**<br>Spain Ibiza | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-MA**<br>Spain Mallorca | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-IB-ME**<br>Spain Menorca | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
@@ -62,12 +62,7 @@ Last updated: Sat, 11 Jun 2022 06:00:34 +0000
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
-| **NO**<br>??? | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **NO-NO1**<br>Norway Southeast Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO2**<br>Norway Southwest Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO3**<br>Norway Middle Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO4**<br>Norway North Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
-| **NO-NO5**<br>Norway West Norway | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
+| **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -78,15 +73,6 @@ Last updated: Sat, 11 Jun 2022 06:00:34 +0000
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-FLA-TEC**<br>USA Tampa Electric Company | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 30 hours)</li></ul> |
-| **US-MIDW-MISO**<br>USA Midcontinent Independent Transmission System Operator, Inc. | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-BPAT**<br>USA Bonneville Power Administration | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-CHPD**<br>USA PUD No. 1 Of Chelan County | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-DOPD**<br>USA PUD No. 1 Of Douglas County | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-GCPD**<br>USA PUD No. 2 Of Grant County, Washington | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
-| **US-NW-SCL**<br>USA Seattle City Light | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SE-SOCO**<br>USA Southern Company Services, Inc. - Trans | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 30 hours)</li></ul> |
 | **US-SW-SRP**<br>USA Salt River Project | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-TEPC**<br>USA Tucson Electric Power Company | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
-| **US-TEX-ERCO**<br>USA Electric Reliability Council Of Texas, Inc. | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 30 hours)</li></ul> |
+| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
