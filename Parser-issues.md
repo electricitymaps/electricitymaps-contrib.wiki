@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sun, 12 Jun 2022 06:00:32 +0000
+Last updated: Mon, 13 Jun 2022 06:00:58 +0000
 
 ### Zones with no recent electricity production data
 
@@ -8,6 +8,16 @@ Last updated: Sun, 12 Jun 2022 06:00:32 +0000
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3791'>**BA** – Bosnia and Herzegovina</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3943'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4190'>**CR** – Costa Rica</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4239'>**ES-CN-FVLZ** – Spain Fuerteventura/Lanzarote</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4240'>**ES-CN-GC** – Spain Gran Canaria</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4241'>**ES-CN-HI** – Spain El Hierro</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4242'>**ES-CN-IG** – Spain Isla de la Gomera</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4243'>**ES-CN-LP** – Spain La Palma</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4244'>**ES-CN-TE** – Spain Tenerife</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4245'>**ES-IB-FO** – Spain Formentera</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4246'>**ES-IB-IZ** – Spain Ibiza</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4247'>**ES-IB-MA** – Spain Mallorca</a>
+- <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4248'>**ES-IB-ME** – Spain Menorca</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3997'>**LK** – Sri Lanka</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/3999'>**PR** – Puerto Rico</a>
 - <a href='https://github.com/electricitymap/electricitymap-contrib/issues/4222'>**TR** – Turkey</a>
@@ -19,24 +29,24 @@ Last updated: Sun, 12 Jun 2022 06:00:32 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **AUS-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 50.0 hours (expected max 4 hours)</li></ul> |
+| **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **AUS-WA**<br>Australia Western Australia | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **CH**<br>Switzerland | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **DK**<br>Denmark | <ul><li>No recent data found for `price` parser</li></ul> |
-| **ES-CN-FVLZ**<br>Spain Fuerteventura/Lanzarote | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-GC**<br>Spain Gran Canaria | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-HI**<br>Spain El Hierro | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-IG**<br>Spain Isla de la Gomera | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-LP**<br>Spain La Palma | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-CN-TE**<br>Spain Tenerife | <ul><li>Data for `consumption` parser was delayed with 70.2 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-FO**<br>Spain Formentera | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-IZ**<br>Spain Ibiza | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-MA**<br>Spain Mallorca | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
-| **ES-IB-ME**<br>Spain Menorca | <ul><li>Data for `consumption` parser was delayed with 70.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 70.2 hours (expected max 4 hours)</li></ul> |
+| **ES-CN-FVLZ**<br>Spain Fuerteventura/Lanzarote | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-CN-GC**<br>Spain Gran Canaria | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-CN-HI**<br>Spain El Hierro | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-CN-IG**<br>Spain Isla de la Gomera | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-CN-LP**<br>Spain La Palma | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-CN-TE**<br>Spain Tenerife | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-IB-FO**<br>Spain Formentera | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-IB-IZ**<br>Spain Ibiza | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-IB-MA**<br>Spain Mallorca | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **ES-IB-ME**<br>Spain Menorca | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
@@ -75,4 +85,4 @@ Last updated: Sun, 12 Jun 2022 06:00:32 +0000
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SW-SRP**<br>USA Salt River Project | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
+| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 71.0 hours (expected max 30 hours)</li></ul> |
