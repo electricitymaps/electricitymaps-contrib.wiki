@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 15 Jun 2022 06:01:30 +0000
+Last updated: Thu, 16 Jun 2022 06:00:23 +0000
 
 ### Zones with no recent electricity production data
 
@@ -30,12 +30,12 @@ Last updated: Wed, 15 Jun 2022 06:01:30 +0000
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **AUS-NSW**<br>Australia New South Wales | <ul><li>Data for `price` parser was delayed with 33.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 34.0 hours (expected max 4 hours)</li></ul> |
-| **AUS-QLD**<br>Australia Queensland | <ul><li>Data for `price` parser was delayed with 33.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 34.0 hours (expected max 4 hours)</li></ul> |
-| **AUS-SA**<br>Australia South Australia | <ul><li>Data for `price` parser was delayed with 33.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 34.0 hours (expected max 4 hours)</li></ul> |
-| **AUS-TAS**<br>Australia Tasmania | <ul><li>Data for `price` parser was delayed with 33.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 34.0 hours (expected max 4 hours)</li></ul> |
-| **AUS-VIC**<br>Australia Victoria | <ul><li>Data for `price` parser was delayed with 33.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 34.0 hours (expected max 4 hours)</li></ul> |
-| **AUS-WA**<br>Australia Western Australia | <ul><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.5 hours (expected max 4 hours)</li></ul> |
+| **AUS-NSW**<br>Australia New South Wales | <ul><li>Data for `price` parser was delayed with 57.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 58.0 hours (expected max 4 hours)</li></ul> |
+| **AUS-QLD**<br>Australia Queensland | <ul><li>Data for `price` parser was delayed with 57.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 58.0 hours (expected max 4 hours)</li></ul> |
+| **AUS-SA**<br>Australia South Australia | <ul><li>Data for `price` parser was delayed with 57.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 58.0 hours (expected max 4 hours)</li></ul> |
+| **AUS-TAS**<br>Australia Tasmania | <ul><li>Data for `price` parser was delayed with 57.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 58.0 hours (expected max 4 hours)</li></ul> |
+| **AUS-VIC**<br>Australia Victoria | <ul><li>Data for `price` parser was delayed with 57.6 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 58.0 hours (expected max 4 hours)</li></ul> |
+| **AUS-WA**<br>Australia Western Australia | <ul><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 57.5 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -75,7 +75,7 @@ Last updated: Wed, 15 Jun 2022 06:01:30 +0000
 | **JP-TH**<br>Japan Tōhoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **ME**<br>Montenegro | <ul><li>No recent data found for `price` parser</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **NO**<br>??? | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -90,4 +90,4 @@ Last updated: Wed, 15 Jun 2022 06:01:30 +0000
 | **US-FLA-NSB**<br>USA Utilities Commission Of New Smyrna Beach | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SE-AEC**<br>USA Powersouth Energy Cooperative | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SW-SRP**<br>USA Salt River Project | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 47.0 hours (expected max 30 hours)</li></ul> |
+| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 71.0 hours (expected max 30 hours)</li></ul> |
