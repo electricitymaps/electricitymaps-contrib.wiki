@@ -21,6 +21,7 @@
 * [Data sources](https://github.com/electricityMap/electricitymap-contrib/blob/master/DATA_SOURCES.md)
 * [Carbon intensity calculations](https://github.com/electricityMap/electricitymap-contrib/wiki/Carbon-intensity-calculations)
 * [Emission factors](https://github.com/electricityMap/electricitymap-contrib/wiki/Emission-factors)
+* [Historical aggregates](https://github.com/electricitymap/electricitymap-contrib/wiki/Historical-aggregates/)
 * [Estimation methods](https://github.com/electricityMap/electricitymap-contrib/wiki/Estimation-methods)
     * [Time Slicer Average](https://github.com/electricitymap/electricitymap-contrib/wiki/Time-Slicer-Average)
     * [Construct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/Construct-Breakdown)
