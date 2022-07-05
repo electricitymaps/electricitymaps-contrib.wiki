@@ -29,25 +29,29 @@ If it's still not working, please create an issue where you include the output f
 ## Setup frontend environment
 1. Ensure you have [nodejs](https://nodejs.org/) 14.15 or higher installed.
 2. Run: 
-```bash
-npm install --global yarn
-```
+
+   ```bash
+   npm install --global yarn
+   ```
 3. In the web folder run:
-```bash
-yarn install
-```
+
+   ```bash
+   yarn install
+   ```
 ### Running the frontend map
 There are two ways to run the frontend map the quickest and easiest way is to use snowpack and the second way is to use the docker container.
 #### Snowpack
 1. Run the following command in the web folder:
-```bash
-yarn run develop
-```
+
+   ```bash
+   yarn run develop
+   ```
 2. Go to [http://localhost:8080/](http://localhost:8080/) and you should see the map!
 3. Color the map by opening a new terminal in the web folder and starting the mockserver with the following command:
-```bash
-yarn run mockserver
-```
+
+   ```bash
+   yarn run mockserver
+   ```
 
 #### Docker
 1. Install [docker](https://docs.docker.com/engine/install/)
