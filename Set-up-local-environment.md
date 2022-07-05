@@ -20,6 +20,8 @@ poetry run check # run both linting and tests
 
 You might need to have `zlib` and `libjpeg` installed on your machine.
 
+To ensure all dependencies required by opencv are installed, you can might need to run `apt-get update && apt-get install -y python3-opencv`
+
 ### Having problems?
 
 First up, make sure you're using Python `3.8`. Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
