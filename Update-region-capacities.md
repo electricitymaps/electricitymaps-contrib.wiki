@@ -2,4 +2,4 @@ If you want to update or add production capacities for a region, go to the [zone
 
 Remember to update the source in [DATA_SOURCES.md](https://github.com/tmrowco/electricitymap-contrib/blob/master/DATA_SOURCES.md).
 
-Are you editing the numbers in the Github interface directly and you have to also update `DATA_SOURCES.md`? Here's a [small guide on how to edit multiple files on Gituhb in the browser](https://webapps.stackexchange.com/a/95961).
+Are you editing the numbers in the GitHub interface directly and you have to also update `DATA_SOURCES.md`? Here's a [small guide on how to edit multiple files on GitHub in the browser](https://webapps.stackexchange.com/a/95961).
