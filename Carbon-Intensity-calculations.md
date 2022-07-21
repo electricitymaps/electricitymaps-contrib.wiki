@@ -3,3 +3,26 @@ The carbon intensity of each country is measured from the perspective of a consu
 The carbon intensity of each type of power plant takes into account emissions arising from the whole life cycle of the plant (construction, fuel production, operational emissions, and decommissioning). The carbon intensity factors used in is further explained here.
 
 Each country has a CO<sub>2</sub> mass flow that depends on neighbouring countries. In order to determine the carbon footprint of each country, the set of coupled CO<sub>2</sub> mass flow balance equations of each countries must be solved simultaneously. This is done by solving the linear system of equations defining the network of greenhouse gas exchanges. Take a look at this [blog post](https://electricitymap.org/blog/flow-tracing/) for a deeper explanation. We also published our methodology [here](https://arxiv.org/abs/1812.06679).
+
+## Storage
+
+Some zones have storage capacities installed to balance their grids. Storage today mostly comes in the form of utility scale batteries and pumped hydro, which are the only two supported types of storage on Electricity Maps.
+
+**Storage and discharges affect the carbon intensity of the electricity grid**. To understand why, imagine a grid with a coal power plant, a wind turbine, a utility scale battery and a consumer whose demand equals the production plus the discharge minus the storage on the grid. 
+
+Imagine that at an hour h<sub>0</sub>, the wind turbine produces 10 units of energy, of which 7 are consumed and 3 are stored. The intensity of the consumed electricity is thus equal to the intensity of the electricity produced by the wind turbine.
+
+Now imagine that at a subsequent hour h<sub>1</sub>, there is no more wind, and that the consumer still requires 7 units of electricity. The coal power plant can be turned on, providing 4 units of electricity, and the rest can be supplied by discharging the battery with 3 units. To compute the carbon intensity of the electricity on the grid, one must now make a weighted average of the carbon intensity of the electricity coming from the coal power plant and of the discharged electricity. The discharged electricity is only made up of wind, so we end up with a carbon intensity that is 4/7th that of the coal electricity and 3/7th of the wind.
+
+That's how the storage affects the carbon intensity of the electricity on the grid.
+
+Essentially, storage has the same effects as exchanges. One can see a storage system as a neighbour of the main grid, with which it can exchange electricity. See figure below.
+In practice, with real world electricity systems, it is much harder to track the exact content, and hence, carbon intensity, of the stored and discharged electricity.
+We therefore resort to using at Electricity Maps an approximation. We compute the average carbon intensity of the electricity at times when storage systems were charged, weighted by the amount of electricity stored to obtain the average carbon intensity of the discharged electricity. See https://github.com/electricitymap/electricitymap-contrib/blob/master/config/co2eq_parameters_lifecycle.json
+
+
+When we subsequently compute the carbon intensity of electricity on a given grid with storage, we consider discharges as an "import" of electricity, which has the intensity of the average electricity stored. 
+
+
+![storage as an import](https://user-images.githubusercontent.com/32778266/180237354-3f6f5415-c3fc-4dfb-b67b-efd7cc8d9f17.png)
+
