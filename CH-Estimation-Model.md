@@ -2,7 +2,7 @@
 
 The data fetched from ENTSO-E for CH is incomplete. For example, it is known that Switzerland has a lot of small run-of-river plants that are so small that they do not have to report live data, so that this data is not available. A first initiative was implemented to account for this missing data, as seen [here](https://github.com/electricitymap/electricitymap-contrib/pull/2898). As a result, the missing production data was aggregated into the unknown production mode, whose emission factor was adapted to reflect the makeup of that unreported production. Members of the Swiss Bureau of Energy (SFOE) vetted this value.
 
-While this approach provides accurate carbon intensity values for the electricity on the Swiss grid, **it prevents electricityMap to provide accurate values for the share of electricity coming from renewable sources**.
+While this approach provides accurate carbon intensity values for the electricity on the Swiss grid, **it prevents Electricity Maps from providing accurate values for the share of electricity coming from renewable sources**.
 
 For example, looking at a snapshot of the mix:
 
