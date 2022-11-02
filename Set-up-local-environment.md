@@ -20,7 +20,7 @@ poetry run check # run both linting and tests
 
 You might need to have `zlib` and `libjpeg` installed on your machine.
 
-To ensure all dependencies required by opencv are installed, you can might need to run `apt-get update && apt-get install -y python3-opencv`
+To ensure all dependencies required by opencv are installed, you can run `apt-get update && apt-get install -y python3-opencv`
 
 ### Having problems?
 
