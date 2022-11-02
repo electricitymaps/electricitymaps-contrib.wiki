@@ -7,6 +7,8 @@ This document outlines the estimation methodologies that electricityMap uses to 
 * [**Reconstruct Breakdown**](https://github.com/electricitymap/electricitymap-contrib/wiki/Reconstruct-Breakdown) is used to re-construct production breakdown for zones where the real-time hourly data we obtain from public sources is either too unreliable or incomplete to be integrated as is into electricityMap.
 * Zone specific models:
   * [**CH**](https://github.com/electricitymap/electricitymap-contrib/wiki/CH-Estimation-Model)
+  * [**NL**](https://github.com/electricitymap/electricitymap-contrib/wiki/NL-Estimation-Model)
+
 
 ## Estimated zones
 
