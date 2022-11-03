@@ -9,3 +9,8 @@ For other zones for which granular emissions are not available, default emission
 * Default emission factors
 * US emission factors
 * EU emission factors
+
+Using regional emission factors increases the accuracy and quality of Electricity Maps' data. We are open to contributions to continuously enhance our dataset. In order to be added on the map, the data submission must follow these guidelines: 
+*
+*
+*
