@@ -12,4 +12,5 @@ The figure below shows the difference between the US average lifecycle emission 
 
 **Figure 1:** Comparison of US lifecycle emission factors and default lifecycle factors
 
-<img width="660" alt="image" src="https://user-images.githubusercontent.com/107848894/199741607-6569d2aa-82c7-4999-819f-1c562ce40b4e.png">
+<img width="634" alt="image" src="https://user-images.githubusercontent.com/107848894/199745687-56c775fa-4875-4151-966d-d85e57798788.png">
+
