@@ -18,5 +18,6 @@ The figure below shows the difference between the European average lifecycle emi
 
 **Figure 1:** Comparison of European lifecycle emission factors and default lifecycle factors
 
-<img width="660" alt="image" src="https://user-images.githubusercontent.com/107848894/199713757-fba10128-2024-4d24-817a-4f6abf4f4b75.png">
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/107848894/199747149-44371552-dd5b-4670-a7ef-6ecaa7308c40.png">
+
 
