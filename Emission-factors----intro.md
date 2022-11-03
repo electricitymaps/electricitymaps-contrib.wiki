@@ -2,9 +2,7 @@ The carbon-intensity factors used The emission factors used for the map are comp
 
 These carbon-intensity factors are computed in two different ways.  
 
-For some zones, direct power plant emissions are available. This is the case for the Unites States and the European Union. Carbon-intensity factors can be calculated at the regional level according to the methodology detailed in the corresponding wiki page. 
-
-For other zones for which granular emissions are not available, default emission factors are used. 
+For some zones, direct power plant emissions are available. This is the case for the Unites States and the European Union. Carbon-intensity factors can be calculated at the regional level according to the methodology detailed in the corresponding wiki page. For other zones for which granular emissions are not available, default emission factors are used. 
 
 * [Default emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Emission-factors)
 * [US emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/US-emission-factors)
