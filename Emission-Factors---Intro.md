@@ -13,5 +13,5 @@ For other zones for which granular emissions are not available, default emission
 Using regional emission factors increases the accuracy and quality of Electricity Maps' data. We are open to contributions to continuously enhance our dataset. In order to be added on the map, the data submission must follow these guidelines: 
 * [Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
 * Create a pull request with the following:
-> *[Zone configuration file](https://github.com/electricitymaps/electricitymaps-contrib/tree/master/config/zones) is updated
-> *[DATA_SOURCES.md](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/DATA_SOURCES.md) is updated
+> [Zone configuration file](https://github.com/electricitymaps/electricitymaps-contrib/tree/master/config/zones) is updated
+> [DATA_SOURCES.md](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/DATA_SOURCES.md) is updated
