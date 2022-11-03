@@ -1,0 +1,19 @@
+The European Commission publishes verified emissions and allocations for all installations included in the EU emissions trading scheme (EU-ETS). This dataset is updated on an annual basis and is available [here](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets/union-registry_en). This dataset includes emissions and allocations for all EU thermal power plants.
+
+ENTSO-E publishes generation per unit for the majority of European transmission system operators (TSO). 
+
+Extracting data from 2021, the ENTSO-E power plants were matched to the corresponding installations in the EU-ETS dataset. The carbon intensity of the power plant can then be calculated. Power plant carbon intensities are then averaged per mode to get regional emission factors at the zone level.
+
+For zones for which generation per unit data is not available, the emission factors used will be the average of all available factors. These factors will be the EU average emission factors. 
+
+The methodology to compute the EU direct emission factors is detailed in this following notebook: [EU_emission_factors.ipynb](https://drive.google.com/file/d/15UeUHyhcjVw8fGLc0Zx_HELSx20cw_-e/view?usp=sharing) 
+All the dataset used in the process are available. They include the following: 
+* ENTSO-E generation per unit for 2021 ([csv](https://drive.google.com/file/d/1g3n3SsecqU19ks_YgAISbmSqmovnEGOP/view?usp=share_link))
+* EU-ETS allocations and verified emissions ([csv](https://drive.google.com/file/d/1eGsLkodrG3ZfvfWSlFllmiItGHU_Lmky/view?usp=share_link))
+* Power plants mapped manually ([csv](https://drive.google.com/file/d/14tVoxM-iADBR1VO5zvqV8bptdXkZlPVH/view?usp=share_link))
+* Heat allocation model ([spreadsheet](https://docs.google.com/spreadsheets/d/1iBxG626cH1l4sGdqUOLBB47YS1EStWlEfycULGqytRE/edit?usp=share_link))
+
+**Figure 1:** Evolution of lifecycle emission factors for Europe
+
+<img width="660" alt="image" src="https://user-images.githubusercontent.com/107848894/199713757-fba10128-2024-4d24-817a-4f6abf4f4b75.png">
+
