@@ -1,4 +1,4 @@
-The US Environment Protection Agency publishes the Emissions & Generation Resource Integrated Database (eGRID) every year. the eGRID data  includes generation, emissions among other attributes for almost all power plants on the US territory.
+The US Environment Protection Agency publishes the Emissions & Generation Resource Integrated Database (eGRID) every year. The eGRID data  includes generation, emissions among other attributes for almost all power plants on the US territory. The dataset is available [here](https://www.epa.gov/egrid/download-data).
 
 To compute regional emission factors for the US, each power plant in the eGRID dataset was matched to the corresponding Electricity Maps zone. Carbon intensities for all the plants in a zone are then aggregated to create the emissions factors per production mode per zone.
 
