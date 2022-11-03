@@ -6,9 +6,9 @@ For some zones, direct power plant emissions are available. This is the case for
 
 For other zones for which granular emissions are not available, default emission factors are used. 
 
-* Default emission factors
-* US emission factors
-* EU emission factors
+* [Default emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Emission-factors)
+* [US emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/US-emission-factors)
+* [European emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/EU-emission-factors)
 
 Using regional emission factors increases the accuracy and quality of Electricity Maps' data. We are open to contributions to continuously enhance our dataset. In order to be added on the map, the data submission must follow these guidelines: 
 * [Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
