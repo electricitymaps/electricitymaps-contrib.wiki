@@ -21,7 +21,25 @@ The figure below shows the difference between the US average lifecycle emission 
 
 # Upstream emissions 
 
+Upstream emissions represent all lifecycle emissions that are not directly generated during the operation of power plants.
+
 ## Coal
 
+The coal upstream emissions are generated from the data that was aggregated for Oberschelp, Christopher, et al. "Global emission hotspots of coal power generation." Nature Sustainability 2.2 (2019): 113-121.
+
+They provide a comprehensive [dataset](https://data.mendeley.com/datasets/dm3rjb9ymc/1) for worldwide upstream coal emissions.
+
 ## Solar
+
+Solar upstream emissions were computed using the [INCER-ACV](http://viewer.webservice-energy.org/incer-acv/app/) tool. Developed by [the French Agency for Ecological Transition](https://www.ademe.fr/en/frontpage/), it allows to compute lifecycle (and thus upstream) emission factors for photovoltaic solar based on average solar irradiance of a zone.
+
+## Biomass
+
+Direct biomass emissions are generally accounted as 0 (See [BEIS 2021]). We have therefore accounted reported emissions from power plants as upstream emissions.
+
+# Acknowledgements
+
+* Thomas Gibon for helping Electricity Maps identify some of these key data sources and for validating the methodology
+* Dave Jones and [Ember](https://ember-climate.org/) for reviewing the methodology
+
 
