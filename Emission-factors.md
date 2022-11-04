@@ -1,12 +1,49 @@
-The carbon-intensity factors used The emission factors used for the map are computed through life-cycle analysis. Emissions resulting from the extraction of resources required to build up installed capacity, emissions from direct operations, and end-of-life related emissions are all accounted for. For some commercial purposes, we also support operational emission factors. These emission factors only account for emissions that directly result from the operation of a given electricity source.
+# What are emission factors?
 
-These carbon-intensity factors are computed in two different ways.  
+Emission factors are used to compute emissions related to electricity consumption with the simple formula:
 
-For some zones, direct power plant emissions are available. This is the case for the Unites States and the European Union. Carbon-intensity factors can be calculated at the regional level according to the methodology detailed in the corresponding wiki page. For other zones for which granular emissions are not available, default emission factors are used. 
+```mermaid
+graph LR;
+    classDef cons fill:#93973F,stroke:#000000,stroke-width:1px,color:#ffffff;
+    classDef emissionfactor fill:#688842,stroke:#000000,stroke-width:2px,color:#ffffff;
+    classDef emission fill:#126846,stroke:#000000,stroke-width:2px,color:#ffffff;
+    A("Consumption (kWh)"):::cons ---|<span style='font-size:160%'>X</span>| B("Emission factor (gCO2eq/kWh)");
+    B:::emissionfactor --> |<span style='font-size:220%'>=</span>| C("Emissions (gCO2eq)"):::emission;
+    
+```
 
-* [Default emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Emission-factors)
+They thus describe how much carbon is emitted per unit of energy used.
+
+# What emission factors does Electricity Maps use?
+
+
+The carbon-intensity factors used by Electricity Maps are computed through life-cycle analysis.
+
+Emissions from direct operations (ex: carbon emitted during the combustion of coal), emissions resulting from the extraction of resources required to build up installed capacity (ex: emissions from the exhaust of the trucks used in coal mines), and end-of-life related emissions (ex: emissions resulting from the dismantlement of a coal power plant) are all accounted for.
+
+For some commercial purposes, we also support operational (or direct) emission factors. These emission factors only account for emissions that directly result from the operation of a given electricity source.
+
+__The emission factors used by Electricity Maps come from different sources__
+
+* __Default emission factors__
+
+See our [Default emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Emission-factors) wiki entry for details
+
+
+* __Zone specific emission factors__
+
+For some zones, Electricity Maps is able to source specific emission factors.
+
+For example, for the US and the EU direct power plant emissions are publicly available. It is thus possible to match these emissions with power plant generation data and compute per power plant emission factors, which can be aggregated at a zone level.
+
+There are also some reputable sources, such as peer-reviewed scientific papers, or meta-analysis that offer directly emission factors with a precise geographical granularity.
+
+There are dedicated wiki entries for regions of the world for which Electricity Maps uses zone specific emission factors, where you can read more about the exact methodology used:
+
 * [US emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/US-emission-factors)
 * [European emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/EU-emission-factors)
+
+# Help Electricity Maps identify new regional emission factors
 
 Using regional emission factors increases the accuracy and quality of Electricity Maps' data. We are open to contributions to continuously enhance our dataset. In order to be added on the map, the data submission must follow these guidelines: 
 * [Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
