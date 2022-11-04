@@ -27,7 +27,7 @@ __The emission factors used by Electricity Maps come from different sources__
 
 * __Default emission factors__
 
-See our [Default emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Emission-factors) wiki entry for details
+See our [Default emission factors](Default-emission-factors) wiki entry for details
 
 
 * __Zone specific emission factors__
