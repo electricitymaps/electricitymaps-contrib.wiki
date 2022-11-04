@@ -1,3 +1,5 @@
+# Direct Emissions
+
 The European Commission publishes verified emissions and allocations for all installations included in the EU emissions trading scheme (EU-ETS). This dataset is updated on an annual basis and is available [here](https://climate.ec.europa.eu/eu-action/eu-emissions-trading-system-eu-ets/union-registry_en). This dataset includes emissions and allocations for all EU thermal power plants.
 
 ENTSO-E publishes generation per unit for the majority of European transmission system operators (TSO). 
@@ -16,8 +18,46 @@ All the datasets used in the process are available and are listed below:
 
 The figure below shows the difference between the European average lifecycle emission factors and the default lifecycle emission factors. 
 
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/107848894/199747149-44371552-dd5b-4670-a7ef-6ecaa7308c40.png">
+
 **Figure 1:** Comparison of European lifecycle emission factors and default lifecycle factors
 
-<img width="612" alt="image" src="https://user-images.githubusercontent.com/107848894/199747149-44371552-dd5b-4670-a7ef-6ecaa7308c40.png">
+# Upstream emissions
+
+## Biomass
+
+Direct biomass emissions are generally accounted as 0 (See [BEIS 2021]). We have therefore accounted reported emissions from power plants as upstream emissions.
+
+## Coal
+
+The coal upstream emissions are generated from the data that was aggregated for Oberschelp, Christopher, et al. "Global emission hotspots of coal power generation." Nature Sustainability 2.2 (2019): 113-121.
+
+They provide a comprehensive [dataset](https://data.mendeley.com/datasets/dm3rjb9ymc/1) for worldwide upstream coal emissions.
+
+## Hydro
+
+Upstream hydro emissions were taken from the [UNECE 2022 report](https://unece.org/sites/default/files/2022-04/LCA_3_FINAL%20March%202022.pdf) "Integrated Life-cycle Assessment of Electricity Sources"
+
+## Nuclear
+
+Upstream nuclear emissions were taken from the [UNECE 2022 report](https://unece.org/sites/default/files/2022-04/LCA_3_FINAL%20March%202022.pdf) "Integrated Life-cycle Assessment of Electricity Sources"
+
+## Solar
+
+Solar upstream emissions were computed using the [INCER-ACV](http://viewer.webservice-energy.org/incer-acv/app/) tool. Developed by [the French Agency for Ecological Transition](https://www.ademe.fr/en/frontpage/), it allows to compute lifecycle (and thus upstream) emission factors for photovoltaic solar based on average solar irradiance of a zone.
+
+## Wind
+
+Upstream wind emissions were taken from the [UNECE 2022 report](https://unece.org/sites/default/files/2022-04/LCA_3_FINAL%20March%202022.pdf) "Integrated Life-cycle Assessment of Electricity Sources". The report splits out specific emission factors for onshore and offshore wind.
+
+A simple weighted average was realised using [WindEurope "Wind energy in Europe, 2021 Statistics and the outlook for 2022-2026" Wind Europe Proceedings (2021)](https://proceedings.windeurope.org/biplatform/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDRG9JYTJWNVNTSWhORFJ0ZDJJMWVUbG9OMll6TVRaaGEza3lkamgxZG1aM056WnZZZ1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpQVk1cGJteHBibVU3SUdacGJHVnVZVzFsUFNKWGFXNWtaWFZ5YjNCbExWZHBibVF0Wlc1bGNtZDVMV2x1TFVWMWNtOXdaUzB5TURJeExYTjBZWFJwYzNScFkzTXVjR1JtSWpzZ1ptbHNaVzVoYldVcVBWVlVSaTA0SnlkWGFXNWtaWFZ5YjNCbExWZHBibVF0Wlc1bGNtZDVMV2x1TFVWMWNtOXdaUzB5TURJeExYTjBZWFJwYzNScFkzTXVjR1JtQmpzR1ZEb1JZMjl1ZEdWdWRGOTBlWEJsU1NJVVlYQndiR2xqWVhScGIyNHZjR1JtQmpzR1ZBPT0iLCJleHAiOiIyMDIyLTExLTAyVDE1OjU0OjAzLjEyNFoiLCJwdXIiOiJibG9iX2tleSJ9fQ==--c25280a7345257bd91bfaf6d64ddb75c55eef799/Windeurope-Wind-energy-in-Europe-2021-statistics.pdf?content_type=application%2Fpdf&disposition=inline%3B+filename%3D%22Windeurope-Wind-energy-in-Europe-2021-statistics.pdf%22%3B+filename%2A%3DUTF-8%27%27Windeurope-Wind-energy-in-Europe-2021-statistics.pdf)'s data on total installed capacity of both onshore and offshore wind power.
+
+# Acknowledgements
+
+The methodology for computing direct emission factors was highly influenced by the work of [Unnewehr, Jan Frederick, et al. "Open-data based carbon emission intensity signals for electricity generation in European countries–top down vs. bottom up approach." Cleaner Energy Systems 3 (2022): 100018.](https://www.sciencedirect.com/science/article/pii/S2772783122000176)
+
+* Mirko Schäfer for his extensive help on the methodology
+* Thomas Gibon for helping Electricity Maps identify some of these key data sources and for validating the methodology
+* Dave Jones and [Ember](https://ember-climate.org/) for reviewing the methodology
 
 
