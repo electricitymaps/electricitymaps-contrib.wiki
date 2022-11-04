@@ -49,4 +49,4 @@ Using regional emission factors increases the accuracy and quality of Electricit
 * [Verify data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Verify-data-sources)
 * Create a pull request with the following:
 > 1. [Zone configuration file](https://github.com/electricitymaps/electricitymaps-contrib/tree/master/config/zones) is updated
-> 2. [DATA_SOURCES.md](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/DATA_SOURCES.md) is updated
+> 2. [EMISSION_FACTORS_SOURCES.md](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/EMISSION_FACTORS_SOURCES.md) is updated. (You can run `poetry run python scripts/update_emission_factors_sources.py` once the zone configuration has been updated)
