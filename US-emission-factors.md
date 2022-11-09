@@ -4,7 +4,7 @@ The US Environment Protection Agency publishes the Emissions & Generation Resour
 
 To compute regional emission factors for the US, each power plant in the eGRID dataset was matched to the corresponding Electricity Maps zone. Emission factors for each plant in a zone are then aggregated to create the emissions factors per production mode per zone.
 
-The methodology to compute the EU direct emission factors is detailed in this following notebook: [US_emission_factors.ipynb](https://colab.research.google.com/drive/1_FAAuTtIdMuORZKsqHnd9vMNHlQgYarh#scrollTo=IjloJbBZzub3).
+The methodology to compute the US direct emission factors is detailed in this following notebook: [US_emission_factors.ipynb](https://colab.research.google.com/drive/1_FAAuTtIdMuORZKsqHnd9vMNHlQgYarh#scrollTo=IjloJbBZzub3).
 
 The datasets used in the process are available and are listed below:
 * eGRID data 2020 ([spreadsheet](https://docs.google.com/spreadsheets/d/1zjIUnB1WJ1_1By1MIpTWgdhZKW7PQIpW/edit?usp=share_link&ouid=108717734257144491459&rtpof=true&sd=true))
