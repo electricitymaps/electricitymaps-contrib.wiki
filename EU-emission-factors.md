@@ -14,7 +14,7 @@ All the datasets used in the process are available and are listed below:
 * ENTSO-E generation per unit for 2021 ([csv](https://drive.google.com/file/d/1g3n3SsecqU19ks_YgAISbmSqmovnEGOP/view?usp=share_link))
 * EU-ETS allocations and verified emissions ([csv](https://drive.google.com/file/d/1eGsLkodrG3ZfvfWSlFllmiItGHU_Lmky/view?usp=share_link))
 * Power plants mapped manually ([csv](https://drive.google.com/file/d/14tVoxM-iADBR1VO5zvqV8bptdXkZlPVH/view?usp=share_link))
-* Heat allocation model ([spreadsheet](https://docs.google.com/spreadsheets/d/1iBxG626cH1l4sGdqUOLBB47YS1EStWlEfycULGqytRE/edit?usp=share_link))
+* Heat allocation model ([spreadsheet](https://docs.google.com/spreadsheets/d/1iBxG626cH1l4sGdqUOLBB47YS1EStWlEfycULGqytRE/edit?usp=share_link)). Follows the same methodology as in [this mapping of generation and emissions data for Germany](https://zenodo.org/record/7316186)
 
 The figure below shows the difference between the European average lifecycle emission factors and the default lifecycle emission factors. 
 
