@@ -1,16 +1,8 @@
 # What are emission factors?
 
 Emission factors are used to compute emissions related to electricity consumption with the simple formula:
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/107848894/202217544-b29d7f57-ca72-42e6-b2de-1fe1feb459cc.png">
 
-```mermaid
-graph LR;
-    classDef cons fill:#93973F,stroke:#000000,stroke-width:1px,color:#ffffff;
-    classDef emissionfactor fill:#688842,stroke:#000000,stroke-width:2px,color:#ffffff;
-    classDef emission fill:#126846,stroke:#000000,stroke-width:2px,color:#ffffff;
-    A("Consumption (kWh)"):::cons ---|<span style='font-size:160%'>X</span>| B("Emission factor (gCO2eq/kWh)");
-    B:::emissionfactor --> |<span style='font-size:220%'>=</span>| C("Emissions (gCO2eq)"):::emission;
-    
-```
 
 They thus describe how much carbon is emitted per unit of energy used.
 
