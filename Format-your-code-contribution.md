@@ -34,3 +34,5 @@ Or add the following setting if using VSCode:
   "source.fixAll.eslint": true
 }
 ```
+
+If prettier fails on the automatic test, it is often resolved by running yarn lint --fix
