@@ -1,7 +1,8 @@
 # What are emission factors?
 
 Emission factors are used to compute emissions related to electricity consumption with the simple formula:
-<img width="500" alt="image" src="https://user-images.githubusercontent.com/107848894/202217544-b29d7f57-ca72-42e6-b2de-1fe1feb459cc.png">
+
+<img width="500" alt="image" src="https://user-images.githubusercontent.com/107848894/202441474-66bc78e4-4ee7-42cb-b860-04bf36931339.png">
 
 
 They thus describe how much carbon is emitted per unit of energy used.
