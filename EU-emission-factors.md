@@ -18,7 +18,8 @@ All the datasets used in the process are available and are listed below:
 
 The figure below shows the difference between the European average lifecycle emission factors and the default lifecycle emission factors. 
 
-<img width="612" alt="image" src="https://user-images.githubusercontent.com/107848894/199747149-44371552-dd5b-4670-a7ef-6ecaa7308c40.png">
+
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/107848894/202720587-5b77fc8f-91e2-42a1-8de5-af5dc3624494.png">
 
 **Figure 1:** Comparison of European lifecycle emission factors and default lifecycle factors
 
