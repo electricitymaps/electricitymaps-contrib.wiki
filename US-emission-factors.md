@@ -13,7 +13,7 @@ The datasets used in the process are available and are listed below:
 The figure below shows the difference between the US average lifecycle emission factors and the default lifecycle emission factors. 
 
 
-![image](https://user-images.githubusercontent.com/107848894/202720317-0a4b1fde-e42f-46c2-bb4c-d320d6b689cd.png)
+<img width="612" alt="image" src="https://user-images.githubusercontent.com/107848894/202720706-d280f0e9-cb79-4fc2-b433-9df6ba05e41d.png">
 
 
 **Figure 1:** Comparison of US lifecycle emission factors and default lifecycle factors
