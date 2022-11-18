@@ -13,9 +13,10 @@ Emission factors are used to compute emissions related to electricity consumptio
 They thus describe how much carbon is emitted per unit of energy used.
 
 # What emission factors does Electricity Maps use?
+<p align="center">
+<a href="https://docs.google.com/spreadsheets/d/1ukTAD_oQKZfq-FgLpbLo_bGOv-UPTaoM_WS316xlDcE/edit?usp=sharing"><img width="200" alt="image" src="https://user-images.githubusercontent.com/32778266/202728026-65f5cf10-ec8f-47bc-ae5a-5bf32969b76d.png"></a>
+</p>
 
-
-[<p align="center"><img width="200" alt="image" src="https://user-images.githubusercontent.com/32778266/202728026-65f5cf10-ec8f-47bc-ae5a-5bf32969b76d.png"></p>](https://docs.google.com/spreadsheets/d/1ukTAD_oQKZfq-FgLpbLo_bGOv-UPTaoM_WS316xlDcE/edit?usp=sharing)
 
 The carbon-intensity factors used by Electricity Maps are computed through life-cycle analysis.
 
