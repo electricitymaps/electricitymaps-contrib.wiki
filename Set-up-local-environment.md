@@ -40,6 +40,12 @@ If it's still not working, please create an issue where you include the output f
    ```bash
    yarn install
    ```
+3. Do the same from the mockserver folder:
+
+   ```bash
+   yarn install
+   ```
+
 ### Running the frontend map
 There are two ways to run the frontend map the quickest and easiest way is to use snowpack and the second way is to use the docker container.
 #### Snowpack
@@ -73,10 +79,10 @@ There are two ways to run the frontend map the quickest and easiest way is to us
 
 4. Go to [http://localhost:8000/](http://localhost:8000/) and you should now see the map!
 
-5. You can run the mockserver to color the map by running:
+5. You can run the mockserver to color the map by running from the mockserver folder:
 
    ```
-   yarn run mockserver
+   yarn run start
    ```
 
 Notes:
