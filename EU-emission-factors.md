@@ -27,7 +27,7 @@ The figure below shows the difference between the European average lifecycle emi
 
 ## Biomass
 
-Direct biomass emissions are generally accounted as 0 (See [BEIS 2021]). We have therefore accounted reported emissions from power plants as upstream emissions.
+Direct biomass emissions are generally accounted as 0 (See Article 38 in the [EU-ETS regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R2066&rid=1)). We have therefore accounted reported emissions from power plants as upstream emissions.
 
 ## Coal
 
