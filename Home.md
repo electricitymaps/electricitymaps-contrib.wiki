@@ -1,8 +1,8 @@
-Welcome to the electricityMap-contrib wiki!
+Welcome to the Electricity Maps contrib wiki!
 
-This wiki can help you get started, how to get help, as well as answer some of your questions on the data methodology used in the live map. You might also find a lot of answers looking through our [issues](https://github.com/tmrowco/electricitymap-contrib/issues) and [discussions](https://github.com/tmrowco/electricitymap-contrib/discussions).
+This wiki can help you get started, how to get help, as well as answer some of your questions on the data methodology used in the live map. You might also find a lot of answers looking through our [issues](https://github.com/electricitymaps/electricitymaps-contrib/issues) and [discussions](https://github.com/electricitymaps/electricitymaps-contrib/discussions).
 
-**Note: The Wiki is still being updated, and we would love your input. Feel free to write us a message on [Slack](https://slack.tmrow.co/) or open up a [new discussion](https://github.com/tmrowco/electricitymap-contrib/discussions).**
+**Note: The Wiki is still being updated, and we would love your input. Feel free to write us a message on [Slack](https://slack.electricitymaps.com/) or open up a [new discussion](https://github.com/electricitymaps/electricitymaps-contrib/discussions).**
 
 
 
