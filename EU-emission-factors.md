@@ -8,7 +8,7 @@ Extracting data from 2021, the ENTSO-E power plants were matched to the correspo
 
 For zones for which generation per unit data is not available, the emission factors used will be the average of all available factors. These factors will be the European average emission factors. 
 
-The methodology to compute the EU direct emission factors is detailed in this following notebook: [EU_emission_factors.ipynb](https://colab.research.google.com/drive/15UeUHyhcjVw8fGLc0Zx_HELSx20cw_-e#scrollTo=n6Ot_PnywdaA). 
+The methodology to compute the EU direct emission factors is detailed in this following notebook: [EU_emission_factors.ipynb](https://colab.research.google.com/drive/1buA-yHQCF711F53IX7_GAxYMJ9p4qJoT#scrollTo=bOswL_JY8CaV). 
 
 All the datasets used in the process are available and are listed below: 
 * ENTSO-E generation per unit for 2021 ([csv](https://drive.google.com/file/d/1g3n3SsecqU19ks_YgAISbmSqmovnEGOP/view?usp=share_link))
@@ -27,7 +27,7 @@ The figure below shows the difference between the European average lifecycle emi
 
 ## Biomass
 
-Direct biomass emissions are generally accounted as 0 (See Article 38 in the [EU-ETS regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R2066&rid=1)). We have therefore accounted reported emissions from power plants as upstream emissions.
+Direct biomass emissions are generally accounted as 0 (See Article 38 in the [EU-ETS regulation](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32018R2066&rid=1)). For the EU, we will continue using the IPCC 2014 emission factor (230 gCO2eq/kWh) for lifecycle emissions.
 
 ## Coal
 
