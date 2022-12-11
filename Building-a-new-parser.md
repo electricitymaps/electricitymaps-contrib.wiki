@@ -61,7 +61,7 @@ def fetch_consumption(
     zone_key: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     return {
         'zoneKey': zone_key,
@@ -82,7 +82,7 @@ def fetch_price(
     zone_key: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     return {
         'zoneKey': zone_key,
@@ -106,7 +106,7 @@ def fetch_production(
     zone_key: str = "FR",
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger =getLogger(__name__),
 ) -> dict:
     return {
       'zoneKey': zone_key,
@@ -146,7 +146,7 @@ def fetch_consumption_forecast(
     zone_key: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     return {
         'zoneKey': zone_key,
@@ -163,7 +163,7 @@ def fetch_generation_forecast(
     zone_key: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     return {
         'zoneKey': zone_key,
@@ -180,7 +180,7 @@ def fetch_wind_solar_forecasts(
     zone_key: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     return {
         'zoneKey': zone_key,
@@ -205,7 +205,7 @@ def fetch_exchange(
     zone_key2: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     return {
@@ -228,7 +228,7 @@ def fetch_exchange_forecast(
     zone_key2: str,
     session: Session = Session(),
     target_datetime: Optional[datetime] = None,
-    logger=getLogger(__name__),
+    logger: Logger = getLogger(__name__),
 ) -> dict:
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     return {
