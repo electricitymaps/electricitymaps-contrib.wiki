@@ -57,7 +57,12 @@ See below for complete signatures
 Return the consumption at the current time, in the following format:
 
 ```python
-def fetch_consumption(zone_key, session=None, target_datetime=None, logger=None):
+def fetch_consumption(
+    zone_key: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     return {
         'zoneKey': zone_key,
         'datetime': '2017-01-01T00:00:00Z',
@@ -73,7 +78,12 @@ The `consumption` values (MW) should never be negative.
 Return the day-ahead price per MWh, in the following format:
 
 ```python
-def fetch_price(zone_key, session=None, target_datetime=None, logger=None):
+def fetch_price(
+    zone_key: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     return {
         'zoneKey': zone_key,
         'datetime': '2017-01-01T00:00:00Z',
@@ -92,7 +102,12 @@ The `currency` values should be a three letter string representing the currency 
 Return the production mix at the current time. It can either be a dictionary with the below fields, or a list of dictionaries if  multiple time values can be fetched.
 
 ```python
-def fetch_production(zone_key='FR', session=None, target_datetime=None, logger=None):
+def fetch_production(
+    zone_key: str = "FR",
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     return {
       'zoneKey': zone_key,
       'datetime': '2017-01-01T00:00:00Z',
@@ -127,8 +142,12 @@ The `production` values (MW) should never be negative. Use `None`, or omit the k
 ### fetch_consumption_forecast
 
 ```python
-def fetch_consumption_forecast(zone_key, session=None, target_datetime=None,
-                               logger=logging.getLogger(__name__)):
+def fetch_consumption_forecast(
+    zone_key: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     return {
         'zoneKey': zone_key,
         'datetime': '2017-01-01T00:00:00Z',
@@ -140,8 +159,12 @@ def fetch_consumption_forecast(zone_key, session=None, target_datetime=None,
 ### fetch_generation_forecast
 
 ```python
-def fetch_generation_forecast(zone_key, session=None, target_datetime=None,
-                              logger=logging.getLogger(__name__)):
+def fetch_generation_forecast(
+    zone_key: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     return {
         'zoneKey': zone_key,
         'datetime': '2017-01-01T00:00:00Z',
@@ -153,8 +176,12 @@ def fetch_generation_forecast(zone_key, session=None, target_datetime=None,
 ### fetch_wind_solar_forecasts
 
 ```python
-def fetch_wind_solar_forecasts(zone_key, session=None, target_datetime=None,
-                               logger=logging.getLogger(__name__)):
+def fetch_wind_solar_forecasts(
+    zone_key: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     return {
         'zoneKey': zone_key,
         'datetime': '2017-01-01T00:00:00Z',
@@ -173,8 +200,13 @@ def fetch_wind_solar_forecasts(zone_key, session=None, target_datetime=None,
 Return the cross-border flow at the current time, in the following format:
 
 ```python
-def fetch_exchange(zone_key1, zone_key2, session=None, target_datetime=None,
-                   logger=logging.getLogger(__name__)):
+def fetch_exchange(
+    zone_key1: str,
+    zone_key2: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     return {
             'sortedZoneKeys': sortedZoneKeys,
@@ -191,8 +223,13 @@ The `netFlow` value can be positive or negative, dictating the direction of the 
 ### fetch_exchange_forecast
 
 ```python
-def fetch_exchange_forecast(zone_key1, zone_key2, session=None, target_datetime=None,
-                            logger=logging.getLogger(__name__)):
+def fetch_exchange_forecast(
+    zone_key1: str,
+    zone_key2: str,
+    session: Session = Session(),
+    target_datetime: Optional[datetime] = None,
+    logger=getLogger(__name__),
+) -> dict:
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     return {
         'sortedZoneKeys': sortedZoneKeys,
