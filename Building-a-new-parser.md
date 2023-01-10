@@ -1,5 +1,9 @@
 A parser is a python script that defines one or more functions that fetch data for a particular zone and/or exchange. 
 
+A parser can be built if there is a public URL that contains electricity generation data for a specific zone. See the [Technical Requirements for Parsers](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Technical-requirements-for-parser-data) to verify that the source you have found does indeed fit these requirements.
+
+If you're looking to contribute, but don't have a specific zone in mind, you can take a look at the [Missing Countries Overview](https://github.com/electricitymaps/electricitymaps-contrib/issues/3933) which has information on where we think a parser might be buildable.
+
 ## Return value signature
 
 A parser should return a **dictionary** or a **list of dictionaries** if multiple time values can be fetched. The backend will automatically update past values properly.
