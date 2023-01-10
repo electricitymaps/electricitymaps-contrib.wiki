@@ -8,6 +8,8 @@ This document outlines the estimation methodologies that electricityMap uses to 
 * Zone specific models:
   * [**CH**](https://github.com/electricitymap/electricitymap-contrib/wiki/CH-Estimation-Model)
   * [**NL**](https://github.com/electricitymap/electricitymap-contrib/wiki/NL-Estimation-Model)
+  * [**IN-WE**](https://github.com/electricitymap/electricitymap-contrib/wiki/IN-WE-Estimation-Model)
+
 
 
 ## Estimated zones
