@@ -1,6 +1,6 @@
 ## Setup Python development environment
 
-1. Ensure you are using Python Python 3.8 (We recommend using [pyenv](https://github.com/pyenv/pyenv) to handle different Python versions.)
+1. Ensure you are using Python 3.8 (We recommend using [pyenv](https://github.com/pyenv/pyenv) to handle different Python versions.)
 
 2. Ensure you have the dependency management tool [Poetry](https://python-poetry.org) installed by this [guide](https://python-poetry.org/docs/#installation). The easiest is to do `pip install poetry`
 
