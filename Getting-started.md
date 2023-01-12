@@ -10,7 +10,7 @@ Here are some ways to contribute:
 * [Building a new parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Building-a-new-parser)
 * [Fixing a broken parser](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Fixing-a-broken-parser)
 * [Changes to the frontend](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Changes-to-the-frontend)
-* [Translating electricitymap.org](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Translating-electricitymaps.com)
+* [Translating the app](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Translating-electricitymaps.com)
 
 ### Steps to making a code contribution
 Follow these steps to make your contribution:
