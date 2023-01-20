@@ -36,7 +36,7 @@ To compute the carbon intensity of the electricity on the grid, one must now mak
 
 In practice, with real world electricity systems, it is much harder to track the exact content, and hence, carbon intensity, of the stored and discharged electricity.
 
-At Electricity Maps, we therefore use an approximation. **We compute the average carbon intensity of the electricity at times when storage systems were charged, weighted by the amount of electricity stored** to obtain the average carbon intensity of the discharged electricity. The carbon intensity of discharged electricity per zone is accessible [here](https://github.com/electricitymap/electricitymap-contrib/blob/master/config/co2eq_parameters_lifecycle.json).
+At Electricity Maps, we therefore use an approximation. **We compute the average carbon intensity of the electricity at times when storage systems were charged, weighted by the amount of electricity stored** to obtain the average carbon intensity of the discharged electricity. The carbon intensity of discharged electricity per zone is accessible in its respective configuration file located [here](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/config/zones).
 
 <p align="center">
     <img width="470" alt="storage as an import" src="https://user-images.githubusercontent.com/32778266/180237354-3f6f5415-c3fc-4dfb-b67b-efd7cc8d9f17.png">
