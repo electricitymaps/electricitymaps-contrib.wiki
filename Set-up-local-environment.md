@@ -33,58 +33,45 @@ If it's still not working, please create an issue where you include the output f
 2. Run: 
 
    ```bash
-   npm install --global yarn
+   npm install --global pnpm
    ```
 3. In the web folder run:
 
    ```bash
-   yarn install
+   pnpm install
    ```
 3. Do the same from the mockserver folder:
 
    ```bash
-   yarn install
+   pnpm install
    ```
 
 ### Running the frontend map
-There are two ways to run the frontend map the quickest and easiest way is to use snowpack and the second way is to use the docker container.
-#### Snowpack
+There are two ways to run the frontend map the quickest and easiest way is to use the vite dev server and the second way is to use build to create a full production build, the later is only recommended when testing the build pipeline.
+#### Vite development server
 1. Run the following command in the web folder:
 
    ```bash
-   yarn run develop
+   pnpm run dev
    ```
-2. Go to [http://localhost:8080/](http://localhost:8080/) and you should see the map!
+2. Go to [http://localhost:5173/](http://localhost:5173/) and you should see the map!
 3. Color the map by opening a new terminal in the web folder and starting the mockserver with the following command:
 
    ```bash
-   yarn run mockserver
+   pnpm run mockserver
    ```
 
-#### Docker
-1. Install [docker](https://docs.docker.com/engine/install/)
-2. First, you need to compile the frontend. Open a terminal in the root directory and run:
+#### Vite production build
+1. Run the following command in the web folder:
 
+   ```bash
+   pnpm run build
    ```
-   docker-compose build
+2. Start the preview server with:
+   
+   ```bash
+   pnpm run preview
    ```
-
-3. Start the application by running:
-
-   ```
-   docker-compose up
-   ```
-
-   This will watch over source file changes, run nonstop and watch changes you make in the code to recompile the frontend if needed.
-
-4. Go to [http://localhost:8000/](http://localhost:8000/) and you should now see the map!
-
-5. You can run the mockserver to color the map by running from the mockserver folder:
-
-   ```
-   yarn run start
-   ```
-
 Notes:
    - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v4/state).
 
