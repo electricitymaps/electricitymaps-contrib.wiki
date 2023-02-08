@@ -7,13 +7,13 @@ The data fetched from EIRGRID Group is incomplete. The parser collects data for 
 
 Generation data published by EIRGRID does not provide a full production breakdown. 
 
-Consequently, production for IE and GB-NIR is estimated using the Mode Breakdown model. The estimation process is as follows:
+Consequently, production for Ireland and Northern Ireland is estimated using the Mode Breakdown model. The estimation process is as follows:
 
 1. The parser collects wind production and unknown production. Unknown production is estimated as:
 > _Demand + net exports - wind_
 2. Unknown production is then broken down using data from SEAI or BRMS.
-    *  In the case of IE, unknown production is reallocated using a monthly production mix. This monthly mix is computed for the last three full years of data. This enables the capture of the different modes' seasonality. 
-    *  For GB-NIR, unknown production is broken down using an annual production mix. 
+    *  In the case of Ireland, unknown production is reallocated using a monthly production mix. This monthly mix is computed for the last three full years of data. This enables the capture of the different modes' seasonality. 
+    *  For Northern Ireland, unknown production is broken down using an annual production mix. 
 
 <img width="600" alt="Screenshot 2023-02-08 at 15 43 15" src="https://user-images.githubusercontent.com/107848894/217563002-05fb3242-0129-48cb-bd8d-78cd4e032729.png">
 
