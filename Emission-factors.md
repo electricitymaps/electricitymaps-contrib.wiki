@@ -39,7 +39,7 @@ For some zones, Electricity Maps is able to source specific emission factors.
 
 For example, for the US and the EU direct power plant emissions are publicly available. It is thus possible to match these emissions with power plant generation data and compute per power plant emission factors, which can be aggregated at a zone level.
 
-There are also some reputable sources, such as peer-reviewed scientific papers, or meta-analysis that offer directly emission factors with a precise geographical granularity.
+There are also some reputable sources, such as peer-reviewed scientific papers, or meta-analysis that offer direct emission factors with a precise geographical granularity.
 
 There are dedicated wiki entries for regions of the world for which Electricity Maps uses zone specific emission factors, where you can read more about the exact methodology used:
 
