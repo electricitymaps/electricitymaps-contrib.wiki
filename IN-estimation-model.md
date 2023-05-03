@@ -31,7 +31,7 @@ _Figure 1: Estimation with consumption data available_
 
 **2. Estimation without consumption data**
 
-For dates when consumption data is not available we will compute an average hourly profile from the data available in order to estimate hourly production. Once this hourly profile is generated, we apply the same methodology as above. Hourly production is estimated for coal, hydro and gas. The results for 2021-12-01 are presented in the figure below.
+In this case, we will compute an average hourly profile using consumption and exchanges data from dates where consumption is available. Once this average hourly profile is generated, we apply the same methodology as above. Hourly production is estimated for coal, hydro and gas. The results for 2021-12-01 are presented in the figure below.
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/107848894/235906360-eb5aea72-5f8e-4cfe-b391-bd20897ada03.png">
 
