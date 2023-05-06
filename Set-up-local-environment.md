@@ -33,7 +33,7 @@ If it's still not working, please create an issue where you include the output f
 2. Run: 
 
    ```bash
-   npm install --global pnpm
+   sudo npm install --global pnpm
    ```
 3. In the web folder run:
 
@@ -73,7 +73,7 @@ There are two ways to run the frontend map the quickest and easiest way is to us
    pnpm run preview
    ```
 Notes:
-   - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v4/state).
+   - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v6/state).
 
 See [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for common issues and fixes when building the map locally.
 
