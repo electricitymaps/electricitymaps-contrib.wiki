@@ -9,7 +9,7 @@ If you're looking to contribute, but don't have a specific zone in mind, you can
 In 2023, we implemented a new structure for our parsers. The aim of this new structure is to make sure that the parser data structure is compliant with the database format. This prevents errors further down the pipeline.
 As we have a lot of parsers, there can be numerous reviews at the same time. Reviewing multiple changes at once can lead to errors. We have seen that sometimes type or format errors were missed and this was a potential failure further down the data pipeline. 
 
-Implementing a strict structure will also make it easier for contributors to propose changes with the expected data format. The standardisation of our parser codebase is also necessary to ensure better maintainability and the reliability of the data ingested by our pipelines.
+Implementing a strict structure will also make it easier for you as a contributor to suggest changes with the expected data format. The standardisation of our parser codebase is also necessary to ensure better maintainability and the reliability of the data ingested by our pipelines.
 
 ## Return value signature
 
