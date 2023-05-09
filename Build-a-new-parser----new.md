@@ -15,6 +15,13 @@ The `Event` class is used to create the following kinds:
 * TotalConsumption
 * Price
 
+In cases where the parser function collects data for more than one datetime, the data can be stored in the following objects: 
+* ExchangeList
+* TotalProductionList
+* ProductionBreakdownList
+* TotalConsumptionList
+* PriceList
+
 Each event has a `sourceType` attribute: 
 * measured
 * estimated
