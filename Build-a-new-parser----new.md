@@ -4,6 +4,13 @@ A parser can be built if there is a public URL that contains electricity generat
 
 If you're looking to contribute, but don't have a specific zone in mind, you can take a look at the [Missing Countries Overview](https://github.com/electricitymaps/electricitymaps-contrib/issues/3933) which has information on where we think a parser might be buildable.
 
+### Parser validation 
+
+In 2023, we implemented a new structure for our parsers. The aim of this new structure is to make sure that the parser data structure is compliant with the database format. This prevents errors further down the pipeline.
+As we have a lot of parsers, there can be numerous reviews at the same time. Reviewing multiple changes at once can lead to errors. We have seen that sometimes type or format errors were missed and this was a potential failure further down the data pipeline. 
+
+Implementing a strict structure will also make it easier for contributors to propose changes with the expected data format. The standardisation of our parser codebase is also necessary to ensure better maintainability and the reliability of the data ingested by our pipelines.
+
 ## Return value signature
 
 A parser should return a parser `Event` or a `EventList` if multiple time values can be fetched. The backend will automatically update past values properly.
@@ -88,6 +95,9 @@ All parsers must contain the following arguments:
 
 See below for complete signatures
 
+### Parser template
+
+To help you get started, you can find a parser template [here](https://raw.githubusercontent.com/electricitymaps/electricitymaps-contrib/master/parsers/examples/example_parser.py) as well as an [example](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/parsers/examples/production.md) to build a `fetch_production` function.
 
 ## Zone functions
 ### fetch_consumption
