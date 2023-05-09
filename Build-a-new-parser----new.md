@@ -59,8 +59,7 @@ TotalConsumption(
 }
 ```
 
-A zone key identifier is required for each parser event. This identifier needs to be included in `ZONES_CONFIG` or `EXCHANGES_CONFIG`
-For parsers that return data for only a given zone (ex: production data), a `ZoneKey` identifier must also be provided. 
+A zone key identifier is required for each parser event. This identifier needs to be included in `ZONES_CONFIG` or `EXCHANGES_CONFIG`.
 The zone key object can be imported from `config`.
  
 ```python
