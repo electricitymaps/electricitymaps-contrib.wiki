@@ -93,11 +93,11 @@ All parsers must contain the following arguments:
   - `target_datetime`: used to fetch historical data when available.
   - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
 
-See below for complete signatures
-
 ### Parser template
 
 To help you get started, you can find a parser template [here](https://raw.githubusercontent.com/electricitymaps/electricitymaps-contrib/master/parsers/examples/example_parser.py) as well as an [example](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/parsers/examples/production.md) to build a `fetch_production` function.
+
+**See below for complete signatures**
 
 ## Zone functions
 ### fetch_consumption
