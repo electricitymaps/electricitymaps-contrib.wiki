@@ -104,6 +104,9 @@ To help you get started, you can find a parser template [here](https://raw.githu
 
 Return the consumption at the current time as a `TotalConsumption` object if only one data point is available or a `TotalConsumptionList` if the function parses data for multiple datetimes.
 
+The `consumption` values (MW) should never be negative.
+
+For one event:
 ```python
 
 def fetch_consumption(
@@ -118,7 +121,7 @@ def fetch_consumption(
         consumption= 5500.0,
         source= 'mysource.com')
 ```
-
+For multiple events:
 ```python
 
 def fetch_consumption(
@@ -137,8 +140,6 @@ def fetch_consumption(
     return consumption_list.to_list()
 ```
 
-The `consumption` values (MW) should never be negative.
-
 ### fetch_price
 
 Return the price per MWh at the current time as a `Price` object if only one data point is available or a `PriceList` if the function parses data for multiple datetimes.
@@ -147,7 +148,7 @@ The `currency` values should be a three letter string representing the currency 
 
 `price` values is price per MWh and can be both positive and negative. It should, when possible, represent the day-ahead prices of the zone.
 
-
+For one event:
 ```python
 def fetch_price(
     zone_key: str,
@@ -163,6 +164,7 @@ def fetch_price(
         source= 'mysource.com'
     )
 ```
+For multiple events:
 ```python
 def fetch_price(
     zone_key: str,
@@ -189,6 +191,7 @@ The `production` values (MW) should never be negative. Use `None`, or omit the k
 
 `storage` values can be both positive (when storing energy) or negative (when the storage is discharged).
 
+For one event:
 ```python
 def fetch_production(
     zone_key: str = "FR",
@@ -218,6 +221,7 @@ def fetch_production(
       source= 'mysource.com'
     )
 ```
+For multiple events:
 ```python
 def fetch_production(
     zone_key: str,
@@ -243,6 +247,7 @@ The function returns a `TotalConsumption` object. If there are multiple datapoin
 
  The `sourceType` is `EventSourceType.forecasted`.
 
+For one event:
 ```python
 def fetch_consumption_forecast(
     zone_key: str,
@@ -257,7 +262,7 @@ def fetch_consumption_forecast(
         source= 'mysource.com',
         sourceType= EventSourceType.forecasted)
 ```
-
+For multiple events:
 ```python
 def fetch_consumption_forecast(
     zone_key: str,
@@ -282,6 +287,7 @@ Returns data for total generation. The Event kind is `TotalProduction` as no pow
 
  The `sourceType` is `EventSourceType.forecasted`
 
+For one event:
 ```python
 def fetch_generation_forecast(
     zone_key: str,
@@ -296,6 +302,7 @@ def fetch_generation_forecast(
         source= 'mysource.com',
         sourceType= EventSourceType.forecasted)
 ```
+For multiple events:
 ```python
 def fetch_generation_forecast(
     zone_key: str,
@@ -318,6 +325,8 @@ def fetch_generation_forecast(
 In this case, as the function collects forecasted production by mode, it returns a `ProductionBreakdown` object. If there are multiple datapoints available, the function should return a `ProductionBreakdownList`.
 
 As the data is forecasted, the `sourceType` is `EventSourceType.forecasted` 
+
+For one event:
 ```python
 def fetch_wind_solar_forecasts(
     zone_key: str,
@@ -336,7 +345,7 @@ def fetch_wind_solar_forecasts(
       sourceType= EventSourceType.forecasted)
     )
 ```
-
+For multiple events:
 ```python
 def fetch_wind_solar_forecasts(
     zone_key: str,
@@ -365,6 +374,7 @@ The `sortedZoneKeys` value should be a string in the format _zone_keyA->zone_key
 
 The `netFlow` value can be positive or negative, dictating the direction of the flow. Respecting the alphabetical sort of the zone keys, a positive value means the first zone is exporting to the second zone while a negative value means the first zone is importing from the second zone.
 
+For one event:
 ```python
 def fetch_exchange(
     zone_key1: str,
@@ -381,7 +391,7 @@ def fetch_exchange(
       source= 'mysource.com'
     )
 ```
-
+For multiple events:
 ```python
 def fetch_exchange(
     zone_key1: str,
@@ -408,6 +418,7 @@ def fetch_exchange(
 Return the cross-border flow at the current time as an `Exchange` or an `ExchangeList` if data is available for multiple datetimes.
 As the data is forecasted, the `sourceType` is `EventSourceType.forecasted` 
 
+For one event:
 ```python
 def fetch_exchange_forecast(
     zone_key1: str,
@@ -425,7 +436,7 @@ def fetch_exchange_forecast(
       sourceType= EventSourceType.forecasted)
     )
 ```
-
+For multiple events:
 ```python
 def fetch_exchange(
     zone_key1: str,
