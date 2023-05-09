@@ -6,23 +6,23 @@ If you're looking to contribute, but don't have a specific zone in mind, you can
 
 ### Parser validation 
 
-In 2023, we implemented a new structure for our parsers. The aim of this new structure is to make sure that the parser data structure is compliant with the database format. This prevents errors further down the pipeline.
+In 2023, we implemented a new data structure to be returned by the parsers. The aim of this new structure is to make sure that all parsed data is compliant with the expected format. This prevents errors further down the pipeline.
 As we have a lot of parsers, there can be numerous reviews at the same time. Reviewing multiple changes at once can lead to errors. We have seen that sometimes type or format errors were missed and this was a potential failure further down the data pipeline. 
 
-Implementing a strict structure will also make it easier for you as a contributor to suggest changes with the expected data format. The standardisation of our parser codebase is also necessary to ensure better maintainability and the reliability of the data ingested by our pipelines.
+Implementing a strict structure will also make it easier for you as a contributor to see the expected return structure. Combined with type hints you should be able to easily understand the datastructure and catch errors at early stages.The standardisation of our parser codebase is also necessary to ensure better maintainability and the reliability of the data ingested by our pipelines.
 
 ## Return value signature
 
-A parser should return a parser `Event` or a `EventList` if multiple time values can be fetched. The backend will automatically update past values properly.
+A parser should return a parser `Event` or preferably, an `EventList` if multiple time values can be fetched. An Event object represents any kind of grid events that we are capable of processing. The backend will automatically update past values properly.
 
-The `Event` class is used to create the following kinds:
+The `Event` class is abstract and is used to create the following sub-classes representing the different data kind we accept at the moment:
 * Exchange
 * TotalProduction
 * ProductionBreakdown
 * TotalConsumption
 * Price
 
-In cases where the parser function collects data for more than one datetime, the data can be stored in the following objects: 
+In cases where the parser function collects data for more than one datetime, the data should be stored in the following objects: 
 * ExchangeList
 * TotalProductionList
 * ProductionBreakdownList
@@ -34,7 +34,7 @@ Each event has a `sourceType` attribute:
 * estimated
 * forecasted
 
-By default, the `sourceType` is set to measured and this attribute doesn't need to be updated. For forecasted data (ie. consumption forecast), the `sourceType` needs to be updated when building the function. 
+By default, the `sourceType` is set to `measured` and this attribute doesn't need to be set. For forecasted data (ie. consumption forecast), the `sourceType` needs to be set to `forecasted` at the creation of the event. 
 
 Each event represents a data point that provides the value for a given datetime. The different `Event` objects are found [here](https://raw.githubusercontent.com/electricitymaps/electricitymaps-contrib/master/electricitymap/contrib/lib/models/events.py) The expected format for a production parser event follows:
 
@@ -78,7 +78,7 @@ Exchange(zoneKey= ZoneKey('DE->FR'),
     ***values)
 ```
 
-When a function parser data for multiple datetimes, the return argument must be converted to a list in order to ensure consistency across all parsers. This is done by using the method `to_list()` from the `EventList` class.
+When a function parser data for multiple datetimes, the return argument must be converted to a list in order to ensure consistency across all parsers. This is done by using the method `to_list()` from the `EventList` class. This requirement will be removed at a later stage, once all parsers are using the same structure.
 
 ```python
 return ProductionBreakdownList.to_list()
