@@ -1,19 +1,20 @@
-A parser is a python script that defines one or more functions that fetch data for a particular zone and/or exchange. 
+
+## Electricity Maps parsers 
+
+A parser is a python script that defines one or more functions that fetch data for a particular zone and/or exchange.
 
 A parser can be built if there is a public URL that contains electricity generation data for a specific zone. See the [Technical Requirements for Parsers](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Technical-requirements-for-parser-data) to verify that the source you have found does indeed fit these requirements.
 
 If you're looking to contribute, but don't have a specific zone in mind, you can take a look at the [Missing Countries Overview](https://github.com/electricitymaps/electricitymaps-contrib/issues/3933) which has information on where we think a parser might be buildable.
 
-### Parser validation 
+### Parser validation
 
-In 2023, we implemented a new data structure to be returned by the parsers. The aim of this new structure is to make sure that all parsed data is compliant with the expected format. This prevents errors further down the pipeline.
-As we have a lot of parsers, there can be numerous reviews at the same time. Reviewing multiple changes at once can lead to errors. We have seen that sometimes type or format errors were missed and this was a potential failure further down the data pipeline. 
+In 2023, we implemented a new data structure to be returned by the parsers. The aim of this new structure is to make sure that all parsed data is compliant with the expected format. This prevents errors further down the pipeline. 
 
-Implementing a strict structure will also make it easier for you as a contributor to see the expected return structure. Combined with type hints you should be able to easily understand the datastructure and catch errors at early stages.The standardisation of our parser codebase is also necessary to ensure better maintainability and the reliability of the data ingested by our pipelines.
 
 ## Return value signature
 
-A parser should return a parser `Event` or preferably, an `EventList` if multiple time values can be fetched. An Event object represents any kind of grid events that we are capable of processing. The backend will automatically update past values properly.
+A parser should return an `EventList` object. An Event object represents any kind of grid events that we are capable of processing. The backend will automatically update past values properly.
 
 The `Event` class is abstract and is used to create the following sub-classes representing the different data kind we accept at the moment:
 * Exchange
@@ -22,29 +23,29 @@ The `Event` class is abstract and is used to create the following sub-classes re
 * TotalConsumption
 * Price
 
-In cases where the parser function collects data for more than one datetime, the data should be stored in the following objects: 
+In cases where the parser function collects data for more than one datetime, the data should be stored in the following objects:
 * ExchangeList
 * TotalProductionList
 * ProductionBreakdownList
 * TotalConsumptionList
 * PriceList
 
-Each event has a `sourceType` attribute: 
+Each event has a `sourceType` attribute:
 * measured
 * estimated
 * forecasted
 
-By default, the `sourceType` is set to `measured` and this attribute doesn't need to be set. For forecasted data (ie. consumption forecast), the `sourceType` needs to be set to `forecasted` at the creation of the event. 
+By default, the `sourceType` is set to `measured` and this attribute doesn't need to be set. For forecasted data (ie. consumption forecast), the `sourceType` needs to be set to `forecasted` at the creation of the event.
 
-Each event represents a data point that provides the value for a given datetime. The different `Event` objects are found [here](https://raw.githubusercontent.com/electricitymaps/electricitymaps-contrib/master/electricitymap/contrib/lib/models/events.py) The expected format for a production parser event follows:
+Each event represents a data point that provides the value for a given datetime. The different `Event` objects are found [here](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/electricitymap/contrib/lib/models/events.py) The expected format for a production parser event follows:
 
 ```python
 
 ProductionBreakdown(
-    datetime: datetime(2023,5,8,16,34, tzinfo='timezone'),
-    zoneKey= 'zoneKey',
-    source='mysource.com’
-    production=ProductionMix(wind=7, solar=8, hydro=10)
+	datetime: datetime(2023,5,8,16,34, tzinfo='timezone'),
+	zoneKey= 'zoneKey',
+	source='mysource.com’
+	production=ProductionMix(wind=7, solar=8, hydro=10)
 }
 ```
 The expected format for a consumption parser event follows:
@@ -52,10 +53,10 @@ The expected format for a consumption parser event follows:
 ```python
 
 TotalConsumption(
-    datetime: datetime(2023,5,8,16,34, tzinfo='timezone'),
-    zoneKey= 'zoneKey',
-    source='mysource.com’
-    consumption= value
+	datetime: datetime(2023,5,8,16,34, tzinfo='timezone'),
+	zoneKey= 'zoneKey',
+	source='mysource.com’
+	consumption= 1234.56
 }
 ```
 
@@ -68,59 +69,43 @@ from electricitymap.contrib.config import ZoneKey
 
 ```python
 ProductionBreakdown(zoneKey=ZoneKey('DE'),
-    ***values)
+	***values)
 ```
 
 and for exchange parsers, the zone identifier are sorted zone keys:
 
 ```python
 Exchange(zoneKey= ZoneKey('DE->FR'),
-    ***values)
+	***values)
 ```
 
-When a function parser data for multiple datetimes, the return argument must be converted to a list in order to ensure consistency across all parsers. This is done by using the method `to_list()` from the `EventList` class. This requirement will be removed at a later stage, once all parsers are using the same structure.
+For historical reasons we need for now to convert the EventList object to a list of plain dictionaries. This is done by using the method `to_list()` from the `EventList` class. This requirement will be removed at a later stage, once all parsers are using the same structure.
 
 ```python
-return ProductionBreakdownList.to_list()
+return ProductionBreakdownList(logger).to_list()
 ```
 ## Parser arguments
 
 All parsers must contain the following arguments:
 
-  - zone key information. `zone_key` if the parser only fetches data for single zone. `zone_key1` and `zone_key2` if the parser fetches data for an exchange.
+  - zone key information. `zone_key` if the parser only fetches data for a single zone. `zone_key1` and `zone_key2` if the parser fetches data for an exchange.
   - `session`: a [python request](https://2.python-requests.org/en/master/) session that you can re-use to make HTTP requests.
   - `target_datetime`: used to fetch historical data when available.
   - `logger`: a `logging.Logger` whose output is publicly available for anyone to monitor correct functioning of the parsers.
 
 ### Parser template
 
-To help you get started, you can find a parser template [here](https://raw.githubusercontent.com/electricitymaps/electricitymaps-contrib/master/parsers/examples/example_parser.py) as well as an [example](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/parsers/examples/production.md) to build a `fetch_production` function.
+To help you get started, you can find a parser template [here](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/parsers/examples/example_parser.py) as well as an [example](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/parsers/examples/production.md) to build a `fetch_production` function.
 
 **See below for complete signatures**
 
-## Zone functions
+## Parser functions
+
 ### fetch_consumption
 
 Return the consumption at the current time as a `TotalConsumption` object if only one data point is available or a `TotalConsumptionList` if the function parses data for multiple datetimes.
 
 The `consumption` values (MW) should never be negative.
-
-For one event:
-```python
-
-def fetch_consumption(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
-    return TotalConsumption(
-        zoneKey= ZoneKey(zone_key),
-        datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-        consumption= 5500.0,
-        source= 'mysource.com')
-```
-For multiple events:
 ```python
 
 def fetch_consumption(
@@ -147,23 +132,6 @@ The `currency` values should be a three letter string representing the currency 
 
 `price` values is price per MWh and can be both positive and negative. It should, when possible, represent the day-ahead prices of the zone.
 
-For one event:
-```python
-def fetch_price(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
-    return Price(
-        zoneKey= ZoneKey(zone_key),
-        datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-        currency= 'EUR',
-        price= 0.0,
-        source= 'mysource.com'
-    )
-```
-For multiple events:
 ```python
 def fetch_price(
     zone_key: str,
@@ -190,37 +158,6 @@ The `production` values (MW) should never be negative. Use `None`, or omit the k
 
 `storage` values can be both positive (when storing energy) or negative (when the storage is discharged).
 
-For one event:
-```python
-def fetch_production(
-    zone_key: str = "FR",
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger =getLogger(__name__),
-) -> Dict[str, Any]:
-    return ProductionBreakdown(
-      zoneKey= ZoneKey(zone_key),
-      datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-      production= ProductionMix(         
-          biomass= 0.0,
-          coal= 0.0,
-          gas= 0.0,
-          hydro= 0.0,
-          nuclear= None,
-          oil= 0.0,
-          solar= 0.0,
-          wind= 0.0,
-          geothermal= 0.0,
-          unknown= 0.0
-      ),
-      storage = StorageMix(
-          battery= 0.0,
-          hydro= 0.0,
-      ),
-      source= 'mysource.com'
-    )
-```
-For multiple events:
 ```python
 def fetch_production(
     zone_key: str,
@@ -246,22 +183,6 @@ The function returns a `TotalConsumption` object. If there are multiple datapoin
 
  The `sourceType` is `EventSourceType.forecasted`.
 
-For one event:
-```python
-def fetch_consumption_forecast(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
-    return  TotalConsumption(
-        zoneKey= ZoneKey(zone_key),
-        datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-        consumption= 5500.0,
-        source= 'mysource.com',
-        sourceType= EventSourceType.forecasted)
-```
-For multiple events:
 ```python
 def fetch_consumption_forecast(
     zone_key: str,
@@ -286,22 +207,6 @@ Returns data for total generation. The Event kind is `TotalProduction` as no pow
 
  The `sourceType` is `EventSourceType.forecasted`
 
-For one event:
-```python
-def fetch_generation_forecast(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
-    return  TotalProduction(
-        zoneKey= ZoneKey(zone_key),
-        datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-        value= 5500.0,
-        source= 'mysource.com',
-        sourceType= EventSourceType.forecasted)
-```
-For multiple events:
 ```python
 def fetch_generation_forecast(
     zone_key: str,
@@ -325,26 +230,6 @@ In this case, as the function collects forecasted production by mode, it returns
 
 As the data is forecasted, the `sourceType` is `EventSourceType.forecasted` 
 
-For one event:
-```python
-def fetch_wind_solar_forecasts(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
-    return ProductionBreakdown(
-      zoneKey= ZoneKey(zone_key),
-      datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-      production= ProductionMix(         
-          solar= 0.0,
-          wind= 0.0,
-      ),
-      source= 'mysource.com',
-      sourceType= EventSourceType.forecasted)
-    )
-```
-For multiple events:
 ```python
 def fetch_wind_solar_forecasts(
     zone_key: str,
@@ -373,24 +258,6 @@ The `sortedZoneKeys` value should be a string in the format _zone_keyA->zone_key
 
 The `netFlow` value can be positive or negative, dictating the direction of the flow. Respecting the alphabetical sort of the zone keys, a positive value means the first zone is exporting to the second zone while a negative value means the first zone is importing from the second zone.
 
-For one event:
-```python
-def fetch_exchange(
-    zone_key1: str,
-    zone_key2: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-)  -> Dict[str, Any]:
-    sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
-    return Exchange(
-      zoneKey= ZoneKey(sortedZoneKeys),
-      datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-      netFlow= 0.0,
-      source= 'mysource.com'
-    )
-```
-For multiple events:
 ```python
 def fetch_exchange(
     zone_key1: str,
@@ -417,25 +284,6 @@ def fetch_exchange(
 Return the cross-border flow at the current time as an `Exchange` or an `ExchangeList` if data is available for multiple datetimes.
 As the data is forecasted, the `sourceType` is `EventSourceType.forecasted` 
 
-For one event:
-```python
-def fetch_exchange_forecast(
-    zone_key1: str,
-    zone_key2: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
-    logger: Logger = getLogger(__name__),
-)  -> Dict[str, Any]:
-    sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
-    return Exchange(
-      zoneKey= ZoneKey(sortedZoneKeys),
-      datetime= datetime(2023,3,22,tzinfo=pytz.UTC),
-      netFlow= 0.0,
-      source= 'mysource.com',
-      sourceType= EventSourceType.forecasted)
-    )
-```
-For multiple events:
 ```python
 def fetch_exchange(
     zone_key1: str,
