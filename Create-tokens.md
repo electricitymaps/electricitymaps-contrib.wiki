@@ -6,6 +6,10 @@
 
 Full information at https://transparency.entsoe.eu/content/static_content/Static%20content/web%20api/Guide.html
 
+## ENTSOE_REFETCH_TOKEN
+
+For local development you can set this to the same value as the ENTSOE_TOKEN as different token is only needed for the Electricity Maps backend.
+
 ## RESEAUX_ENERGIES_TOKEN
 
 1. Register at https://opendata.reseaux-energies.fr/pages/accueil/
