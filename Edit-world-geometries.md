@@ -51,6 +51,6 @@ Most edits can be done by a combination of the above sections. If you are stuck 
 
 ## Generate bounding boxes for a zone (if missing in zones.json)
 
-You can create bounding boxes for new or existing zones in `config/zones.json`:
-1) If replacing existing bounding boxes, first update value in `config/zones.json` with `"bounding_box": null`
-2) Run: `node web/geo/generate-zone-bounding-boxes.js ZONE_NAME`
+You can create bounding boxes for new or existing zones in `config/zones`:
+1) If replacing existing bounding boxes, first update value in `config/zones/ZONE.yaml` with `"bounding_box": null`
+2) Run: `ts-node --esm generateZoneBoundingBoxes.ts ZONE`
