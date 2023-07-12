@@ -16,9 +16,12 @@ The following sections contain examples of how to perform the most common edits 
 
 1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
 2. Toggle editing on the file. Right click the layer and select "Toggle editing"
-3. Select Vertex Tool. You can now drag around the vertices of the polygons to modify the polygon.
-4. When you are done editing, select "Toggle editing" again and save the new file.
-5. You can now run `yarn update-world`.
+3. Enable 'Topological Editing' under Project > Snapping Options > 'Enable Topological Editing' (see note below on why)
+4. Select Vertex Tool. You can now drag around the vertices of the polygons to modify the polygon.
+  ![Screenshot 2023-07-12 at 13 44 32](https://github.com/electricitymaps/electricitymaps-contrib/assets/3296643/8bfc05f4-060f-44f8-b7c1-7165a06c0157)
+
+5. When you are done editing, select "Toggle editing" again and save the new file.
+6. You can now run `pnpm generate-world` inside the `/web` folder.
 
 Note: There is a setting in QGIS called 'Topological Editing' which, when enabled, allows QGIS to determine shared boundaries between different features (polygons in our case) and automatically update the geometries of all relevant features when a vertex shared by multiple features is moved. Without this setting, you need to manually modify the neighbouring polygons to ensure that there are no overlaps or gaps between them.
 
@@ -31,7 +34,7 @@ This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) als
 3. Select the "Add Polygon Feature" tool. You can now draw a new polygon. Close the polygon by right-clicking.
 4. A dialogue box appears asking you to input "zoneName", "countryKey", "countryName". Fill in the correct information. For example for France, the input would be "FR", "FR", "France".
 5. When you are done editing, select "Toggle editing" again and save the new file.
-6. You can now run `yarn update-world`.
+6. You can now run `pnpm generate-world`.
 
 ## Remove a geometry
 
@@ -40,7 +43,7 @@ This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) als
 3. Select the "Select Feature By Area or Single Click" tool. You can now select a polygon.
 4. When a polygon has been selected, you can hit the delete button to remove the polygon.
 5. When you are done editing, select "Toggle editing" again and save the new file.
-6. You can now run `yarn update-world`.
+6. You can now run `pnpm generate-world`.
 
 
 ***
