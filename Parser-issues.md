@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sun, 23 Jul 2023 06:00:57 +0000
+Last updated: Mon, 24 Jul 2023 06:01:04 +0000
 
 ### Zones with no recent electricity production data
 
@@ -10,6 +10,11 @@ Last updated: Sun, 23 Jul 2023 06:00:57 +0000
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5562'>**CA-SK** – Canada Saskatchewan</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5599'>**CO** – Colombia</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/4288'>**IL** – Israel</a>
+- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5630'>**IN-EA** – India Eastern India</a>
+- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5631'>**IN-NE** – India North Eastern India</a>
+- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5632'>**IN-NO** – India Northern India</a>
+- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5633'>**IN-SO** – India Southern India</a>
+- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5634'>**IN-WE** – India Western India</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3999'>**PR** – Puerto Rico</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3981'>**UA** – Ukraine</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5136'>**US-HI-OA** – USA Oahu</a>
@@ -26,22 +31,18 @@ Last updated: Sun, 23 Jul 2023 06:00:57 +0000
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **CH**<br>Switzerland | <ul><li>Data for `production` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `price` parser</li></ul> |
+| **DE**<br>Germany | <ul><li>Data for `consumption` parser was delayed with 19.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 20.3 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 5.0 hours (expected max 4 hours)</li></ul> |
 | **IE**<br>Ireland | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **IN-DL**<br>India Delhi | <ul><li>Data for `production` parser was delayed with 11.7 hours (expected max 4 hours)</li></ul> |
-| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li><li>Data for `production` parser was delayed with 60.5 hours (expected max 4 hours)</li></ul> |
-| **IN-NE**<br>India North Eastern India | <ul><li>Data for `production` parser was delayed with 60.5 hours (expected max 4 hours)</li></ul> |
-| **IN-NO**<br>India Northern India | <ul><li>Data for `consumption` parser was delayed with 19.4 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 60.5 hours (expected max 4 hours)</li></ul> |
-| **IN-SO**<br>India Southern India | <ul><li>Data for `production` parser was delayed with 60.5 hours (expected max 4 hours)</li></ul> |
-| **IN-WE**<br>India Western India | <ul><li>Data for `consumption` parser was delayed with 12.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 60.5 hours (expected max 4 hours)</li></ul> |
+| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **IN-WE**<br>India Western India | <ul><li>Data for `consumption` parser was delayed with 12.5 hours (expected max 4 hours)</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
