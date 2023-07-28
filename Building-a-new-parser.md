@@ -69,15 +69,13 @@ from electricitymap.contrib.config import ZoneKey
 ```
 
 ```python
-ProductionBreakdown(zoneKey=ZoneKey('DE'),
-	***values)
+ProductionBreakdown(zoneKey=ZoneKey('DE'), ***values)
 ```
 
 and for exchange parsers, the zone identifier are sorted zone keys:
 
 ```python
-Exchange(zoneKey= ZoneKey('DE->FR'),
-	***values)
+Exchange(zoneKey= ZoneKey('DE->FR'), ***values)
 ```
 
 For historical reasons we need for now to convert the EventList object to a list of plain dictionaries. This is done by using the method `to_list()` from the `EventList` class. This requirement will be removed at a later stage, once all parsers are using the same structure.
