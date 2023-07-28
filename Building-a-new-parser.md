@@ -41,12 +41,13 @@ Each event represents a data point that provides the value for a given datetime.
 
 ```python
 
-ProductionBreakdown(
-	datetime: datetime(2023,5,8,16,34, tzinfo='timezone'),
-	zoneKey= 'zoneKey',
+ProductionBreakdown.create(
+    logger=logger,
+	datetime=datetime(2023,5,8,16,34, tzinfo='timezone'),
+	zoneKey='zoneKey',
 	source='mysource.com’
 	production=ProductionMix(wind=7, solar=8, hydro=10)
-}
+)
 ```
 The expected format for a consumption parser event follows:
 
