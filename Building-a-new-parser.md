@@ -54,11 +54,11 @@ The expected format for a consumption parser event follows:
 ```python
 
 TotalConsumption(
-	datetime: datetime(2023,5,8,16,34, tzinfo='timezone'),
-	zoneKey= 'zoneKey',
+	datetime=datetime(2023,5,8,16,34, tzinfo='timezone'),
+	zoneKey='zoneKey',
 	source='mysource.com’
 	consumption= 1234.56
-}
+)
 ```
 
 A zone key identifier is required for each parser event. This identifier needs to be included in `ZONES_CONFIG` or `EXCHANGES_CONFIG`.
@@ -118,10 +118,12 @@ def fetch_consumption(
     all_consumption_events = # all events with a datetime and a consumption value
     consumption_list = TotalConsumptionList(logger)
     for event in all_consumption_events:
-         consumption_list.append(zoneKey= ZoneKey(zone_key),
-        datetime= event.datetime,
-        consumption= event.consumption_value,
-        source= 'mysource.com')
+        consumption_list.append(
+            zoneKey=ZoneKey(zone_key),
+            datetime=event.datetime,
+            consumption=event.consumption_value,
+            source='mysource.com'
+        )
     return consumption_list.to_list()
 ```
 
@@ -143,11 +145,13 @@ def fetch_price(
     all_price_events = # all events with a datetime and a price value
     price_list = PriceList(logger)
     for event in all_price_events:
-        price_list.append(zoneKey= ZoneKey(zone_key),
-        datetime= event.datetime,
-        currency= 'EUR',
-        price= event.price_value,
-        source= 'mysource.com')
+        price_list.append(
+            zoneKey=ZoneKey(zone_key),
+            datetime=event.datetime,
+            currency='EUR',
+            price=event.price_value,
+            source='mysource.com'
+    )
     return price_list.to_list()
 ```
 
@@ -169,12 +173,13 @@ def fetch_production(
     all_production_events = # all events with a datetime and a production breakdown and/or a storage breakdown
     production_list = ProductionBreakdownList(logger)
     for event in all_production_events:
-        production_list.append(zoneKey= ZoneKey(zone_key),
-        datetime= event.datetime,
-        production= event.production_mix,
-        storage = event.storage_mix,
-        source= 'mysource.com'
-    )
+        production_list.append(
+            zoneKey=ZoneKey(zone_key),
+            datetime=event.datetime,
+            production=event.production_mix,
+            storage=event.storage_mix,
+            source='mysource.com'
+         )
     return production_list.to_list()
 ```
 
@@ -194,11 +199,13 @@ def fetch_consumption_forecast(
     all_consumption_events = # all events with a datetime and a consumption value
     consumption_list = TotalConsumptionList(logger)
     for event in all_consumption_events:
-         consumption_list.append(zoneKey= ZoneKey(zone_key),
-        datetime= event.datetime,
-        consumption= event.consumption_value,
-        source= 'mysource.com',
-        sourceType= EventSourceType.forecasted)
+        consumption_list.append(
+            zoneKey=ZoneKey(zone_key),
+            datetime=event.datetime,
+            consumption=event.consumption_value,
+            source='mysource.com',
+            sourceType=EventSourceType.forecasted
+        )
     return consumption_list.to_list()
 ```
 
@@ -218,11 +225,13 @@ def fetch_generation_forecast(
     all_generation_events = # all events with a datetime and a generation value
     generation_list = TotalProductionList(logger)
     for event in all_generation_events:
-         consumption_list.append(zoneKey= ZoneKey(zone_key),
-        datetime= event.datetime,
-        value= event.generation_value,
-        source= 'mysource.com',
-        sourceType= EventSourceType.forecasted)
+        consumption_list.append(
+            zoneKey=ZoneKey(zone_key),
+            datetime=event.datetime,
+            value=event.generation_value,
+            source='mysource.com',
+            sourceType=EventSourceType.forecasted
+        )
     return generation_list.to_list()
 ```
 ### fetch_wind_solar_forecasts
@@ -241,12 +250,13 @@ def fetch_wind_solar_forecasts(
     all_production_events = # all events with a datetime and a production breakdown
     production_list = ProductionBreakdownList(logger)
     for event in all_production_events:
-        production_list.append(zoneKey= ZoneKey(zone_key),
-        datetime= event.datetime,
-        production= event.production_mix,
-        source= 'mysource.com',
-        sourceType= EventSourceType.forecasted
-    )
+        production_list.append(
+            zoneKey=ZoneKey(zone_key),
+            datetime=event.datetime,
+            production=event.production_mix,
+            source='mysource.com',
+            sourceType=EventSourceType.forecasted
+        )
     return production_list.to_list()
 ```
 
@@ -271,12 +281,12 @@ def fetch_exchange(
     all_exchange_events = # all events with a datetime and an exchange value
     exchange_list = ExchangeList(logger)
     for event in all_exchange_events:
-    exchange_list.append(
-      zoneKey= ZoneKey(sortedZoneKeys),
-      datetime= event.datetime,
-      netFlow= event.exchange_value,
-      source= 'mysource.com'
-    )
+         exchange_list.append(
+           zoneKey=ZoneKey(sortedZoneKeys),
+           datetime=event.datetime,
+           netFlow=event.exchange_value,
+           source='mysource.com'
+         )
     return exchange_list.to_list()
 ```
 
@@ -297,13 +307,13 @@ def fetch_exchange(
     all_exchange_events = # all events with a datetime and an exchange value
     exchange_list = ExchangeList(logger)
     for event in all_exchange_events:
-    exchange_list.append(
-      zoneKey= ZoneKey(sortedZoneKeys),
-      datetime= event.datetime,
-      netFlow= event.exchange_value,
-      source= 'mysource.com',
-      sourceType= EventSourceType.forecasted
-    )
+        exchange_list.append(
+            zoneKey=ZoneKey(sortedZoneKeys),
+            datetime=event.datetime,
+            netFlow=event.exchange_value,
+            source='mysource.com',
+            sourceType=EventSourceType.forecasted
+        )
     return exchange_list.to_list()
 ```
 ## Final steps
