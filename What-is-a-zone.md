@@ -39,8 +39,6 @@ Generation only balancing authorities are listed by the EIA in the section [_Gen
 
 We are currently doing the following transfers:
 
-- **US-FLA-FPL** (Florida Power & Light Co) is integrating all the produced electricity from US-FLA-NSB (Utilities Commission of New Smyrna Beach).
-- **US-SE-SOCO** (Southern Company Services, Inc. - Trans) is integrating all the produced electricity from US-SE-AEC (PowerSouth Energy Cooperative).
 - **US-SW-SRP** (Salt River Project) is integrating all the produced electricity from US-SW-DEAA (Arlington Valley, LLC – AVBA) and US-SW-HGMA (New Harquahala Generating Company, LLC – HGBA).
 - **US-NW-NWMT** (Northwestern Energy (Nwmt)) is integrating all the produced electricity from US-NW-GWA (NaturEner Power Watch, LLC) and US-NW-WWA (NaturEner Wind Watch, LLC).
 - **US-SW-WALC** (Western Area Power Administration - Desert Southwest Region) is integrating all the produced electricity from US-SW-GRIF (Griffith Energy, LLC).
