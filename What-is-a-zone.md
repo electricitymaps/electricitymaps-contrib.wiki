@@ -1,6 +1,10 @@
 # Defining zones
 Electricity Maps traces back the origin of the consumed electricity for more than 200 zones across the world. We are defining a zone as the physical grid on which consumers and producers are connected and which is controlled by a grid operator. Some grid operators are defining sub divisions for their grids like bidding zones. When those are available with the right data on this level, we aim at displaying the smallest subdivision available.
 
+**A zone might not always map to a political entity (country, state or region). The most prominent example of this is the US where the BA zones do not match with state lines.**
+
+At Electricity Maps, a zone is defined as a grid where electricity is consumed, and balanced by a grid operator.
+
 # Grid operators
 The grid operator is the entity responsible for balancing electricity production and consumption on its grid, as well as imports or exports of electricity from/to neighboring grids. They take different names in different regions of the world with different responsibilities:
 Balancing authorities (BA) in Northern America 
@@ -10,10 +14,6 @@ European Transmission System Operators (TSOs) are entities operating independent
 Regional and National Load Despatch Centres in India are responsible for balancing the grid between consumers and producers in their respective regions as well as handling exchanges with other grids.
 Energy Market Operator in Australia
 …
-
-A zone might not always map to a political entity (country, state or region). The most prominent example of this is the US where the BA zones do not match with state lines.
-
-At Electricity Maps, a zone is defined as a grid where electricity is consumed, and balanced by a grid operator.
 
 # Generation Only Zones
 
