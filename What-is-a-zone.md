@@ -15,6 +15,9 @@ European Transmission System Operators (TSOs) are entities operating independent
 - **Energy Market Operator** in Australia
 - …
 
+## Retired grid operators/zones
+
+
 # Generation Only Zones
 
 Some grid operators are only producing electricity which is then entirely supplied to another grid due to purchase agreements. In their zone, there are no consumers of electricity.
@@ -32,3 +35,5 @@ We are currently doing the following transfers:
 - **US-NW-PACW** is integrating all gas related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
 - **US-NW-BPAT** is integrating all wind related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
 South Carolina Public Service Authority (US-CAR-SC) is integrating a third of the nuclear related electricity production from US-CAR-SCEG
+
+# Biding zones in the US
