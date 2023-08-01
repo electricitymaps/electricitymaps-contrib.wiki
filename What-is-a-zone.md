@@ -16,11 +16,18 @@ European Transmission System Operators (TSOs) are entities operating independent
 - …
 
 ## Retired grid operators/zones
-It can happen that grid operators are discontinued. In most cases a new grid operator will take over operations. The new grid operator can be an entirely new player or an existing operator will take over the zone, effectively merging two zones.
-In the latter case, we will merge the zones on our app and reprocess our historical dataset to reallocate the data from the retiring zone to the newly extended zone. Therefore ensuring that our dataset remains consistent in terms of zones throughout time. Retired zones are archived in the retired zones [folder](https://github.com/electricitymaps/electricitymaps-contrib/tree/master/config/retired_zones).
-So far we did this for the following zones:
-- US-SE-AEC has been merged with US-SE-SOCO
-- US-FLA-NSB has been merged with US-FLA-FPL
+
+It can happen that grid operators are discontinued. In most cases, a new grid operator will take over operations. The new grid operator can be an entirely new player or an existing operator will take over the zone, effectively merging two zones.
+In the latter case, we will merge the zones on our app and reprocess our historical dataset to reallocate the data from the retiring zone to the newly extended zone. Therefore, ensuring that our dataset remains consistent in terms of zones throughout time. Retired zones are archived in the retired zones [folder](https://github.com/electricitymaps/electricitymaps-contrib/tree/master/config/retired_zones).
+So far, we did this for the following zones:
+
+- __US-FLA-NSB__ has been integrated within US-FLA-FPL.
+- __US-NW-AVRN__ has been integrated within two different zones. Gas production has been integrated within US-NW-PACW, wind within US-NW-BPAT.
+- __US-SE-AEC__ has been integrated within US-SE-SOCO.
+- __US-SW-HGMA__ has been integrated within US-SW-SRP.
+- __US-SW-DEAA__ has been integrated within US-SW-SRP.
+
+
 
 
 # Generation Only Zones
@@ -29,14 +36,17 @@ Some grid operators are only producing electricity which is then entirely suppli
 
 To simplify zone definitions, we merged those zones together with neighbouring zones in which the electricity is actually consumed. We do this when we are able to know where the electricity goes.
 
-US:
-Generation only balancing authorities are listed by the EIA in the section Generation-only BAs
-https://www.eia.gov/electricity/gridmonitor/about
+**United States of America:**
+
+Generation only balancing authorities are listed by the EIA in the section [_Generation-only BAs_](https://www.eia.gov/electricity/gridmonitor/about)
 
 We are currently doing the following transfers:
-- BA **Salt River Project (US-SW-SRP)** is integrating all of the produced electricity from Arlington Valley, LLC – AVBA (US-SW-DEAA) and New Harquahala Generating Company, LLC – HGBA (US-SW-HGMA)
-- BA **Northwestern Energy (Nwmt)(US-NW-NWMT)** is integrating all of the produced electricity from NaturEner Power Watch, LLC (US-NW-GWA) and NaturEner Wind Watch, LLC (US-NW-WWA)
-- **US-SW-WALC** is integrating all of the produced electricity from Griffith Energy, LLC (US-SW-GRIF)
-- **US-NW-PACW** is integrating all gas related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
-- **US-NW-BPAT** is integrating all wind related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
-South Carolina Public Service Authority (US-CAR-SC) is integrating a third of the nuclear related electricity production from US-CAR-SCEG
+
+- **US-FLA-FPL** (Florida Power & Light Co) is integrating all the produced electricity from US-FLA-NSB (Utilities Commission of New Smyrna Beach).
+- **US-SE-SOCO** (Southern Company Services, Inc. - Trans) is integrating all the produced electricity from US-SE-AEC (PowerSouth Energy Cooperative).
+- **US-SW-SRP** (Salt River Project) is integrating all the produced electricity from US-SW-DEAA (Arlington Valley, LLC – AVBA) and US-SW-HGMA (New Harquahala Generating Company, LLC – HGBA).
+- **US-NW-NWMT** (Northwestern Energy (Nwmt)) is integrating all the produced electricity from US-NW-GWA (NaturEner Power Watch, LLC) and US-NW-WWA (NaturEner Wind Watch, LLC).
+- **US-SW-WALC** (Western Area Power Administration - Desert Southwest Region) is integrating all the produced electricity from US-SW-GRIF (Griffith Energy, LLC).
+- **US-NW-PACW** (PacifiCorp West) is integrating all gas related electricity production from US-NW-AVRN (Avangrid Renewables, LLC).
+- **US-NW-BPAT** (Bonneville Power Administration) is integrating all wind related electricity production from US-NW-AVRN (Avangrid Renewables, LLC).
+- **US-CAR-SC** (South Carolina Public Service Authority) is integrating a third of the nuclear related electricity production from US-CAR-SCEG (Dominion Energy South Carolina, Inc.).
