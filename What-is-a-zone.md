@@ -22,10 +22,7 @@ In the latter case, we will merge the zones on our app and reprocess our histori
 So far, we did this for the following zones:
 
 - __US-FLA-NSB__ has been integrated within US-FLA-FPL.
-- __US-NW-AVRN__ has been integrated within two different zones. Gas production has been integrated within US-NW-PACW, wind within US-NW-BPAT.
 - __US-SE-AEC__ has been integrated within US-SE-SOCO.
-- __US-SW-HGMA__ has been integrated within US-SW-SRP.
-- __US-SW-DEAA__ has been integrated within US-SW-SRP.
 
 
 
