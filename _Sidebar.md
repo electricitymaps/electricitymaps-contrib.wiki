@@ -18,6 +18,7 @@
     * [Format your code contribution](https://github.com/electricitymap/electricitymap-contrib/wiki/Format-your-code-contribution)
 * [Troubleshooting](https://github.com/electricityMap/electricitymap-contrib/wiki/Troubleshooting)
 # Methodology
+* [What is a zone](https://github.com/electricitymaps/electricitymaps-contrib/wiki/What-is-a-zone)
 * [Data sources](https://github.com/electricityMap/electricitymap-contrib/blob/master/DATA_SOURCES.md)
 * [Carbon intensity calculations](https://github.com/electricityMap/electricitymap-contrib/wiki/Carbon-intensity-calculations)
 * [Emission factors](https://github.com/electricityMap/electricitymap-contrib/wiki/Emission-factors)
