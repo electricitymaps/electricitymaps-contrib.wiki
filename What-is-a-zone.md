@@ -7,12 +7,12 @@ At Electricity Maps, a zone is defined as a grid where electricity is consumed, 
 
 # Grid operators
 The grid operator is the entity responsible for balancing electricity production and consumption on its grid, as well as imports or exports of electricity from/to neighboring grids. They take different names in different regions of the world with different responsibilities:
-- Balancing authorities (BA) in Northern America 
+- **Balancing authorities (BA)** in Northern America 
 Balancing authorities, a functional role defined by the North American Electric 		Reliability Corporation (NERC), are mainly responsible for balancing electricity supply, demand, and 	interchange on their electric systems in real time.
-- Transmission System Operator (TSO) in Europe and Japan
+- **Transmission System Operator (TSO)** in Europe and Japan
 European Transmission System Operators (TSOs) are entities operating independently from the other electricity market players and are responsible for the bulk transmission of electric power on the main high voltage electric networks. TSOs provide grid access to the electricity market players (i.e. generating companies, traders, suppliers, distributors and directly connected customers) according to non-discriminatory and transparent rules.
-- Regional and National Load Despatch Centres in India are responsible for balancing the grid between consumers and producers in their respective regions as well as handling exchanges with other grids.
-- Energy Market Operator in Australia
+- **Regional and National Load Despatch Centres** in India are responsible for balancing the grid between consumers and producers in their respective regions as well as handling exchanges with other grids.
+- **Energy Market Operator** in Australia
 - …
 
 # Generation Only Zones
@@ -26,9 +26,9 @@ Generation only balancing authorities are listed by the EIA in the section Gener
 https://www.eia.gov/electricity/gridmonitor/about
 
 We are currently doing the following transfers:
-- BA Salt River Project (US-SW-SRP) is integrating all of the produced electricity from Arlington Valley, LLC – AVBA (US-SW-DEAA) and New Harquahala Generating Company, LLC – HGBA (US-SW-HGMA)
-- BA Northwestern Energy (Nwmt)(US-NW-NWMT) is integrating all of the produced electricity from NaturEner Power Watch, LLC (US-NW-GWA) and NaturEner Wind Watch, LLC (US-NW-WWA)
-- US-SW-WALC is integrating all of the produced electricity from Griffith Energy, LLC (US-SW-GRIF)
-- US-NW-PACW is integrating all gas related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
-- US-NW-BPAT is integrating all wind related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
+- BA **Salt River Project (US-SW-SRP)** is integrating all of the produced electricity from Arlington Valley, LLC – AVBA (US-SW-DEAA) and New Harquahala Generating Company, LLC – HGBA (US-SW-HGMA)
+- BA **Northwestern Energy (Nwmt)(US-NW-NWMT)** is integrating all of the produced electricity from NaturEner Power Watch, LLC (US-NW-GWA) and NaturEner Wind Watch, LLC (US-NW-WWA)
+- **US-SW-WALC** is integrating all of the produced electricity from Griffith Energy, LLC (US-SW-GRIF)
+- **US-NW-PACW** is integrating all gas related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
+- **US-NW-BPAT** is integrating all wind related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
 South Carolina Public Service Authority (US-CAR-SC) is integrating a third of the nuclear related electricity production from US-CAR-SCEG
