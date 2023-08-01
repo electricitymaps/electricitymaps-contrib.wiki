@@ -16,6 +16,11 @@ European Transmission System Operators (TSOs) are entities operating independent
 - …
 
 ## Retired grid operators/zones
+It can happen that grid operators are discontinued. In most cases a new grid operator will take over operations. The new grid operator can be an entirely new player or an existing operator will take over the zone, effectively merging two zones.
+In the latter case, we will merge the zones on our app and reprocess our historical dataset to reallocate the data from the retiring zone to the newly extended zone. Therefore ensuring that our dataset remains consistent in terms of zones throughout time. Retired zones are archived in the retired zones [folder](https://github.com/electricitymaps/electricitymaps-contrib/tree/master/config/retired_zones).
+So far we did this for the following zones:
+- US-SE-AEC has been merged with US-SE-SOCO
+- US-FLA-NSB has been merged with US-FLA-FPL
 
 
 # Generation Only Zones
@@ -35,5 +40,3 @@ We are currently doing the following transfers:
 - **US-NW-PACW** is integrating all gas related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
 - **US-NW-BPAT** is integrating all wind related electricity production from Avangrid Renewables, LLC (US-NW-AVRN)
 South Carolina Public Service Authority (US-CAR-SC) is integrating a third of the nuclear related electricity production from US-CAR-SCEG
-
-# Biding zones in the US
