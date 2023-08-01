@@ -7,13 +7,13 @@ At Electricity Maps, a zone is defined as a grid where electricity is consumed, 
 
 # Grid operators
 The grid operator is the entity responsible for balancing electricity production and consumption on its grid, as well as imports or exports of electricity from/to neighboring grids. They take different names in different regions of the world with different responsibilities:
-Balancing authorities (BA) in Northern America 
+- Balancing authorities (BA) in Northern America 
 Balancing authorities, a functional role defined by the North American Electric 		Reliability Corporation (NERC), are mainly responsible for balancing electricity supply, demand, and 	interchange on their electric systems in real time.
-Transmission System Operator (TSO) in Europe and Japan
+- Transmission System Operator (TSO) in Europe and Japan
 European Transmission System Operators (TSOs) are entities operating independently from the other electricity market players and are responsible for the bulk transmission of electric power on the main high voltage electric networks. TSOs provide grid access to the electricity market players (i.e. generating companies, traders, suppliers, distributors and directly connected customers) according to non-discriminatory and transparent rules.
-Regional and National Load Despatch Centres in India are responsible for balancing the grid between consumers and producers in their respective regions as well as handling exchanges with other grids.
-Energy Market Operator in Australia
-…
+- Regional and National Load Despatch Centres in India are responsible for balancing the grid between consumers and producers in their respective regions as well as handling exchanges with other grids.
+- Energy Market Operator in Australia
+- …
 
 # Generation Only Zones
 
