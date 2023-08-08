@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Mon, 07 Aug 2023 06:00:51 +0000
+Last updated: Tue, 08 Aug 2023 06:00:53 +0000
 
 ### Zones with no recent electricity production data
 
@@ -9,11 +9,6 @@ Last updated: Mon, 07 Aug 2023 06:00:51 +0000
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3943'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5599'>**CO** – Colombia</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/4288'>**IL** – Israel</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5703'>**IN-EA** – India Eastern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5704'>**IN-NE** – India North Eastern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5705'>**IN-NO** – India Northern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5706'>**IN-SO** – India Southern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5707'>**IN-WE** – India Western India</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3999'>**PR** – Puerto Rico</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3981'>**UA** – Ukraine</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5136'>**US-HI-OA** – USA Oahu</a>
@@ -39,9 +34,11 @@ Last updated: Mon, 07 Aug 2023 06:00:51 +0000
 | **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **IE**<br>Ireland | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IN-NO**<br>India Northern India | <ul><li>Data for `consumption` parser was delayed with 9.3 hours (expected max 4 hours)</li></ul> |
-| **IN-WE**<br>India Western India | <ul><li>Data for `consumption` parser was delayed with 12.5 hours (expected max 4 hours)</li></ul> |
+| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-NE**<br>India North Eastern India | <ul><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-NO**<br>India Northern India | <ul><li>Data for `consumption` parser was delayed with 15.1 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-SO**<br>India Southern India | <ul><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-WE**<br>India Western India | <ul><li>Data for `consumption` parser was delayed with 12.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -56,13 +53,13 @@ Last updated: Mon, 07 Aug 2023 06:00:51 +0000
 | **LK**<br>Sri Lanka | <ul><li>Data for `production` parser was delayed with 11.8 hours (expected max 4 hours)</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
-| **RE**<br>Réunion | <ul><li>Data for `production` parser was delayed with 7.2 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **TH**<br>Thailand | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-FLA-JEA**<br>USA Jacksonville Electric Authority | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-FLA-JEA**<br>USA Jacksonville Electric Authority | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **VN-C**<br>Vietnam Central Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-N**<br>Vietnam Northern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
