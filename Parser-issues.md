@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 30 Aug 2023 06:01:11 +0000
+Last updated: Wed, 30 Aug 2023 06:01:22 +0000
 
 ### Zones with no recent electricity production data
 
