@@ -1,6 +1,6 @@
 ## Setup Python development environment
 
-1. Ensure you are using Python 3.8 (We recommend using [pyenv](https://github.com/pyenv/pyenv) to handle different Python versions.)
+1. Ensure you are using Python 3.10 (We recommend using [pyenv](https://github.com/pyenv/pyenv) to handle different Python versions.)
 
 2. Ensure you have the dependency management tool [Poetry](https://python-poetry.org) installed by this [guide](https://python-poetry.org/docs/#installation). The easiest is to do `pip install poetry`
 
@@ -24,12 +24,12 @@ To ensure all dependencies required by opencv are installed, you can run `apt-ge
 
 ### Having problems?
 
-First up, make sure you're using Python `3.8`. Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
+First up, make sure you're using Python `3.10`. Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
 
 If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
 
 ## Setup frontend environment
-1. Ensure you have [nodejs](https://nodejs.org/) 14.15 or higher installed.
+1. Ensure you have [nodejs](https://nodejs.org/) 18 or higher installed.
 2. Run: 
 
    ```bash
