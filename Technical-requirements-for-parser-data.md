@@ -6,13 +6,14 @@
 * Contain a full breakdown of the production mix. 
 	* It is acceptable to have thermal production sources grouped as unknown.
 	* It won’t be possible to compute a carbon intensity if a significant portion of the unknown mix consists of renewable energy sources.
-* Contain the net flow of cross-border exchanges.
-	* Not required if the exchanges are insignificant for the electricity consumption in the zone.
-* There must be historical data going back more than one year
-	* Not required if it’s a new zone.
-	* There are most likely people depending on the current historical data, so we might not be able to change the data source without a historical data source.
 
 ## Nice to have
+
+* Contain the net flow of cross-border exchanges.
+	* Not required if the exchanges are insignificant for the electricity consumption in the zone.
+* Historical data going back more than one year
+	* Not required, but ideal
+	* There are most likely people depending on the current historical data, so we might not be able to change the data source without a historical data source.
 * Electricity prices (Day-ahead)
 
 
