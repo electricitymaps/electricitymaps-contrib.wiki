@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Mon, 16 Oct 2023 06:00:31 +0000
+Last updated: Tue, 17 Oct 2023 06:00:37 +0000
 
 ### Zones with no recent electricity production data
 
@@ -9,11 +9,6 @@ Last updated: Mon, 16 Oct 2023 06:00:31 +0000
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3943'>**BY** – Belarus</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5599'>**CO** – Colombia</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6000'>**IL** – Israel</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6016'>**IN-EA** – India Eastern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6017'>**IN-NE** – India North Eastern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6018'>**IN-NO** – India Northern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6019'>**IN-SO** – India Southern India</a>
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6020'>**IN-WE** – India Western India</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5756'>**LK** – Sri Lanka</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5906'>**MN** – Mongolia</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3999'>**PR** – Puerto Rico</a>
@@ -41,8 +36,12 @@ Last updated: Mon, 16 Oct 2023 06:00:31 +0000
 | **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **IE**<br>Ireland | <ul><li>Data for `price` parser was delayed with 33.0 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
 | **IN-KA**<br>India Karnataka | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **IN-NE**<br>India North Eastern India | <ul><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-NO**<br>India Northern India | <ul><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-SO**<br>India Southern India | <ul><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
+| **IN-WE**<br>India Western India | <ul><li>Data for `production` parser was delayed with 36.5 hours (expected max 4 hours)</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -58,7 +57,7 @@ Last updated: Mon, 16 Oct 2023 06:00:31 +0000
 | **MN**<br>Mongolia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MX-BCS**<br>Mexico Baja California Sur | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **NI**<br>Nicaragua | <ul><li>Data for `price` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
+| **NI**<br>Nicaragua | <ul><li>Data for `price` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **PH-LU**<br>Philippines Luzon | <ul><li>Data for `production` parser was delayed with 14.1 hours (expected max 4 hours)</li></ul> |
 | **PH-MI**<br>Philippines Mindanao | <ul><li>Data for `production` parser was delayed with 14.1 hours (expected max 4 hours)</li></ul> |
 | **PH-VI**<br>Philippines Visayas | <ul><li>Data for `production` parser was delayed with 14.1 hours (expected max 4 hours)</li></ul> |
@@ -68,7 +67,7 @@ Last updated: Mon, 16 Oct 2023 06:00:31 +0000
 | **TH**<br>Thailand | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-CAR-YAD**<br>USA Alcoa Power Generating, Inc. Yadkin Division | <ul><li>Data for `production` parser was delayed with 54.0 hours (expected max 30 hours)</li></ul> |
+| **US-TEX-ERCO**<br>USA Electric Reliability Council Of Texas, Inc. | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 30 hours)</li></ul> |
 | **VN-C**<br>Vietnam Central Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-N**<br>Vietnam Northern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-S**<br>Vietnam Southern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
