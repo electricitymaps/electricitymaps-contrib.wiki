@@ -1,4 +1,3 @@
-
 ## Electricity Maps parsers 
 
 A parser is a python script that defines one or more functions that fetch data for a particular zone and/or exchange.
@@ -40,11 +39,10 @@ By default, the `sourceType` is set to `measured` and this attribute doesn't nee
 Each event represents a data point that provides the value for a given datetime. The different `Event` objects are found [here](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/electricitymap/contrib/lib/models/events.py) The expected format for a production parser event follows:
 
 ```python
-
 ProductionBreakdown.create(
     logger=logger,
 	datetime=datetime(2023,5,8,16,34, tzinfo='timezone'),
-	zoneKey='zoneKey',
+	zoneKey=ZoneKey('SOME_ZONE'),
 	source='mysource.com’
 	production=ProductionMix(wind=7, solar=8, hydro=10)
 )
@@ -52,10 +50,9 @@ ProductionBreakdown.create(
 The expected format for a consumption parser event follows:
 
 ```python
-
 TotalConsumption(
 	datetime=datetime(2023,5,8,16,34, tzinfo='timezone'),
-	zoneKey='zoneKey',
+	zoneKey=ZoneKey('SOME_ZONE'),
 	source='mysource.com’
 	consumption= 1234.56
 )
@@ -75,7 +72,7 @@ ProductionBreakdown(zoneKey=ZoneKey('DE'), ***values)
 and for exchange parsers, the zone identifier are sorted zone keys:
 
 ```python
-Exchange(zoneKey= ZoneKey('DE->FR'), ***values)
+Exchange(zoneKey=ZoneKey('DE->FR'), ***values)
 ```
 
 For historical reasons we need for now to convert the EventList object to a list of plain dictionaries. This is done by using the method `to_list()` from the `EventList` class. This requirement will be removed at a later stage, once all parsers are using the same structure.
@@ -105,19 +102,20 @@ To help you get started, you can find a parser template [here](https://github.co
 Return the consumption at the current time as a `TotalConsumption` object if only one data point is available or a `TotalConsumptionList` if the function parses data for multiple datetimes.
 
 The `consumption` values (MW) should never be negative.
-```python
 
+```python
 def fetch_consumption(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key: ZoneKey = ZoneKey('SOME_ZONE'),
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 ) -> Dict[str, Any]:
+    session = session or Session()
     all_consumption_events = # all events with a datetime and a consumption value
     consumption_list = TotalConsumptionList(logger)
     for event in all_consumption_events:
         consumption_list.append(
-            zoneKey=ZoneKey(zone_key),
+            zoneKey=zone_key,
             datetime=event.datetime,
             consumption=event.consumption_value,
             source='mysource.com'
@@ -135,16 +133,17 @@ The `currency` values should be a three letter string representing the currency 
 
 ```python
 def fetch_price(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key: ZoneKey = ZoneKey('SOME_ZONE'),
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 ) -> Dict[str, Any]:
+    session = session or Session()
     all_price_events = # all events with a datetime and a price value
     price_list = PriceList(logger)
     for event in all_price_events:
         price_list.append(
-            zoneKey=ZoneKey(zone_key),
+            zoneKey=zone_key,
             datetime=event.datetime,
             currency='EUR',
             price=event.price_value,
@@ -163,16 +162,17 @@ The `production` values (MW) should never be negative. Use `None`, or omit the k
 
 ```python
 def fetch_production(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key: ZoneKey = ZoneKey('SOME_ZONE'),
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 ) -> Dict[str, Any]:
+    session = session or Session()
     all_production_events = # all events with a datetime and a production breakdown and/or a storage breakdown
     production_list = ProductionBreakdownList(logger)
     for event in all_production_events:
         production_list.append(
-            zoneKey=ZoneKey(zone_key),
+            zoneKey=zone_key,
             datetime=event.datetime,
             production=event.production_mix,
             storage=event.storage_mix,
@@ -189,16 +189,17 @@ The function returns a `TotalConsumption` object. If there are multiple datapoin
 
 ```python
 def fetch_consumption_forecast(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key: ZoneKey = ZoneKey('SOME_ZONE'),
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 ) -> Dict[str, Any]:
+    session = session or Session()
     all_consumption_events = # all events with a datetime and a consumption value
     consumption_list = TotalConsumptionList(logger)
     for event in all_consumption_events:
         consumption_list.append(
-            zoneKey=ZoneKey(zone_key),
+            zoneKey=zone_key,
             datetime=event.datetime,
             consumption=event.consumption_value,
             source='mysource.com',
@@ -215,16 +216,17 @@ Returns data for total generation. The Event kind is `TotalProduction` as no pow
 
 ```python
 def fetch_generation_forecast(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key: ZoneKey = ZoneKey('SOME_ZONE'),
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 ) -> Dict[str, Any]:
+    session = session or Session()
     all_generation_events = # all events with a datetime and a generation value
     generation_list = TotalProductionList(logger)
     for event in all_generation_events:
         consumption_list.append(
-            zoneKey=ZoneKey(zone_key),
+            zoneKey=zone_key,
             datetime=event.datetime,
             value=event.generation_value,
             source='mysource.com',
@@ -240,11 +242,12 @@ As the data is forecasted, the `sourceType` is `EventSourceType.forecasted`
 
 ```python
 def fetch_wind_solar_forecasts(
-    zone_key: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key: ZoneKey = ZoneKey('SOME_ZONE'),
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 ) -> Dict[str, Any]:
+    session = session or Session()
     all_production_events = # all events with a datetime and a production breakdown
     production_list = ProductionBreakdownList(logger)
     for event in all_production_events:
@@ -269,12 +272,13 @@ The `netFlow` value can be positive or negative, dictating the direction of the 
 
 ```python
 def fetch_exchange(
-    zone_key1: str,
-    zone_key2: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key1: ZoneKey,
+    zone_key2: ZoneKey,
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 )  -> Dict[str, Any]:
+    session = session or Session()
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     all_exchange_events = # all events with a datetime and an exchange value
     exchange_list = ExchangeList(logger)
@@ -295,12 +299,13 @@ As the data is forecasted, the `sourceType` is `EventSourceType.forecasted`
 
 ```python
 def fetch_exchange(
-    zone_key1: str,
-    zone_key2: str,
-    session: Session = Session(),
-    target_datetime: Optional[datetime] = None,
+    zone_key1: ZoneKey,
+    zone_key2: ZoneKey,
+    session: Session | None = None,
+    target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
 )  -> Dict[str, Any]:
+    session = session or Session()
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     all_exchange_events = # all events with a datetime and an exchange value
     exchange_list = ExchangeList(logger)
@@ -330,12 +335,12 @@ For more info, check out the [example parser](https://github.com/tmrowco/electri
 1. Set up your local [development environment](https://github.com/electricitymap/electricitymap-contrib/wiki/Set-up-local-environment)
 
 2. Ensure dependencies are installed:
-   ```
+   ```sh
    poetry install -E parsers
    ```
 2. From the root folder, use the `test_parser.py` command line utility:
 
-   ```bash
+   ```sh
    poetry run test_parser FR price  # get latest price parser for France
    poetry run test_parser FR  # defaults to production if no data type is given
    
@@ -351,4 +356,3 @@ Exception: No ENTSOE_TOKEN found! Please add it into secrets.env!
 ```
 
 In such cases, please browse the website related to the provider and ask for an API key. Once you get hold of the API key, make it an environment variable. This fixes the error.
-
