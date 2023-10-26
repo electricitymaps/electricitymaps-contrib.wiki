@@ -62,12 +62,15 @@ There are two ways to run the frontend map the quickest and easiest way is to us
    ```
 
 #### Vite production build
-1. Run the following command in the web folder:
+1. Provide a value for the required environment variables, listed [here](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/web/README.md#building-for-production). These can be set in a [.env](https://vitejs.dev/guide/env-and-mode.html#env-files) file inside the web folder.
+
+2. Run the following command in the web folder:
 
    ```bash
    pnpm run build
    ```
-2. Start the preview server with:
+
+3. Start the preview server with:
    
    ```bash
    pnpm run preview
