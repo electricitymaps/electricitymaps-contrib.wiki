@@ -1,20 +1,20 @@
 # Manual capacity update 
 
 This page contains guidelines to manually update the capacities of the following zones. You can find more information about the process [here](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process).
-* [AU-NT](#au-nt)
-* [CA-SK](#ca-sk)
-* [CH](#ch)
-* [DK-BHM](#dk-bhm)
-* [FO](#fo)
-* [FR-COR](#fr-cor)
-* [GT](#gt) 
-* [HN](#hn)
-* [IN](#in)
-* [KR](#kr) 
-* [PH](#ph)
-* [RU](#ru)
-* [SE](#se)
-* [TW](#tw)
+* [AU-NT](#au-nt-)
+* [CA-SK](#ca-sk-)
+* [CH](#ch-)
+* [DK-BHM](#dk-bhm-)
+* [FO](#fo-)
+* [FR-COR](#fr-cor-)
+* [GT](#gt-) 
+* [HN](#hn-)
+* [IN](#in-)
+* [KR](#kr-) 
+* [PH](#ph-)
+* [RU](#ru-)
+* [SE](#se-)
+* [TW](#tw-)
 
 
 ## AU-NT <a name="#au-nt"></a>
