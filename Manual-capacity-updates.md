@@ -239,7 +239,7 @@ The report is published annually and in pdf format.It should be updated at the e
 
 **Table name**: Pumped-Storage Power Plants
 
-## TW <a name="#se"></a>
+## TW <a name="#tw"></a>
 
 > **Note**: Ember does not publish hydro storage capacity. The rest of the data is collected from EMBER. The value for pumped storage should be extracted and added manually to the capacity configuration.
 
