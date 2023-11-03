@@ -1,4 +1,4 @@
-# Capacity update - AU-NT
+## Capacity update - AU-NT
 
 This page contains guidelines to update the capacity of AU-NT. You can find more information about the process [here](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process).
 
