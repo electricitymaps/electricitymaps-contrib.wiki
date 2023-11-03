@@ -112,29 +112,11 @@ For some zones, we have developed capacity parsers which collect the data automa
 The update of capacity configurations can be done in the `contrib` repo using `poetry run capacity_parser`.
 
 The `capacity_parser` function has the following arguments:
-
-<table>
-  <thead>
-    <tr>
-      <th>Argument</th>
-      <th>Description</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>--zone</td>
-      <td>A specific zone (e.g. DK-DK1)</td>
-    </tr>
-    <tr>
-      <td>--source</td>
-      <td>A group of zones. The capacity update will run for all the zones that have capacity from this data source. The groups of zones are: EIA, EMBER, ENTSOE, IRENA, ONS, OPENNEM, REE </td>
-    </tr>
-    <tr>
-      <td>--target_datetime</td>
-      <td> Date for the capacity data (e.g. "2023-01-01") </td>
-    </tr>
-  </tbody>
-</table>
+| Argument          | Description                                                                                                                                                                      |
+|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| --zone            | A specific zone (e.g. DK-DK1)                                                                                                                                                    |
+| --source          | A group of zones. The capacity update will run for all the zones that have capacity from this data source. The groups of zones are: EIA, EMBER, ENTSOE, IRENA, ONS, OPENNEM, REE |
+| --target_datetime | Date for the capacity data (e.g. "2023-01-01")|                                                                                                                                                                               
 
 Here is a list of examples:
 
@@ -386,7 +368,7 @@ Here are the following steps to build a capacity parser:
 - **Building the parser.** The parser should include a `fetch_production_capacity` function.
 
 ```{python}
-def fetch_production_capacity(zone_key: ZoneKey, target_datetime: datetime)-> Dict[str:Any]:
+def fetch_production_capacity(zone_key: ZoneKey, target_datetime: datetime, session: Session)-> Dict[str:Any]:
   capacity_dict = ....
   return capacity_dict
 ```
