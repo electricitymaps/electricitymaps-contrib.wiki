@@ -1,6 +1,4 @@
-# Capacity update process <a name="#top"></a>
-
-## Table of contents
+## Table of contents <a name="#top"></a>
 
 - [Context](#context)
 - [Capacity source](#capacity_sources)
