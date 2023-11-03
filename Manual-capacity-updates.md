@@ -67,65 +67,21 @@ See data in the section _“La carte au format texte”_
 - The data is available in the last section of the report **CAPACIDAD INSTALADA EN EL S.N.I. [POTENCIA EFECTIVA]**
 
 **Mode mapping**:
+|         Mode         | Electricity Maps mode |
+|:--------------------:|:---------------------:|
+| Hidroeléctrica       | hydro                 |
+| Hidroeléctrica GDR   | hydro                 |
+| Geotérmica           | geothermal            |
+| Solar Fotovoltaica   | solar                 |
+| GDR Fotovoltaica     | solar                 |
+| Eólica               | wind                  |
+| Turbinas de Vapor    | gas                   |
+| Turbinas de Gas      | gas                   |
+| Turb. de Gas Natural | gas                   |
+| Motores de CI        | oil                   |
+| Ing. Azucareros      | biomass               |
+| GDR Térmico          | unknown               |
 
-<table>
-  <thead>
-    <tr>
-      <th>Mode</th>
-      <th>Electricity Maps mode</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Hidroeléctrica</td>
-      <td>hydro</td>
-    </tr>
-    <tr>
-      <td>Hidroeléctrica GDR</td>
-      <td>hydro </td>
-    </tr>
-    <tr>
-      <td>Geotérmica</td>
-      <td>geothermal </td>
-    </tr>
-    <tr>
-      <td>Solar Fotovoltaica</td>
-      <td>solar </td>
-    </tr>
-    <tr>
-      <td>GDR Fotovoltaica</td>
-      <td>solar </td>
-    </tr>
-    <tr>
-      <td>Eólica</td>
-      <td>wind </td>
-    </tr>
-    <tr>
-      <td>Turbinas de Vapor</td>
-      <td>gas </td>
-    </tr>
-    <tr>
-      <td>Turbinas de Gas</td>
-      <td>gas </td>
-    </tr>
-    <tr>
-      <td>Turb. de Gas Natural</td>
-      <td>gas </td>
-    </tr>
-    <tr>
-      <td>Motores de CI</td>
-      <td>oil </td>
-    </tr>
-    <tr>
-      <td>Ing. Azucareros</td>
-      <td>biomass </td>
-    </tr>
-    <tr>
-      <td>GDR Térmico</td>
-      <td>unknown </td>
-    </tr>
-  </tbody>
-</table>
 
 > **Note** GDR corresponds to the distributed generation capacity
 
@@ -137,45 +93,15 @@ See data in the section _“La carte au format texte”_
 **Data table**: Tabla 1 – Potencia eléctrica instalada
 
 **Mode mapping**:
-
-<table>
-  <thead>
-    <tr>
-      <th>Mode</th>
-      <th>Electricity Maps mode</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>FÓSIL</td>
-      <td>oil</td>
-    </tr>
-    <tr>
-      <td>HIDROELÉCTRICA</td>
-      <td>hydro </td>
-    </tr>
-    <tr>
-      <td>SOLAR</td>
-      <td>solar </td>
-    </tr>
-    <tr>
-      <td>EÓLICAS</td>
-      <td>wind </td>
-    </tr>
-    <tr>
-      <td>BIOMASA</td>
-      <td>biomass </td>
-    </tr>
-    <tr>
-      <td>CARBÓN</td>
-      <td>coal </td>
-    </tr>
-    <tr>
-      <td>GEOTÉRMICA</td>
-      <td>geothermal </td>
-    </tr>
-  </tbody>
-</table>
+|      Mode      | Electricity Maps mode |
+|:--------------:|:---------------------:|
+| FÓSIL          | oil                   |
+| HIDROELÉCTRICA | hydro                 |
+| SOLAR          | solar                 |
+| EÓLICAS        | wind                  |
+| BIOMASA        | biomass               |
+| CARBÓN         | coal                  |
+| GEOTÉRMICA     | geothermal            |
 
 ## IN <a name="#in"></a>
 
