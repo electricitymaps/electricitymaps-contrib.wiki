@@ -1,5 +1,3 @@
-# Manual capacity update 
-
 This page contains guidelines to manually update the capacities of the following zones. You can find more information about the process [here](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process).
 * [AU-NT](#au-nt-)
 * [CA-SK](#ca-sk-)
