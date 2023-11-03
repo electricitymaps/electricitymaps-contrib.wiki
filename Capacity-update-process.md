@@ -342,20 +342,20 @@ The following other zones can also be updated automatically:
 For the following zones, a capacity parser is not available. You will find the instructions to extract the latest capacity information below. Once the data is collected, the capacity configuration should be updated using the above mentioned format. 
 
 Each zone has a dedicated wiki page with guidelines. 
-- AU-NT
-- CA-SK
-- CH
-- DK-BHM
-- FO
-- FR-COR
-- GT
-- HN
-- IN
-- KR
-- PH 
-- RU
-- SE
-- TW
+- [AU-NT](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#au-nt-)
+- [CA-SK](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ca-sk-)
+- [CH](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ch-)
+- [DK-BHM](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#dk-bhm-)
+- [FO](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#fo-)
+- [FR-COR](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#fr-cor-)
+- [GT](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#gt-)
+- [HN](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#hn-)
+- [IN](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#in-)
+- [KR](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#kr-)
+- [PH](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ph-)
+- [RU](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ru-)
+- [SE](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#se-)
+- [TW](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#tw-)
 
 ## Technical requirements for adding a new data source <a name="technical_requirements"></a>
 
