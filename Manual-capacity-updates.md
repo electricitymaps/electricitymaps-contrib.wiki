@@ -4,17 +4,17 @@ This page contains guidelines to manually update the capacities of the following
 * [AU-NT](#au-nt)
 * [CA-SK](#ca-sk)
 * [CH](#ch)
-* [DK-BHM](dk-bhm)
+* [DK-BHM](#dk-bhm)
 * [FO](#fo)
 * [FR-COR](#fr-cor)
-* GT <a name="#gt"></a>
-* HN <a name="#hn"></a>
-* IN <a name="#in"></a>
-* KR <a name="#kr"></a>
-* PH <a name="#ph"></a>
-* RU <a name="#ru"></a>
-* SE <a name="#se"></a>
-* TW <a name="#tw"></a>
+* [GT](#gt) 
+* [HN](#hn)
+* [IN](#in)
+* [KR](#kr) 
+* [PH](#ph)
+* [RU](#ru)
+* [SE](#se)
+* [TW](#tw)
 
 
 ## AU-NT <a name="#au-nt"></a>
@@ -178,3 +178,71 @@ See data in the section _“La carte au format texte”_
 </table>
 
 ## IN <a name="#in"></a>
+
+Capacity is collected from two main sources. Both sources are pdf and revised at least twice a year.
+
+For renewable sources, data is published by the Ministry of New and Renewable Energy
+
+- **Main link**: https://mnre.gov.in/en/physical-progress/
+- **Report name**: State-wise RE installed capacity
+
+The data is available at the state level and should be aggregated as follows:
+
+- Northern grid: Delhi, Haryana, Himachal Pradesh, Jammu and Kashmir, Ladakh, Punjab, Rajasthan, Uttar Pradesh, Uttarakhand
+- Western grid: Maharashtra, Gujarat, Madhya Pradesh, Chhattisgarh, Goa, Dadra and Nagar Haveli
+- Southern grid: Tamil Nadu, Karnataka, Kerala, Andhra Pradesh, Telangana, Pondicherry
+- Eastern grid: Bihar, Jharkhand, Odisha, West Bengal, Sikkim
+- North-Eastern grid: Arunachal Pradesh, Assam, Manipur, Meghalaya, Mizoram, Nagaland, Tripura
+
+> **Note**:
+> This report only includes small hydro. Conventional hydro is published on the National Power Portal. Total hydro capacity is the sum of both.
+
+For conventional power generation, data is published by the National Power Portal.
+
+- **Main link**: https://npp.gov.in/publishedReports
+- **Report name**: All India Installed Capacity of Power Stations (available in pdf and xls)
+
+## KR <a name="#kr"></a>
+
+ > **Note**: Ember does not publish hydro storage capacity. The rest of the data is collected from EMBER. The value for pumped storage should be extracted and added manually to the capacity configuration.
+**Main link**:https://www.khnp.co.kr/eng/contents.do?key=414
+
+## PH <a name="#ph"></a>
+**Main link**: https://doe.gov.ph/electric-power
+
+> _Disclaimer_: the website is geo-blocked and can only be accessed by using a VPN.
+
+**Report name**: YYYY List of Existing Power Plants in Grid areas for Luzon, Visayas and Mindanao
+
+The report is published every six months and is available in pdf format. The report includes capacity data for all sub-zones for production and battery storage.
+
+## RU  <a name="#ru"></a>
+
+**Main link**: https://minenergo.gov.ru/node/532
+
+> _Disclaimer_: the website is geo-blocked and can only be accessed by using a VPN
+
+**Table name**: Table 3 Structure of installed capacity of power plants [...]
+
+> **Note**:
+> Data has not been updated since 01-01-2020, it would be good to see if an other source exists.
+
+## SE <a name="#se"></a>
+
+**Main link**: https://www.svk.se/om-oss/rapporter-och-remissvar/
+
+**Report name**: Kraftbalansen på den svenska elmarknaden, rapport YYYY
+
+The report is published annually and in pdf format.It should be updated at the end of May of the following year.
+
+**Table name**: Tabell 3. Installerad effekt [MW] per kraftslag
+
+**Table name**: Pumped-Storage Power Plants
+
+## TW <a name="#se"></a>
+
+> **Note**: Ember does not publish hydro storage capacity. The rest of the data is collected from EMBER. The value for pumped storage should be extracted and added manually to the capacity configuration.
+
+**Main link**: https://www.taipower.com.tw/en/news_noclassify_info.aspx?id=4190&chk=a6afa390-3b52-42eb-bc94-db2afc6cdb6c&mid=4440&param=pn%3d1%26mid%3d4440%26key%3d
+
+**Mode name**: P.S. hydro
