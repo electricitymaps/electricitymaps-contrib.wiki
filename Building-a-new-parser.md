@@ -41,7 +41,7 @@ Each event represents a data point that provides the value for a given datetime.
 ```python
 ProductionBreakdown.create(
     logger=logger,
-	datetime=datetime(2023,5,8,16,34, tzinfo='timezone'),
+	datetime=datetime(2023,5,8,16,34, tzinfo=ZoneInfo('timezone'),
 	zoneKey=ZoneKey('SOME_ZONE'),
 	source='mysource.com’
 	production=ProductionMix(wind=7, solar=8, hydro=10)
@@ -51,7 +51,7 @@ The expected format for a consumption parser event follows:
 
 ```python
 TotalConsumption(
-	datetime=datetime(2023,5,8,16,34, tzinfo='timezone'),
+	datetime=datetime(2023,5,8,16,34, tzinfo=ZoneInfo('timezone'),
 	zoneKey=ZoneKey('SOME_ZONE'),
 	source='mysource.com’
 	consumption= 1234.56
@@ -80,6 +80,28 @@ For historical reasons we need for now to convert the EventList object to a list
 ```python
 return ProductionBreakdownList(logger).to_list()
 ```
+
+All timezones should either be a `zoneinfo.ZoneInfo` object or `datetime.timezone.utc` if the returned datetime is UTC, we no longer accept parsers that use pytz or arrow for timezones.
+These can imported like this:
+```python
+from datetime import timezone.utc
+from zoneinfo import ZoneInfo
+```
+Then they can be used like the following if the data has a specific timezone:
+```python
+Price(
+  datetime=datetime.fromisoformat("2023-11-13T10:30").replace(tzinfo=ZoneInfo('Europe/Copenhagen')),
+  **otherValues
+)
+```
+or like this if the time is UTC:
+```python
+Price(
+  datetime=datetime.fromisoformat("2023-11-13T10:30").replace(tzinfo=timezone.utc),
+  **otherValues
+)
+```
+
 ## Parser arguments
 
 All parsers must contain the following arguments:
