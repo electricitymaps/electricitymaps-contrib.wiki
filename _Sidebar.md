@@ -30,4 +30,7 @@
     * [Time Slicer Average](https://github.com/electricitymap/electricitymap-contrib/wiki/Time-Slicer-Average)
     * [Construct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/Construct-Breakdown)
     * [Reconstruct Breakdown](https://github.com/electricitymap/electricitymap-contrib/wiki/Reconstruct-Breakdown)
-
+## Capacities
+* [Overview](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process)
+    * [Automated updates](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process#the-zone-capacity-can-be-updated-automatically-)
+    * [Manual updates](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates)
