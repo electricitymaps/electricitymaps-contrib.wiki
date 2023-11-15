@@ -1,6 +1,7 @@
 This page contains guidelines to manually update the capacities of the following zones. You can find more information about the process [here](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process).
 * [AU-NT](#au-nt-)
 * [CA-SK](#ca-sk-)
+* [CA-QC](#ca-qc-)
 * [CH](#ch-)
 * [DK-BHM](#dk-bhm-)
 * [FO](#fo-)
@@ -32,6 +33,13 @@ Solar capacity is available on **OPENNEM**, this data can be collected using the
   **Main link**: https://www.saskpower.com/Our-Power-Future/Our-Electricity/Electrical-System/System-Map
 
 Capacity data is available in a html table and can be parsed. A parser was not built as we only collect daily data for this parser.
+
+## CA-QC <a name="#ca-qc"></a>
+  **Main link**: https://www.hydroquebec.com/generation/generating-stations.html
+
+The capacity is available in 3 different tables and needs to be aggregated. 
+The Churchill generation station are hydro power plants. 
+
 
 ## CH <a name="#ch"></a>
 **Main link**: https://www.uvek-gis.admin.ch/BFE/storymaps/EE_Elektrizitaetsproduktionsanlagen/
