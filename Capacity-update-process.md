@@ -322,6 +322,7 @@ For the following zones, a capacity parser is not available. You will find the i
 Each zone has a dedicated wiki page with guidelines. 
 - [AU-NT](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#au-nt-)
 - [CA-SK](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ca-sk-)
+- [C-QC](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ca-qc-)
 - [CH](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ch-)
 - [DK-BHM](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#dk-bhm-)
 - [FO](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#fo-)
