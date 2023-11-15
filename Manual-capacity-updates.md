@@ -40,6 +40,8 @@ Capacity data is available in a html table and can be parsed. A parser was not b
 The capacity is available in 3 different tables and needs to be aggregated. 
 The Churchill generation station are hydro power plants. 
 
+> **Note**: A parser was not developed for this zone as it is not currently one of our priority zones.
+
 
 ## CH <a name="#ch"></a>
 **Main link**: https://www.uvek-gis.admin.ch/BFE/storymaps/EE_Elektrizitaetsproduktionsanlagen/
