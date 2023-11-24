@@ -105,9 +105,9 @@ Before opening a PR to update capacity data, you should check the following:
 
 For some zones, we have developed capacity parsers which collect the data automatically.
 
-The update of capacity configurations can be done in the `contrib` repo using `poetry run capacity_parser`.
+The update of capacity configurations can be done in the `contrib` repo using `poetry run update_capacity`.
 
-The `capacity_parser` function has the following arguments:
+The `update_capacity` function has the following arguments:
 | Argument          | Description                                                                                                                                                                      |
 |-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | --zone            | A specific zone (e.g. DK-DK1)                                                                                                                                                    |
