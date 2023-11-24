@@ -112,16 +112,17 @@ The `capacity_parser` function has the following arguments:
 |-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | --zone            | A specific zone (e.g. DK-DK1)                                                                                                                                                    |
 | --source          | A group of zones. The capacity update will run for all the zones that have capacity from this data source. The groups of zones are: EIA, EMBER, ENTSOE, IRENA, ONS, OPENNEM, REE |
-| --target_datetime | Date for the capacity data (e.g. "2023-01-01")|                                                                                                                                                                               
+| --target_datetime | Date for the capacity data (e.g. "2023-01-01")|    
+| --update_aggregate | Boolean to update the aggregate zone (for instance DK should be updated if we change the capacity for DK-DK1). This value is set to False by default|                                                                                                                                                                               
 
 Here is a list of examples:
 
 ```{python}
-poetry run capacity_update --zone DK-DK1 --target_datetime "2023-01-01"
+poetry run update_capacity --zone DK-DK1 --target_datetime "2023-01-01 --update_aggregate True"
 ```
 
 ```{python}
-poetry run capacity_update --source EIA --target_datetime "2023-06-01"
+poetry run update_capacity --source EIA --target_datetime "2023-06-01"
 ```
 
 
