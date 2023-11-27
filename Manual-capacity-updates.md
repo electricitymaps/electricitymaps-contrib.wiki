@@ -6,6 +6,7 @@ This page contains guidelines to manually update the capacities of the following
 * [DK-BHM](#dk-bhm-)
 * [FO](#fo-)
 * [FR-COR](#fr-cor-)
+* [FR](#fr-)
 * [GT](#gt-) 
 * [HN](#hn-)
 * [IN](#in-)
@@ -57,6 +58,11 @@ Capacity is available in a table on the webpage.
 **Main link**: https://www.sev.fo/english/the-power-supply-system
 
 Consider Thermal to be **oil** generation.
+
+## FR <a name="#fr"></a>
+> **Note**: This is only for battery storage capacity
+**Main link**: https://analysesetdonnees.rte-france.com/flexibilites/stockage 
+**Data Chart**: Puissance installée des batteries
 
 ## FR-COR <a name="#fr-cor"></a> 
 **Main link**: https://corse.edf.fr/edf-en-corse/nos-installations-en-corse/nos-moyens-de-production-electrique-en-corse
