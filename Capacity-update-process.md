@@ -327,6 +327,7 @@ Each zone has a dedicated wiki page with guidelines.
 - [CH](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ch-)
 - [DK-BHM](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#dk-bhm-)
 - [FO](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#fo-)
+- [FR](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#fr-)
 - [FR-COR](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#fr-cor-)
 - [GT](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#gt-)
 - [HN](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#hn-)
