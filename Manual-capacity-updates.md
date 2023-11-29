@@ -66,6 +66,8 @@ Consider Thermal to be **oil** generation.
 
 **Data Chart**: Puissance installée des batteries
 
+> Disclaimer: We have not found a source that enables us to collect all capacity for FR yet. We hope to change this in the future
+
 ## FR-COR <a name="#fr-cor"></a> 
 **Main link**: https://corse.edf.fr/edf-en-corse/nos-installations-en-corse/nos-moyens-de-production-electrique-en-corse
 
