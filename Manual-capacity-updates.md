@@ -62,6 +62,7 @@ Consider Thermal to be **oil** generation.
 ## FR <a name="#fr"></a>
 > **Note**: This is only for battery storage capacity
 **Main link**: https://analysesetdonnees.rte-france.com/flexibilites/stockage 
+
 **Data Chart**: Puissance installée des batteries
 
 ## FR-COR <a name="#fr-cor"></a> 
