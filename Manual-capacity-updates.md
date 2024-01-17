@@ -12,6 +12,7 @@ This page contains guidelines to manually update the capacities of the following
 * [IN](#in-)
 * [KR](#kr-) 
 * [PH](#ph-)
+* [PL](#pl-)
 * [RU](#ru-)
 * [SE](#se-)
 * [TW](#tw-)
@@ -159,6 +160,13 @@ For conventional power generation, data is published by the National Power Porta
 **Report name**: YYYY List of Existing Power Plants in Grid areas for Luzon, Visayas and Mindanao
 
 The report is published every six months and is available in pdf format. The report includes capacity data for all sub-zones for production and battery storage.
+
+
+## PL  <a name="#pl"></a>
+
+The capacity allocated as "Other" on ENTSOE is battery storage. This amount should be reallocated as battery storage
+
+**Main link**: https://energy.instrat.pl/en/electrical-system/generation-capacity-are/
 
 ## RU  <a name="#ru"></a>
 
