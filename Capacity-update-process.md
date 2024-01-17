@@ -334,6 +334,7 @@ Each zone has a dedicated wiki page with guidelines.
 - [IN](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#in-)
 - [KR](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#kr-)
 - [PH](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ph-)
+- [PL](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#pl-)
 - [RU](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#ru-)
 - [SE](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#se-)
 - [TW](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Manual-capacity-updates#tw-)
