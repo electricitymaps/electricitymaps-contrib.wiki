@@ -13,7 +13,7 @@ For local development you can set this to the same value as the ENTSOE_TOKEN as 
 ## RESEAUX_ENERGIES_TOKEN
 
 1. Register at https://opendata.reseaux-energies.fr/pages/accueil/
-2. Add a key at https://opendata.reseaux-energies.fr/account/api-keys/
+2. Add a key at https://odre.opendatasoft.com/account/api-keys/
 
 
 ## ELEXON_TOKEN
