@@ -23,6 +23,8 @@ The figure below shows the difference between the US average lifecycle emission 
 
 Upstream emissions represent all lifecycle emissions that are not directly generated during the operation of power plants.
 
+Production modes not expanded upon below see their upstream emissions computed as the difference between our default lifecycle and direct emission factors as specified in the [Default emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Default-emission-factors) page.
+
 ## Coal
 
 The coal upstream emissions are generated from the data that was aggregated for Oberschelp, Christopher, et al. "Global emission hotspots of coal power generation." Nature Sustainability 2.2 (2019): 113-121.
