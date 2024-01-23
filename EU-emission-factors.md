@@ -36,6 +36,14 @@ The coal upstream emissions are generated from the data that was aggregated for 
 
 They provide a comprehensive [dataset](https://data.mendeley.com/datasets/dm3rjb9ymc/1) for worldwide upstream coal emissions.
 
+## Gas
+
+Upstream gas emissions are computed as the difference between lifecycle and direct emissions from the [IPCC (2014) Fifth Assessment Report](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf#page=7). They account for 120 gCO2eq/kWh.
+
+## Geothermal
+
+As in the [IPCC (2014) Fifth Assessment Report](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf#page=7), lifecycle and upstream emissions are equivalent for Geothermal.
+
 ## Hydro
 
 Upstream hydro emissions were taken from the [UNECE 2022 report](https://unece.org/sites/default/files/2022-04/LCA_3_FINAL%20March%202022.pdf) "Integrated Life-cycle Assessment of Electricity Sources"
@@ -44,9 +52,17 @@ Upstream hydro emissions were taken from the [UNECE 2022 report](https://unece.o
 
 Upstream nuclear emissions were taken from the [UNECE 2022 report](https://unece.org/sites/default/files/2022-04/LCA_3_FINAL%20March%202022.pdf) "Integrated Life-cycle Assessment of Electricity Sources"
 
+## Oil
+
+Upstream oil emissions are computed as the difference between lifecycle emissions from the [UK Parliamentary Office of Science and Technology](https://researchbriefings.files.parliament.uk/documents/POST-PN-268/POST-PN-268.pdf) and direct emissions as computed [here](https://docs.google.com/spreadsheets/d/1n0WHf_p9x7pAU7H-HJjWlYzs8w-ibA9_KtXE9yeGC1E). They account for 244 gCO2eq/kWh.
+
 ## Solar
 
 Solar upstream emissions were computed using the [INCER-ACV](http://viewer.webservice-energy.org/incer-acv/app/) tool. Developed by [the French Agency for Ecological Transition](https://www.ademe.fr/en/frontpage/), it allows to compute lifecycle (and thus upstream) emission factors for photovoltaic solar based on average solar irradiance of a zone.
+
+## Unknown
+
+Upstream unknown emissions are computed as the difference between lifecycle and direct emissions as computed [here](https://docs.google.com/spreadsheets/d/1T83oWbqX0LzyuKB2BA4NetxoX-YTWguWsadFhI9bTnI). They account for 125 gCO2eq/kWh.
 
 ## Wind
 
