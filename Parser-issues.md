@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Mon, 29 Jan 2024 07:00:41 +0000
+Last updated: Tue, 30 Jan 2024 07:00:36 +0000
 
 ### Zones with no recent electricity production data
 
@@ -12,16 +12,12 @@ Last updated: Mon, 29 Jan 2024 07:00:41 +0000
 - **CA-YT** – Canada Yukon
 - **CO** – Colombia
 - **IL** – Israel
-- **IN-EA** – India Eastern India
-- **IN-NE** – India North Eastern India
-- **IN-NO** – India Northern India
-- **IN-SO** – India Southern India
-- **IN-WE** – India Western India
 - **IS** – Iceland
 - **MN** – Mongolia
 - **PR** – Puerto Rico
 - **TW** – Taiwan
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3981'>**UA** – Ukraine</a>
+- **ZA** – South Africa
 
 ### Zones with warnings
 
@@ -38,15 +34,19 @@ Last updated: Mon, 29 Jan 2024 07:00:41 +0000
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>Data for `production` parser was delayed with 26.0 hours (expected max 4 hours)</li><li>No recent data found for `consumption` parser</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GB-NIR**<br>Northern Ireland | <ul><li>No recent data found for `price` parser</li></ul> |
+| **GB-NIR**<br>Northern Ireland | <ul><li>Data for `consumption` parser was delayed with 4.5 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 4.5 hours (expected max 4 hours)</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
-| **IE**<br>Ireland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **IE**<br>Ireland | <ul><li>Data for `consumption` parser was delayed with 4.5 hours (expected max 4 hours)</li><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 4.5 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li><li>Data for `production` parser was delayed with 61.5 hours (expected max 4 hours)</li></ul> |
 | **IN-KA**<br>India Karnataka | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **IN-NE**<br>India North Eastern India | <ul><li>Data for `production` parser was delayed with 61.5 hours (expected max 4 hours)</li></ul> |
+| **IN-NO**<br>India Northern India | <ul><li>Data for `production` parser was delayed with 61.5 hours (expected max 4 hours)</li></ul> |
+| **IN-SO**<br>India Southern India | <ul><li>Data for `production` parser was delayed with 61.5 hours (expected max 4 hours)</li></ul> |
+| **IN-WE**<br>India Western India | <ul><li>Data for `production` parser was delayed with 61.5 hours (expected max 4 hours)</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -128,4 +128,3 @@ Last updated: Mon, 29 Jan 2024 07:00:41 +0000
 | **US-TEN-TVA**<br>USA Tennessee Valley Authority | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-TEX-ERCO**<br>USA Electric Reliability Council of Texas, Inc. | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **XK**<br>Kosovo | <ul><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **ZA**<br>South Africa | <ul><li>Data for `production` parser was delayed with 58.0 hours (expected max 4 hours)</li></ul> |
