@@ -1,4 +1,4 @@
-# Model Overview [WIP]
+# Model Overview 
 ***
 Japan is broken down into 10 zones. Electricity production data is reported by each specific TSO for each zone. 
 
