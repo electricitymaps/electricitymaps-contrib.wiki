@@ -17,6 +17,16 @@ Real-time data is also prone to outliers. Erroneous electricity data can be repo
 
 This explains why Electricity Maps automatically refetches data after a set amount of time from its sources. 
 
-## How is the data refetched? 
+## How is the data refetched?
+
+We have developed internally a set of tools that will automatically refetch data once a day, covering a 48h period, for the current day; for a week in the past; a month in the past; and three months in the past. 
+
+![Data Quality - Chart for public documentation (https___github com_electricitymaps_electricitymaps-contrib_wiki_Automatic-data-refetches)](https://github.com/electricitymaps/electricitymaps-contrib/assets/32778266/8d484704-2007-4c8f-b44c-e5c65afd7b1e)
+
+All the parsers will be executed, with the desired set of `target_datetime` such that 48h of data are refetched if available. 
+
+We decide to only refetch up to three months in the past because statistical institutions typically have three months to consolidate their data. Past three months, changes to the reported data are therefore unlikely.
 
 ## How much does the data changes over time?
+
+At this point in time, we cannot provide a easy to digest overview of how much data changes over time due to our automatic data refetches.
