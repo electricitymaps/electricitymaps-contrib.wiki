@@ -10,7 +10,7 @@ This document outlines the estimation methodologies that electricityMap uses to 
   * [**GB-NIR**](https://github.com/electricitymap/electricitymap-contrib/wiki/IE-and-GB-NIR-estimation-model)
   * [**IN**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/IN-estimation-model)
   * [**IE**](https://github.com/electricitymap/electricitymap-contrib/wiki/IE-and-GB-NIR-estimation-model)
-  * [**JP**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/JP-estimation-model-%5BWIP%5D)
+  * [**JP**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/JP-estimation-model)
   * [**NL**](https://github.com/electricitymap/electricitymap-contrib/wiki/NL-Estimation-Model)
 
 
