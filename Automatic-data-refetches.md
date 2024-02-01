@@ -1,5 +1,3 @@
-# Automatic data refetches
-
 TBD - methodology page for refetches 
 
 Rough outline: 
