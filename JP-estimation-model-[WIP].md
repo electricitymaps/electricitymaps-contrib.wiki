@@ -10,10 +10,12 @@ The data reported by each TSO and therefore fetched by Electricity Maps is incom
 
 This current approach prevents Electricity Maps from providing accurate values for production and therefore carbon intensity. 
 
-With the objective to provide granular data for all Japanese zones, we introduce the **Mode Breakdown **Estimation model. 
+With the objective to provide granular data for all Japanese zones, we introduce the **Mode Breakdown** Estimation model. 
 
 
 With this estimation method is it possible to allocate the unknown power production to each specific mode. This can be done by using the available historical consolidated data reported by each TSO.
+
+This model affects wind, geothermal, biomass, coal, hydro gas and oil.  For an overview of how the model generates a complete production breakdown, see the figures below. 
 
 
 **Figure 1:** Breakdown of remaining production when real-time information accounts for solar and unknown
