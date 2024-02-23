@@ -131,7 +131,7 @@ def fetch_consumption(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
+) -> list[dict[str, Any]]:
     session = session or Session()
     all_consumption_events = # all events with a datetime and a consumption value
     consumption_list = TotalConsumptionList(logger)
