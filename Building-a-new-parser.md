@@ -159,7 +159,7 @@ def fetch_price(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
+) -> list[dict[str, Any]]:
     session = session or Session()
     all_price_events = # all events with a datetime and a price value
     price_list = PriceList(logger)
@@ -188,7 +188,7 @@ def fetch_production(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
+) -> list[dict[str, Any]]:
     session = session or Session()
     all_production_events = # all events with a datetime and a production breakdown and/or a storage breakdown
     production_list = ProductionBreakdownList(logger)
@@ -215,7 +215,7 @@ def fetch_consumption_forecast(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
+) -> list[dict[str, Any]]:
     session = session or Session()
     all_consumption_events = # all events with a datetime and a consumption value
     consumption_list = TotalConsumptionList(logger)
@@ -242,7 +242,7 @@ def fetch_generation_forecast(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
+) -> list[dict[str, Any]]:
     session = session or Session()
     all_generation_events = # all events with a datetime and a generation value
     generation_list = TotalProductionList(logger)
@@ -268,7 +268,7 @@ def fetch_wind_solar_forecasts(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-) -> Dict[str, Any]:
+) -> list[dict[str, Any]]:
     session = session or Session()
     all_production_events = # all events with a datetime and a production breakdown
     production_list = ProductionBreakdownList(logger)
@@ -299,7 +299,7 @@ def fetch_exchange(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-)  -> Dict[str, Any]:
+)  -> list[dict[str, Any]]:
     session = session or Session()
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     all_exchange_events = # all events with a datetime and an exchange value
@@ -326,7 +326,7 @@ def fetch_exchange(
     session: Session | None = None,
     target_datetime: datetime | None = None,
     logger: Logger = getLogger(__name__),
-)  -> Dict[str, Any]:
+)  -> list[dict[str, Any]]:
     session = session or Session()
     sortedZoneKeys = '->'.join(sorted([zone_key1, zone_key2]))
     all_exchange_events = # all events with a datetime and an exchange value
