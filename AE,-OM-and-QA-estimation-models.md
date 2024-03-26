@@ -1,0 +1,7 @@
+# Model Overview
+***
+
+We fully estimate the production breakdown for the following three GCCIA zones: AE (United Arab Emirates), OM (Oman) and QA (Qatar).
+Our estimation model ingests real-time consumption data. Since the countries import a small share of their power (AE:, OM:, QA: , 2021 statistics [ref]), we use consumption data as a proxy for production and omit exchanges from our models.
+Using annual statistics of the countries' renewable energy mixes and annual capacity reports [ref], we trained solar production models for each zone. These estimations are subtracted from the consumption data, giving a residual to be allocated to the remaining power sources.
+In Oman and Qatar the residual is re-allocated to the remaining production sources (gas, oil and unknown in Oman, gas and biomass in Qatar) in fixed shares determined by the annual production mixes. The United Arab Emirates use nuclear power. Since the latter is generally used as a base load, we assume a constant nuclear power generation in AE. The constant production value is derived from the capacity and an estimated capacity utilisation factor derived from the reported production from previous years. In AE, the estimated nuclear and solar production are subtracted from the consumption data. The remainder allocated to gas and a small share of unknown production sources.
