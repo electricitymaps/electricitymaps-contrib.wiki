@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 26 Mar 2024 07:00:39 +0000
+Last updated: Wed, 27 Mar 2024 07:00:40 +0000
 
 ### Zones with no recent electricity production data
 
@@ -43,7 +43,6 @@ Last updated: Tue, 26 Mar 2024 07:00:39 +0000
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-KA**<br>India Karnataka | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IN-WE**<br>India Western India | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -66,13 +65,13 @@ Last updated: Tue, 26 Mar 2024 07:00:39 +0000
 | **PH-LU**<br>Philippines Luzon | <ul><li>Data for `production` parser was delayed with 15.1 hours (expected max 4 hours)</li></ul> |
 | **PH-MI**<br>Philippines Mindanao | <ul><li>Data for `production` parser was delayed with 15.1 hours (expected max 4 hours)</li></ul> |
 | **PH-VI**<br>Philippines Visayas | <ul><li>Data for `production` parser was delayed with 15.1 hours (expected max 4 hours)</li></ul> |
-| **PT**<br>Portugal | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 11.0 hours (expected max 4 hours)</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **TH**<br>Thailand | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-SE-SEPA**<br>USA Southeastern Power Administration | <ul><li>Data for `production` parser was delayed with 30.0 hours (expected max 30 hours)</li></ul> |
+| **US-CAR-YAD**<br>USA Alcoa Power Generating, Inc. Yadkin Division | <ul><li>Data for `production` parser was delayed with 35.0 hours (expected max 30 hours)</li></ul> |
+| **US-MIDA-PJM**<br>USA PJM Interconnection, LLC | <ul><li>Data for `production` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **XK**<br>Kosovo | <ul><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **ZA**<br>South Africa | <ul><li>Data for `production` parser was delayed with 34.0 hours (expected max 4 hours)</li></ul> |
