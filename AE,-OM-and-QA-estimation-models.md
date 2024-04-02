@@ -1,4 +1,4 @@
-We fully estimate the production breakdown for the following three GCCIA zones: AE (United Arab Emirates), OM (Oman) and QA (Qatar).
+We fully estimate the production breakdown for the following three GCCIA (Golf Cooperation Council Interconnection Authority) zones: AE (United Arab Emirates), OM (Oman) and QA (Qatar).
 
 <img width="950" alt="Screenshot 2024-03-26 at 20 33 03" src="https://github.com/electricitymaps/electricitymaps-contrib/assets/36441589/4e00397c-92cc-4726-82f0-d92a8edd721e">
 
