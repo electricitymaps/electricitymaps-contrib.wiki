@@ -3,7 +3,7 @@
 The _Real-Time_ estimation model is a hierarchal estimation model that first tries to use external forecasts to estimate the production, if this fails it then tries to use our own internal forecasts to calculate the production values. If both of these fails it falls back to using the [_Time Slicer Average_](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Time-Slicer-Average) estimation model.
 
 >[!NOTE]
-> This is currently limited to solar and wind forecasts, other modes are using _Time Slicer Average_ only only used for a select few zones for the moment.
+> This is currently limited to solar and wind forecasts, other modes are using _Time Slicer Average_ only used for a select few zones for the moment.
 
 ### Examples
 #### Example 1:
