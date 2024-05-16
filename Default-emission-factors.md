@@ -1,3 +1,5 @@
+These are the default emission factors we use in case we don't have more granular, regional emission factors available.
+
 ## Life-cycle emission factors (default)
 
 Carbon-intensity factors used in the map are detailed in the following configuration file [defaults.yaml](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/config/defaults.yaml). These numbers come mostly from the [IPCC (2014) Fifth Assessment Report](https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf#page=7), which aggregates emission factors estimated by a multitude of peer-reviewed studies and is therefore recognised as the de-facto [global standard](https://en.wikipedia.org/wiki/Life-cycle_greenhouse-gas_emissions_of_energy_sources#2014_IPCC.2C_Global_warming_potential_of_selected_electricity_sources) for measuring the global warming potential of different electricity sources. The emission factors used for the map are computed through **life-cycle analysis**. Emissions resulting from the extraction of resources required to build up installed capacity, emissions from direct operations, and end-of-life related emissions are all accounted for.
