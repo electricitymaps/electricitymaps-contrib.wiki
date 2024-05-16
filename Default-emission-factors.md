@@ -1,4 +1,4 @@
-These are the default emission factors we use in case we don't have more granular, regional emission factors available.
+These are the default emission factors we use in case we don't have [regional emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Emission-factors#what-emission-factors-does-electricity-maps-use) available.
 
 ## Life-cycle emission factors (default)
 
