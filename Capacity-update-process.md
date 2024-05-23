@@ -118,13 +118,18 @@ The `update_capacity` function has the following arguments:
 Here is a list of examples:
 
 ```{python}
-poetry run update_capacity --zone DK-DK1 --target_datetime "2023-01-01 --update_aggregate True"
+poetry run capacity_update --zone DK-DK1 --target_datetime "2023-01-01 --update_aggregate True"
 ```
 
 ```{python}
-poetry run update_capacity --source EIA --target_datetime "2023-06-01"
+poetry run capacity_update --source EIA --target_datetime "2023-06-01"
 ```
 
+**Note**: Remember to run
+```{python}
+poetry install -E parsers
+```
+before you run the capacity update script
 
 The following zones can be updated with a parser:
 **EIA**
