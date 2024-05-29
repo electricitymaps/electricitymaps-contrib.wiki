@@ -25,7 +25,7 @@ Here is an overview of the life-cycle _(default)_ emission factors used:
 
 ## Operational emission factors
 
-For some commercial purposes, we also support operational emission factors. These emission factors only account for emissions that directly result from the operation of a given electricity source. For example, the combustion of gas in gas power plants directly releases greenhouse gases in the atmosphere, while the photovoltaic effect that powers solar cells does not. 
+For some commercial purposes on the API, we also support operational emission factors. These emission factors only account for emissions that directly result from the operation of a given electricity source. For example, the combustion of gas in gas power plants directly releases greenhouse gases in the atmosphere, while the photovoltaic effect that powers solar cells does not. 
 
 Here is an overview of the default emission factors used:
 
