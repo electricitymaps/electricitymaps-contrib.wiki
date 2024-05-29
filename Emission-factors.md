@@ -46,6 +46,10 @@ There are dedicated wiki entries for regions of the world for which Electricity 
 * [US emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/US-emission-factors)
 * [European emission factors](https://github.com/electricitymaps/electricitymaps-contrib/wiki/EU-emission-factors)
 
+## Emission factors for storage
+
+The emission factors of storage is calculated based on average intensity of the grid, see [detailed description of how/why we do it this way](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Carbon-intensity-calculations#storage).
+
 # Help Electricity Maps identify new regional emission factors
 
 Using regional emission factors increases the accuracy and quality of Electricity Maps' data. We are open to contributions to continuously enhance our dataset. In order to be added on the map, the data submission must follow these guidelines: 
