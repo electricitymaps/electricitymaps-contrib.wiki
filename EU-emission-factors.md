@@ -16,13 +16,13 @@ All the datasets used in the process are available and are listed below:
 * Power plants mapped manually ([csv](https://drive.google.com/file/d/14tVoxM-iADBR1VO5zvqV8bptdXkZlPVH/view?usp=share_link))
 * Heat allocation model ([spreadsheet](https://docs.google.com/spreadsheets/d/1iBxG626cH1l4sGdqUOLBB47YS1EStWlEfycULGqytRE/edit?usp=share_link)). Follows the same methodology as in [this mapping of generation and emissions data for Germany](https://zenodo.org/record/7316186)
 
-The figure below shows the difference between the European average lifecycle emission factors and the default lifecycle emission factors. 
+The figure below shows the difference between the European average lifecycle emission factors and the default lifecycle emission factors in 2021. 
 
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/107848894/206183961-b77b217f-9633-4761-8fa9-d7a2932916c6.png">
 
 
-**Figure 1:** Comparison of European lifecycle emission factors and default lifecycle factors
+**Figure 1:** Comparison of European lifecycle emission factors and default lifecycle factors for 2021
 
 # Upstream emissions
 
