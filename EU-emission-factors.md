@@ -4,14 +4,14 @@ The European Commission publishes verified emissions and allocations for all ins
 
 ENTSO-E publishes generation per unit for the majority of European transmission system operators (TSO). 
 
-Extracting data from 2021, the ENTSO-E power plants were matched to the corresponding installations in the EU-ETS dataset. The carbon intensity of the power plant can then be calculated. Power plant carbon intensities are then averaged per mode to get regional emission factors at the zone level.
+Extracting latest available data, the ENTSO-E power plants were matched to the corresponding installations in the EU-ETS dataset. The carbon intensity of the power plant can then be calculated. Power plant carbon intensities are then averaged per mode to get regional emission factors at the zone level.
 
 For zones for which generation per unit data is not available, the emission factors used will be the average of all available factors. These factors will be the European average emission factors. 
 
 The methodology to compute the EU direct emission factors is detailed in this following notebook: [EU_emission_factors.ipynb](https://colab.research.google.com/drive/1buA-yHQCF711F53IX7_GAxYMJ9p4qJoT?usp=sharing). 
 
 All the datasets used in the process are available and are listed below: 
-* ENTSO-E generation per unit for 2021 ([csv](https://drive.google.com/file/d/1g3n3SsecqU19ks_YgAISbmSqmovnEGOP/view?usp=share_link))
+* ENTSO-E generation per unit ([csv](https://drive.google.com/file/d/1g3n3SsecqU19ks_YgAISbmSqmovnEGOP/view?usp=share_link))
 * EU-ETS allocations and verified emissions ([csv](https://drive.google.com/file/d/1eGsLkodrG3ZfvfWSlFllmiItGHU_Lmky/view?usp=share_link))
 * Power plants mapped manually ([csv](https://drive.google.com/file/d/14tVoxM-iADBR1VO5zvqV8bptdXkZlPVH/view?usp=share_link))
 * Heat allocation model ([spreadsheet](https://docs.google.com/spreadsheets/d/1iBxG626cH1l4sGdqUOLBB47YS1EStWlEfycULGqytRE/edit?usp=share_link)). Follows the same methodology as in [this mapping of generation and emissions data for Germany](https://zenodo.org/record/7316186)
