@@ -1,10 +1,11 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sun, 30 Jun 2024 06:00:49 +0000
+Last updated: Mon, 01 Jul 2024 06:00:48 +0000
 
 ### Zones with no recent electricity production data
 
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3336'>**AL** – Albania</a>
+- **AU-NT** – Australia Northern Territory
 - **BA** – Bosnia and Herzegovina
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3943'>**BY** – Belarus</a>
 - **CA-NS** – Canada Nova Scotia
@@ -27,6 +28,7 @@ Last updated: Sun, 30 Jun 2024 06:00:49 +0000
 - **MN** – Mongolia
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3341'>**MY-WM** – Malaysia Peninsula</a>
 - **PR** – Puerto Rico
+- **SG** – Singapore
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/5158'>**SV** – El Salvador</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3981'>**UA** – Ukraine</a>
 
@@ -34,15 +36,16 @@ Last updated: Sun, 30 Jun 2024 06:00:49 +0000
 
 | Zone  | Warnings |
 | :---- | :------- |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 6.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 7.0 hours (expected max 4 hours)</li></ul> |
-| **BA**<br>Bosnia and Herzegovina | <ul><li>Data for `consumption` parser was delayed with 57.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 34.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 27.0 hours (expected max 4 hours)</li></ul> |
-| **BD**<br>Bangladesh | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 27.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 27.0 hours (expected max 4 hours)</li></ul> |
+| **BD**<br>Bangladesh | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
 | **BE**<br>Belgium | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **CA-QC**<br>Canada Québec | <ul><li>Data for `production` parser was delayed with 5.5 hours (expected max 4 hours)</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 4 hours)</li><li>No recent data found for `consumption` parser</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **ES**<br>Spain | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
@@ -69,24 +72,23 @@ Last updated: Sun, 30 Jun 2024 06:00:49 +0000
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `price` parser</li></ul> |
 | **KW**<br>Kuwait | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **LK**<br>Sri Lanka | <ul><li>Data for `production` parser was delayed with 11.8 hours (expected max 4 hours)</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li><li>Data for `price` parser was delayed with 57.0 hours (expected max 24 hours)</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
 | **MN**<br>Mongolia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MX-BCS**<br>Mexico Baja California Sur | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **MY-WM**<br>Malaysia Peninsula | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **NI**<br>Nicaragua | <ul><li>Data for `price` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **PH-LU**<br>Philippines Luzon | <ul><li>Data for `production` parser was delayed with 14.1 hours (expected max 4 hours)</li></ul> |
 | **PH-MI**<br>Philippines Mindanao | <ul><li>Data for `production` parser was delayed with 14.1 hours (expected max 4 hours)</li></ul> |
 | **PH-VI**<br>Philippines Visayas | <ul><li>Data for `production` parser was delayed with 14.1 hours (expected max 4 hours)</li></ul> |
-| **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
+| **RE**<br>Réunion | <ul><li>Data for `production` parser was delayed with 7.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **SG**<br>Singapore | <ul><li>Data for `production` parser was delayed with 69.0 hours (expected max 4 hours)</li></ul> |
 | **TH**<br>Thailand | <ul><li>No recent data found for `price` parser</li></ul> |
-| **TR**<br>Turkey | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
+| **TR**<br>Turkey | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>Data for `production` parser was delayed with 6.0 hours (expected max 4 hours)</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-NW-WACM**<br>USA Western Area Power Administration - Rocky Mountain Region | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 30 hours)</li><li>Data for `production` parser was delayed with 48.0 hours (expected max 32 hours)</li></ul> |
-| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 30 hours)</li></ul> |
+| **US-CAL-IID**<br>USA Imperial Irrigation District | <ul><li>Data for `production` parser was delayed with 48.0 hours (expected max 31 hours)</li></ul> |
+| **US-NW-WACM**<br>USA Western Area Power Administration - Rocky Mountain Region | <ul><li>Data for `consumption` parser was delayed with 57.0 hours (expected max 30 hours)</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `consumption` parser was delayed with 57.0 hours (expected max 30 hours)</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **VN-C**<br>Vietnam Central Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-N**<br>Vietnam Northern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-S**<br>Vietnam Southern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
