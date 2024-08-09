@@ -8,7 +8,7 @@ Extracting latest available data, the ENTSO-E power plants were matched to the c
 
 For zones for which generation per unit data is not available, the emission factors used will be the average of all available factors. These factors will be the European average emission factors. 
 
-The methodology to compute the EU direct emission factors is detailed in this following notebook: [EU_emission_factors.ipynb](https://colab.research.google.com/drive/1buA-yHQCF711F53IX7_GAxYMJ9p4qJoT?usp=sharing). 
+The methodology to compute the EU direct emission factors is detailed in this following notebook: [EU_emission_factors.ipynb](https://colab.research.google.com/drive/1buA-yHQCF711F53IX7_GAxYMJ9p4qJoT?usp=sharing). For 2023 we changed how the calculations are done slightly and used this notebook: [EU_emission_factors.ipynb](https://colab.research.google.com/drive/1kKRM1jB5tV6f27SPSpgEB5mXTyr_0WcB).
 
 All the datasets used in the process are available and are listed below: 
 * ENTSO-E generation per unit ([csv](https://drive.google.com/file/d/1g3n3SsecqU19ks_YgAISbmSqmovnEGOP/view?usp=share_link))
