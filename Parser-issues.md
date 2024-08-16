@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Thu, 15 Aug 2024 06:02:08 +0000
+Last updated: Fri, 16 Aug 2024 06:00:55 +0000
 
 ### Zones with no recent electricity production data
 
@@ -18,6 +18,12 @@ Last updated: Thu, 15 Aug 2024 06:02:08 +0000
 - **IN-NO** – India Northern India
 - **IN-SO** – India Southern India
 - **IN-WE** – India Western India
+- **IT-CNO** – Italy Central North Italy
+- **IT-CSO** – Italy Central South Italy
+- **IT-NO** – Italy North Italy
+- **IT-SAR** – Italy Sardinia
+- **IT-SIC** – Italy Sicily
+- **IT-SO** – Italy South Italy
 - **MN** – Mongolia
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3341'>**MY-WM** – Malaysia Peninsula</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6996'>**PF** – French Polynesia</a>
@@ -48,16 +54,9 @@ Last updated: Thu, 15 Aug 2024 06:02:08 +0000
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IE**<br>Ireland | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **IN-DL**<br>India Delhi | <ul><li>Data for `consumption` parser was delayed with 7.2 hours (expected max 4 hours)</li></ul> |
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-KA**<br>India Karnataka | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IT-CNO**<br>Italy Central North Italy | <ul><li>Data for `production` parser was delayed with 70.0 hours (expected max 7 hours)</li></ul> |
-| **IT-CSO**<br>Italy Central South Italy | <ul><li>Data for `production` parser was delayed with 70.0 hours (expected max 7 hours)</li></ul> |
-| **IT-NO**<br>Italy North Italy | <ul><li>Data for `production` parser was delayed with 70.0 hours (expected max 7 hours)</li></ul> |
-| **IT-SAR**<br>Italy Sardinia | <ul><li>Data for `production` parser was delayed with 70.0 hours (expected max 7 hours)</li></ul> |
-| **IT-SIC**<br>Italy Sicily | <ul><li>Data for `production` parser was delayed with 70.0 hours (expected max 7 hours)</li></ul> |
-| **IT-SO**<br>Italy South Italy | <ul><li>Data for `production` parser was delayed with 70.0 hours (expected max 7 hours)</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HKD**<br>Japan Hokkaidō | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -80,7 +79,7 @@ Last updated: Thu, 15 Aug 2024 06:02:08 +0000
 | **SK**<br>Slovakia | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-NW-PGE**<br>USA Portland General Electric Company | <ul><li>Data for `production` parser was delayed with 45.0 hours (expected max 32 hours)</li></ul> |
+| **US-CAR-SC**<br>USA South Carolina Public Service Authority | <ul><li>Data for `production` parser was delayed with 38.0 hours (expected max 37 hours)</li></ul> |
 | **VN-C**<br>Vietnam Central Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-N**<br>Vietnam Northern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-S**<br>Vietnam Southern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
