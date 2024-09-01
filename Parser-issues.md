@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Sat, 31 Aug 2024 06:00:26 +0000
+Last updated: Sun, 01 Sep 2024 06:00:49 +0000
 
 ### Zones with no recent electricity production data
 
@@ -13,7 +13,12 @@ Last updated: Sat, 31 Aug 2024 06:00:26 +0000
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6992'>**DO** – Dominican Republic</a>
 - **IL** – Israel
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6741'>**IN-DL** – India Delhi</a>
+- **IN-EA** – India Eastern India
 - **IN-HP** – India Himachal Pradesh
+- **IN-NE** – India North Eastern India
+- **IN-NO** – India Northern India
+- **IN-SO** – India Southern India
+- **IN-WE** – India Western India
 - **MN** – Mongolia
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3341'>**MY-WM** – Malaysia Peninsula</a>
 - **PR** – Puerto Rico
@@ -25,8 +30,9 @@ Last updated: Sat, 31 Aug 2024 06:00:26 +0000
 
 | Zone  | Warnings |
 | :---- | :------- |
-| **AE**<br>United Arab Emirates | <ul><li>Data for `consumption` parser was delayed with 67.3 hours (expected max 4 hours)</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AU-NT**<br>Australia Northern Territory | <ul><li>Data for `production` parser was delayed with 60.0 hours (expected max 55 hours)</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 27.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 27.0 hours (expected max 4 hours)</li></ul> |
@@ -68,7 +74,6 @@ Last updated: Sat, 31 Aug 2024 06:00:26 +0000
 | **SK**<br>Slovakia | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
-| **US-FLA-SEC**<br>USA Seminole Electric Cooperative | <ul><li>Data for `production` parser was delayed with 49.0 hours (expected max 35 hours)</li></ul> |
 | **VN-C**<br>Vietnam Central Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-N**<br>Vietnam Northern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
 | **VN-S**<br>Vietnam Southern Vietnam | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumption` parser</li></ul> |
