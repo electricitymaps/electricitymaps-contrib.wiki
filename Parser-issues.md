@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Fri, 06 Sep 2024 06:00:34 +0000
+Last updated: Sat, 07 Sep 2024 06:00:30 +0000
 
 ### Zones with no recent electricity production data
 
@@ -26,7 +26,7 @@ Last updated: Fri, 06 Sep 2024 06:00:34 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 6.5 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 27.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 27.0 hours (expected max 4 hours)</li></ul> |
@@ -57,7 +57,7 @@ Last updated: Fri, 06 Sep 2024 06:00:34 +0000
 | **JP-TH**<br>Japan Tōhoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-TK**<br>Japan Tōkyō | <ul><li>No recent data found for `price` parser</li></ul> |
 | **KW**<br>Kuwait | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li><li>Data for `price` parser was delayed with 57.0 hours (expected max 24 hours)</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li><li>No recent data found for `price` parser</li></ul> |
 | **MN**<br>Mongolia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MX-BCS**<br>Mexico Baja California Sur | <ul><li>No recent data found for `consumption` parser</li></ul> |
