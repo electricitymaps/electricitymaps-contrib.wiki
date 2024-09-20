@@ -12,7 +12,6 @@ This document outlines the estimation methodologies that electricityMap uses to 
   * [**IE & GB-NIR**](https://github.com/electricitymap/electricitymap-contrib/wiki/IE-and-GB-NIR-estimation-model): Ireland and Northern Ireland
   * [**IN**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/IN-estimation-model): India
   * [**JP**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/JP-estimation-model): Japan
-  * [**NL**](https://github.com/electricitymap/electricitymap-contrib/wiki/NL-Estimation-Model): The Netherlands
 
 
 
