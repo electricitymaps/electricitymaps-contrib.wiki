@@ -24,7 +24,7 @@ The figure below shows the difference between the European average lifecycle emi
 
 **Figure 1:** Comparison of European lifecycle emission factors and default lifecycle factors for 2021
 
-# Upstream emissions
+# Life-cycle emissions (also known as "upstream") emissions
 
 ## Biomass
 
