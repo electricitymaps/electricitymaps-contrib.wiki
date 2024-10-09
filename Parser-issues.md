@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 08 Oct 2024 06:00:44 +0000
+Last updated: Wed, 09 Oct 2024 06:00:39 +0000
 
 ### Zones with no recent electricity production data
 
@@ -23,12 +23,10 @@ Last updated: Tue, 08 Oct 2024 06:00:44 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 6.5 hours (expected max 4 hours)</li></ul> |
+| **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 30.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 31.0 hours (expected max 28 hours)</li></ul> |
 | **AX**<br>Åland Islands | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 27.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 27.0 hours (expected max 4 hours)</li></ul> |
-| **BD**<br>Bangladesh | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
-| **BE**<br>Belgium | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -51,12 +49,12 @@ Last updated: Tue, 08 Oct 2024 06:00:44 +0000
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IN-KA**<br>India Karnataka | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **IQ**<br>Iraq | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IT-CNO**<br>Italy Central North Italy | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
-| **IT-CSO**<br>Italy Central South Italy | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
-| **IT-NO**<br>Italy North Italy | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
-| **IT-SAR**<br>Italy Sardinia | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
-| **IT-SIC**<br>Italy Sicily | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
-| **IT-SO**<br>Italy South Italy | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
+| **IT-CNO**<br>Italy Central North Italy | <ul><li>No recent data found for `price` parser</li></ul> |
+| **IT-CSO**<br>Italy Central South Italy | <ul><li>No recent data found for `price` parser</li></ul> |
+| **IT-NO**<br>Italy North Italy | <ul><li>No recent data found for `price` parser</li></ul> |
+| **IT-SAR**<br>Italy Sardinia | <ul><li>No recent data found for `price` parser</li></ul> |
+| **IT-SIC**<br>Italy Sicily | <ul><li>No recent data found for `price` parser</li></ul> |
+| **IT-SO**<br>Italy South Italy | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CB**<br>Japan Chūbu | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-CG**<br>Japan Chūgoku | <ul><li>No recent data found for `price` parser</li></ul> |
 | **JP-HKD**<br>Japan Hokkaidō | <ul><li>No recent data found for `price` parser</li></ul> |
