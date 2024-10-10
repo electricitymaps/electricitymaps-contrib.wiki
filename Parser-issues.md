@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 09 Oct 2024 06:00:39 +0000
+Last updated: Thu, 10 Oct 2024 06:00:40 +0000
 
 ### Zones with no recent electricity production data
 
@@ -22,16 +22,19 @@ Last updated: Wed, 09 Oct 2024 06:00:39 +0000
 
 | Zone  | Warnings |
 | :---- | :------- |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
-| **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 30.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 31.0 hours (expected max 28 hours)</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 54.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 55.0 hours (expected max 28 hours)</li></ul> |
 | **AX**<br>Åland Islands | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 27.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 27.0 hours (expected max 4 hours)</li></ul> |
+| **BD**<br>Bangladesh | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **CA-QC**<br>Canada Québec | <ul><li>Data for `consumption` parser was delayed with 4.8 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.5 hours (expected max 6 hours)</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>No recent data found for `consumption` parser</li><li>Data for `production` parser was delayed with 49.0 hours (expected max 48 hours)</li></ul> |
 | **CH**<br>Switzerland | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
+| **CL-SEN**<br>Chile Sistema Eléctrico Nacional | <ul><li>Data for `production` parser was delayed with 22.0 hours (expected max 22 hours)</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **CZ**<br>Czechia | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
 | **DK-BHM**<br>Denmark Bornholm | <ul><li>Data for `price` parser was delayed with 57.0 hours (expected max 4 hours)</li></ul> |
