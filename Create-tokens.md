@@ -1,3 +1,5 @@
+This page describes how to request personal API tokens for use by the project's parsers, as not all API access can be done anonymously without them. By declaring environment variables named like the headings below, the associated parsers will make use of them.
+
 ## ENTSOE_TOKEN
 
 1. Register on the platform: https://transparency.entsoe.eu/dashboard/show
