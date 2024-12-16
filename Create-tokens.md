@@ -4,7 +4,7 @@
 2. Send an email to transparency@entsoe.eu with “Restful API access” in the subject line. Indicate the email address you entered during registration in the email body. 
 3. Once access has been granted, users will find, after logging in, their token under Account Settings on TP.
 
-Full information at https://transparency.entsoe.eu/content/static_content/Static%20content/web%20api/Guide.html
+Full information at https://transparencyplatform.zendesk.com/hc/en-us/articles/12845911031188-How-to-get-security-token
 
 ## ENTSOE_REFETCH_TOKEN
 
