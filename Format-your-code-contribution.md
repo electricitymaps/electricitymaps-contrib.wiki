@@ -1,4 +1,4 @@
-The electricityMap contrib repository enforces some code formatting. These rules are here to improve code quality, readability, and make it easier for us to review your amazing contributions.
+The Electricity Maps contrib repository enforces some code formatting. These rules are here to improve code quality, readability, and make it easier for us to review your amazing contributions.
 
 Automatic checks verify that the code you submit respect the defined format, and that code cannot be accepted as long as it does not respect it. 
 
