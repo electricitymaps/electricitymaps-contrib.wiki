@@ -24,7 +24,7 @@ To ensure all dependencies required by opencv are installed, you can run `apt-ge
 
 ### Having problems?
 
-First up, make sure you're using Python `3.10`. Also, see [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for fixes to common issues.
+First up, make sure you're using Python `3.10`. Also, see [Troubleshooting](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Troubleshooting) for fixes to common issues.
 
 If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
 
@@ -76,13 +76,13 @@ There are two ways to run the frontend map the quickest and easiest way is to us
    pnpm run preview
    ```
 Notes:
-   - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/tmrowco/electricitymap-contrib/blob/master/mockserver/public/v6/state).
+   - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/mockserver/public/v6/state).
 
-See [Troubleshooting](https://github.com/tmrowco/electricitymap-contrib/wiki/Troubleshooting) for common issues and fixes when building the map locally.
+See [Troubleshooting](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Troubleshooting) for common issues and fixes when building the map locally.
 
 ## Code formatting
 
-Your code contributions can't be merged with the codebase unless they respect the electricityMap contrib code formatting.
+Your code contributions can't be merged with the codebase unless they respect the Electricity Maps contrib code formatting.
 
 To check whether you code respects the formatting, you can run the following commands:
 ### Python
