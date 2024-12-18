@@ -15,21 +15,38 @@ Full information at https://transparencyplatform.zendesk.com/hc/en-us/articles/1
 
 ## ESIOS_TOKEN
 
-To use API you must request a personal token by mailing to consultasios@ree.es, due to public current token changes often.
-https://www.esios.ree.es/en/page/api
+Follow the instructions at https://www.esios.ree.es/en/page/api
+
+As of December 2024, they say you should email consultasios@ree.es without further details. You could, for example write a title like `Request for a personal API token` and a body of:
+
+```
+Hello, could I be provided a personal API token?
+
+I'm looking to contribute to an open-source project that makes use of your API (https://app.electricitymaps.com/), where having a personal API token would be relevant.
+
+Best regards
+<sign here>
+```
 
 ## EIA_KEY
 
-https://github.com/systemcatch/eiapy#setting-up-your-api-key
+Follow the instructions at https://github.com/systemcatch/eiapy#setting-up-your-api-key
 
-## Not yet documented
+## FINGRID_TOKEN
 
-- FINGRID_TOKEN
-- NED_TOKEN
-- EMAPS_NORDPOOL_USERNAME
-- EMAPS_NORDPOOL_PASSWORD
-- TR_USERNAME
-- TR_PASSWORD
+Follow the instructions at https://data.fingrid.fi/en/instructions
+
+## NED_TOKEN
+
+Register at https://ned.nl/nl and confirm your email, then log in and visit a page titled API and generate a key.
+
+## TR_USERNAME and TR_PASSWORD
+
+Register at https://giris.epias.com.tr and confirm your email. The email is the username.
+
+## EMAPS_NORDPOOL_USERNAME and EMAPS_NORDPOOL_PASSWORD
+
+This API requires you to be signed up as a paying customer, and this documentation should be updated to reflect when and how development effort will need this.
 
 ## Environment variables no longer used
 
