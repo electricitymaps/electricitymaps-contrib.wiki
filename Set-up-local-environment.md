@@ -29,7 +29,7 @@ First up, make sure you're using Python `3.10`. Also, see [Troubleshooting](http
 If it's still not working, please create an issue where you include the output from `poetry debug` so that we can help debug it.
 
 ## Setup frontend environment
-1. Ensure you have [nodejs](https://nodejs.org/) 18 or higher installed.
+1. Ensure you have [nodejs](https://nodejs.org/) 20 installed (based on [compatibility](https://github.com/search?q=repo%3Aelectricitymaps%2Felectricitymaps-contrib+%5C%22engines%5C%22&type=code)).
 2. Run: 
 
    ```bash
