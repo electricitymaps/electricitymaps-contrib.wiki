@@ -76,7 +76,8 @@ There are two ways to run the frontend map the quickest and easiest way is to us
    pnpm run preview
    ```
 Notes:
-   - The backend handles the calculation of carbon emissions. The map data from the mock server provides dummy data from the [state file](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/mockserver/public/v6/state).
+   - The backend handles the calculation of carbon emissions.
+   - The map data from the mock server provides dummy data under the [public folder](https://github.com/electricitymaps/electricitymaps-contrib/blob/master/mockserver/public).
 
 See [Troubleshooting](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Troubleshooting) for common issues and fixes when building the map locally.
 
