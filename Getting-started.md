@@ -1,7 +1,5 @@
 Want to help? First of all, thank you for your interest!
 
-Join us on Slack at [http://slack.electricitymaps.com](http://slack.electricitymaps.com) to see what we are working on and to get in touch with other contributors. 
-
 Here are some ways to contribute:
 
 * [Find data sources](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Find-data-sources)
