@@ -27,6 +27,17 @@ Note: There is a setting in QGIS called 'Topological Editing' which, when enable
 
 This [video](https://www.youtube.com/watch?v=0QCLuewUqxw&ab_channel=HalHart) also shows the basics of the vertex tool.
 
+## Merge two or more zones
+
+1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
+2. Toggle editing on the file. Right click the layer and select "Toggle editing"
+3. Click Edit -> Select -> Select feature(s)
+4. Click hold down cmd and click on the different zones that you want to merge.
+5. Click Edit -> Edit geometry -> Merge selected features
+6. Define what the merged zone should be called and click OK
+7. Select "Toggle editing" again and save the new file.
+8. You can now run `pnpm generate-world` inside the `/web` folder.
+
 ## Add a new geometry
 
 1. Import world.geojson in QGIS. Ideally select XYZ tiles > OpenStreetMap and then drag the file into the view.
