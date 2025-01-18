@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Fri, 17 Jan 2025 07:00:37 +0000
+Last updated: Sat, 18 Jan 2025 07:00:32 +0000
 
 ### Zones with no recent electricity production data
 
@@ -23,11 +23,12 @@ Last updated: Fri, 17 Jan 2025 07:00:37 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 31.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 32.0 hours (expected max 28 hours)</li></ul> |
-| **BA**<br>Bosnia and Herzegovina | <ul><li>Data for `consumption` parser was delayed with 55.0 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li><li>Data for `production` parser was delayed with 55.0 hours (expected max 6 hours)</li></ul> |
+| **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>Data for `consumption` parser was delayed with 28.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 28.0 hours (expected max 4 hours)</li></ul> |
 | **BD**<br>Bangladesh | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **BE**<br>Belgium | <ul><li>Data for `consumption` parser was delayed with 11.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 12.0 hours (expected max 6 hours)</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
@@ -42,11 +43,15 @@ Last updated: Fri, 17 Jan 2025 07:00:37 +0000
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IN-WE**<br>India Western India | <ul><li>Data for `consumption` parser was delayed with 22.5 hours (expected max 4 hours)</li></ul> |
-| **JP-KN**<br>Japan Kansai | <ul><li>Data for `production` parser was delayed with 7.3 hours (expected max 5 hours)</li></ul> |
+| **IT-CNO**<br>Italy Central North Italy | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **IT-CSO**<br>Italy Central South Italy | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **IT-NO**<br>Italy North Italy | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **IT-SAR**<br>Italy Sardinia | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **IT-SIC**<br>Italy Sicily | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
+| **IT-SO**<br>Italy South Italy | <ul><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
 | **KW**<br>Kuwait | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li><li>Data for `price` parser was delayed with 57.0 hours (expected max 24 hours)</li></ul> |
+| **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
 | **MN**<br>Mongolia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -62,12 +67,12 @@ Last updated: Fri, 17 Jan 2025 07:00:37 +0000
 | **US-CENT-SWPP**<br>USA Southwest Power Pool | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
 | **US-MIDA-PJM**<br>USA PJM Interconnection | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
 | **US-NE-ISNE**<br>USA ISO New England | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
+| **US-NW-NEVP**<br>USA Nevada Power Company | <ul><li>Data for `production` parser was delayed with 43.0 hours (expected max 32 hours)</li></ul> |
 | **US-NW-PACE**<br>USA Pacificorp East | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-NW-PACW**<br>USA Pacificorp West | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-NW-PSEI**<br>USA Puget Sound Energy | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-NW-WAUW**<br>USA Western Area Power Administration - Upper Great Plains West | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-NY-NYIS**<br>USA New York ISO | <ul><li>Data for `consumption` parser was delayed with 8.0 hours (expected max 4 hours)</li></ul> |
-| **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 46.0 hours (expected max 32 hours)</li></ul> |
 | **VN-C**<br>Vietnam Central Vietnam | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **VN-N**<br>Vietnam Northern Vietnam | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **VN-S**<br>Vietnam Southern Vietnam | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
