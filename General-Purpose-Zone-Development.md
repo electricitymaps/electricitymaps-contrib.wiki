@@ -1,9 +1,10 @@
 ## Model overview
 The General Purpose Zone Development (GPZD) model estimates hourly production for various energy sources in a country, using yearly production data and monthly and hourly weather information. The model aims to provide plausible hourly generation estimates that align with the annual production report for the country.
 
-## Detailed description
+## GPZD model: A high-level view
 ![pipeline_GPZD_simplify](https://github.com/user-attachments/assets/76cce458-ba2f-4f2e-8ef4-40428ad9abd6)
 
+## How the GPZD model works: A two-step process
 ### Step 1: From yearly to monthly - Capturing seasonality: estimating monthly energy production from annual data and weather.
 `TODO: Add a picture that illustrate the transformation from fixed monthly value for a mode into different ones. `
 
