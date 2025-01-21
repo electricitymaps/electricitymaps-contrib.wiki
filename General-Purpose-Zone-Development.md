@@ -8,7 +8,7 @@ For every electricity production mode, GPZD guarantees that calculating the tota
 ## GPZD model: A high-level view
 ![pipeline_GPZD_simplify](https://github.com/user-attachments/assets/ce3abfb1-20c8-4fc8-a2b4-95adece55a08)
 
-## How the GPZD model works: A two-step process with Namibia as an example
+## Understanding the GPZD model: Predicting Namibia's hourly electricity production
 ### Step 1: From yearly to monthly - Capturing seasonality: estimating monthly electricity production from yearly data and weather.
 ![From yearly to monthly](https://github.com/user-attachments/assets/54789c44-6120-4903-88bc-dfcfb215c315)
 This step involves building estimation models that learn the monthly seasonal patterns of each production mode. 
