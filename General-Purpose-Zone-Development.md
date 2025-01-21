@@ -8,21 +8,22 @@ The GPZD estimates hourly production for various electricity sources in a zone, 
 
 ## How the GPZD model works: A two-step process with Namibia as an example
 ### Step 1: From yearly to monthly - Capturing seasonality: estimating monthly electricity production from yearly data and weather.
-![From yearly to monthly](https://github.com/user-attachments/assets/9cd28295-c3f8-4d97-a952-f7265264a0d8)
+![From yearly to monthly](https://github.com/user-attachments/assets/54789c44-6120-4903-88bc-dfcfb215c315)
 This step involves building estimation models that learn the monthly seasonal patterns of each production mode. 
 
 1. Gather the yearly production data for 2021 in Namibia
 2. Scale into monthly production data by dividing by 12. 
-3. Per production mode, estimate the monthly production data using a machine learning model that takes weather features like temperature, relative humidity, precipitation rate, wind speed, solar radiation, and cloud cover. 
+3. Per production mode, estimate the monthly production data using a **machine learning model** that takes weather features like temperature, relative humidity, precipitation rate, wind speed, solar radiation, and cloud cover. 
 
 The models ensures that the re-aggregated yearly production matches the input data.
 
 ### Step 2: From monthly to hourly - Hourly production allocation driven by weather data and monthly total.
-![From monthly to hourly](https://github.com/user-attachments/assets/9a56d2fe-1d17-4267-a7d7-929d3457e7a5)
+![From monthly to hourly](https://github.com/user-attachments/assets/0a378c02-153b-414b-ba52-f22eefc2ba90)
+This step will use estimation models that learn the hourly patterns of each production mode, based on weather data. 
 
 4. Reuse the previously estimated monthly production data for December 2021 in Namibia
 5. Scale into hourly production data by dividing by the number of hours in the month. (Kept only 7 days for illustration)
-6. Per production mode, estimate the hourly production data using a machine learning model that takes weather features like temperature, relative humidity, precipitation rate, wind speed, solar radiation, and cloud cover. (Kept only 7 days for illustration)
+6. Per production mode, estimate the hourly production data using a **machine learning model** that takes weather features like temperature, relative humidity, precipitation rate, wind speed, solar radiation, and cloud cover. (Kept only 7 days for illustration)
 
 The model is ensuring that the sum of the hourly production matches the monthly total for each electricity source and zone.
 
