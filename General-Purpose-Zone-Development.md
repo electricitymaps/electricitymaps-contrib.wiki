@@ -1,5 +1,7 @@
 ## Model overview
-The General Purpose Zone Development (GPZD) model estimates hourly production for various electricity sources in a zone, using yearly production data and monthly and hourly weather information. The model aims to provide plausible hourly generation estimates that align with the yearly production report for the zone.
+The General Purpose Zone Development (GPZD) model is used where only yearly production data is available.
+
+The GPZD estimates hourly production for various electricity sources in a zone, using yearly production data and weather information (monthly and hourly). The model aims to provide plausible hourly generation estimates that align with the yearly production report for the zone. The model has been trained on zones where hourly and annual data is available.
 
 ## GPZD model: A high-level view
 ![pipeline_GPZD_simplify](https://github.com/user-attachments/assets/76cce458-ba2f-4f2e-8ef4-40428ad9abd6)
