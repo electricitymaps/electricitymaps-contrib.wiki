@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Thu, 06 Mar 2025 07:00:31 +0000
+Last updated: Fri, 07 Mar 2025 07:00:30 +0000
 
 ### Zones with no recent electricity production data
 
@@ -21,7 +21,8 @@ Last updated: Thu, 06 Mar 2025 07:00:31 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AU-TAS-KI**<br>Australia King Island | <ul><li>Data for `production` parser was delayed with 4.7 hours (expected max 4 hours)</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>Data for `price` parser was delayed with 31.5 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 32.0 hours (expected max 28 hours)</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>No recent data found for `consumption` parser</li></ul> |
@@ -31,7 +32,7 @@ Last updated: Thu, 06 Mar 2025 07:00:31 +0000
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **CH**<br>Switzerland | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
+| **CH**<br>Switzerland | <ul><li>No recent data found for `generationForecast` parser</li><li>Data for `price` parser was delayed with 9.0 hours (expected max 4 hours)</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `price` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
@@ -39,6 +40,8 @@ Last updated: Thu, 06 Mar 2025 07:00:31 +0000
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **IN-WE**<br>India Western India | <ul><li>Data for `consumption` parser was delayed with 25.5 hours (expected max 4 hours)</li></ul> |
+| **JP-KN**<br>Japan Kansai | <ul><li>Data for `production` parser was delayed with 6.8 hours (expected max 5 hours)</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -68,7 +71,7 @@ Last updated: Thu, 06 Mar 2025 07:00:31 +0000
 | **US-NW-NWMT**<br>USA Northwestern Energy | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 33 hours)</li></ul> |
 | **US-NW-PACW**<br>USA Pacificorp West | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 32 hours)</li></ul> |
 | **US-NW-PGE**<br>USA Portland General Electric Company | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 32 hours)</li></ul> |
-| **US-NW-PSCO**<br>USA Public Service Company of Colorado | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 33 hours)</li></ul> |
+| **US-NW-PSCO**<br>USA Public Service Company of Colorado | <ul><li>No recent data found for `consumptionForecast` parser</li><li>Data for `production` parser was delayed with 33.0 hours (expected max 33 hours)</li></ul> |
 | **US-NW-PSEI**<br>USA Puget Sound Energy | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 33 hours)</li></ul> |
 | **US-NW-SCL**<br>USA Seattle City Light | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 32 hours)</li></ul> |
 | **US-NW-TPWR**<br>USA City of Tacoma | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 32 hours)</li></ul> |
@@ -83,4 +86,4 @@ Last updated: Thu, 06 Mar 2025 07:00:31 +0000
 | **US-SW-WALC**<br>USA Western Area Power Administration - Desert Southwest Region | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 32 hours)</li></ul> |
 | **US-TEN-TVA**<br>USA Tennessee Valley Authority | <ul><li>Data for `production` parser was delayed with 33.0 hours (expected max 33 hours)</li></ul> |
 | **VN**<br>Vietnam | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **XK**<br>Kosovo | <ul><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
+| **XK**<br>Kosovo | <ul><li>Data for `consumption` parser was delayed with 5.0 hours (expected max 4 hours)</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
