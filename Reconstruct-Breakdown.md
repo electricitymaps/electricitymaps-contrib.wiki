@@ -1,3 +1,6 @@
+> [!WARNING]  
+> The Reconstruct Breakdown model is no longer in use
+
 ## Model overview
 
 The _Reconstruct Breakdown_ model is used when the total production of a zone is available in real-time, but its breakdown is unknown or insufficient.
