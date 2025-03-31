@@ -8,8 +8,6 @@ This document outlines the estimation methodologies that Electricity Maps uses t
 * [**Reconstruct Breakdown**](https://github.com/electricitymap/electricitymap-contrib/wiki/Reconstruct-Breakdown) is used to re-construct production breakdown for zones where the real-time hourly data we obtain from public sources is either too unreliable or incomplete to be integrated as is into Electricity Maps.
 * [**General-Purpose-Zone-Development**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/General-Purpose-Zone-Development) is used to estimate the hourly production breakdown for zones where we only have yearly production breakdown and weather data.
 * Zone specific models:
-  * [**AE & OM & QA**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/AE,-OM-and-QA-estimation-models): United Arab Emirates, Oman, Qatar
-  * [**CH**](https://github.com/electricitymap/electricitymap-contrib/wiki/CH-Estimation-Model): Switzerland
   * [**IE & GB-NIR**](https://github.com/electricitymap/electricitymap-contrib/wiki/IE-and-GB-NIR-estimation-model): Ireland and Northern Ireland
   * [**IN**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/IN-estimation-model): India
   * [**JP**](https://github.com/electricitymaps/electricitymaps-contrib/wiki/JP-estimation-model): Japan
