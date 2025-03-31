@@ -1,3 +1,6 @@
+> [!WARNING]  
+> CH has been migrated to the [General Purpose Zone Development](https://github.com/electricitymaps/electricitymaps-contrib/wiki/General-Purpose-Zone-Development) model. The below information is no longer applicable.
+
 ## Model overview
 
 The data fetched from ENTSO-E for CH is incomplete. For example, it is known that Switzerland has a lot of small run-of-river plants that are so small that they do not have to report live data, so that this data is not available. A first initiative was implemented to account for this missing data, as seen [here](https://github.com/electricitymap/electricitymap-contrib/pull/2898). As a result, the missing production data was aggregated into the unknown production mode, whose emission factor was adapted to reflect the makeup of that unreported production. Members of the Swiss Bureau of Energy (SFOE) vetted this value.
