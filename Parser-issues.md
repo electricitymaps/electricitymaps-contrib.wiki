@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 16 Apr 2025 06:00:49 +0000
+Last updated: Thu, 17 Apr 2025 06:00:43 +0000
 
 ### Zones with no recent electricity production data
 
@@ -10,12 +10,7 @@ Last updated: Wed, 16 Apr 2025 06:00:49 +0000
 - **CA-PE** – Canada Prince Edward Island
 - **CO** – Colombia
 - **IL** – Israel
-- **IN-EA** – India Eastern India
 - **IN-HP** – India Himachal Pradesh
-- **IN-NE** – India North Eastern India
-- **IN-NO** – India Northern India
-- **IN-SO** – India Southern India
-- **IN-WE** – India Western India
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3373'>**JP-KY** – Japan Kyūshū</a>
 - **PR** – Puerto Rico
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3981'>**UA** – Ukraine</a>
@@ -25,15 +20,16 @@ Last updated: Wed, 16 Apr 2025 06:00:49 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 56.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AR**<br>Argentina | <ul><li>Data for `production` parser was delayed with 9.2 hours (expected max 5 hours)</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **BD**<br>Bangladesh | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **CA-ON**<br>Canada Ontario | <ul><li>Data for `price` parser was delayed with 7.0 hours (expected max 4 hours)</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **CH**<br>Switzerland | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `price` parser</li></ul> |
@@ -43,9 +39,8 @@ Last updated: Wed, 16 Apr 2025 06:00:49 +0000
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **IN-MH**<br>??? | <ul><li>Data for `production` parser was delayed with 8.5 hours (expected max 4 hours)</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
-| **JP-SK**<br>Japan Shikoku | <ul><li>Data for `production` parser was delayed with 5.8 hours (expected max 5 hours)</li></ul> |
+| **JP-SK**<br>Japan Shikoku | <ul><li>Data for `production` parser was delayed with 6.1 hours (expected max 5 hours)</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
