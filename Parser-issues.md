@@ -1,23 +1,16 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 22 Apr 2025 06:00:54 +0000
+Last updated: Wed, 23 Apr 2025 06:00:44 +0000
 
 ### Zones with no recent electricity production data
 
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/8054'>**AR** – Argentina</a>
-- **AU-NT** – Australia Northern Territory
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/7769'>**BB** – Barbados</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3943'>**BY** – Belarus</a>
 - **CA-NS** – Canada Nova Scotia
 - **CA-PE** – Canada Prince Edward Island
 - **CO** – Colombia
 - **IL** – Israel
-- **IN-EA** – India Eastern India
 - **IN-HP** – India Himachal Pradesh
-- **IN-NE** – India North Eastern India
-- **IN-NO** – India Northern India
-- **IN-SO** – India Southern India
-- **IN-WE** – India Western India
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3373'>**JP-KY** – Japan Kyūshū</a>
 - **PR** – Puerto Rico
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/4747'>**RE** – Réunion</a>
@@ -28,29 +21,29 @@ Last updated: Tue, 22 Apr 2025 06:00:54 +0000
 | Zone  | Warnings |
 | :---- | :------- |
 | **AE**<br>United Arab Emirates | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **AL**<br>Albania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
-| **AU-NSW**<br>Australia New South Wales | <ul><li>Data for `price` parser was delayed with 40.5 hours (expected max 4 hours)</li></ul> |
-| **AU-QLD**<br>Australia Queensland | <ul><li>Data for `price` parser was delayed with 40.5 hours (expected max 4 hours)</li></ul> |
-| **AU-SA**<br>Australia South Australia | <ul><li>Data for `price` parser was delayed with 40.5 hours (expected max 4 hours)</li></ul> |
-| **AU-TAS**<br>Australia Tasmania | <ul><li>Data for `price` parser was delayed with 40.5 hours (expected max 4 hours)</li></ul> |
-| **AU-VIC**<br>Australia Victoria | <ul><li>Data for `price` parser was delayed with 40.5 hours (expected max 4 hours)</li></ul> |
+| **AL**<br>Albania | <ul><li>Data for `consumption` parser was delayed with 32.3 hours (expected max 4 hours)</li><li>No recent data found for `price` parser</li></ul> |
+| **AU-NSW**<br>Australia New South Wales | <ul><li>Data for `price` parser was delayed with 8.9 hours (expected max 4 hours)</li></ul> |
+| **AU-QLD**<br>Australia Queensland | <ul><li>Data for `price` parser was delayed with 8.9 hours (expected max 4 hours)</li></ul> |
+| **AU-SA**<br>Australia South Australia | <ul><li>Data for `price` parser was delayed with 8.9 hours (expected max 4 hours)</li></ul> |
+| **AU-TAS**<br>Australia Tasmania | <ul><li>Data for `price` parser was delayed with 8.9 hours (expected max 4 hours)</li></ul> |
+| **AU-VIC**<br>Australia Victoria | <ul><li>Data for `price` parser was delayed with 8.9 hours (expected max 4 hours)</li></ul> |
 | **AU-WA**<br>Australia Western Australia | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BA**<br>Bosnia and Herzegovina | <ul><li>No recent data found for `price` parser</li></ul> |
 | **BB**<br>Barbados | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **BD**<br>Bangladesh | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
+| **BE**<br>Belgium | <ul><li>Data for `consumption` parser was delayed with 18.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 9.0 hours (expected max 6 hours)</li></ul> |
 | **BG**<br>Bulgaria | <ul><li>Data for `consumption` parser was delayed with 6.0 hours (expected max 4 hours)</li></ul> |
 | **BH**<br>Bahrain | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **BY**<br>Belarus | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **CA-BC**<br>Canada British Columbia | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **CH**<br>Switzerland | <ul><li>No recent data found for `generationForecast` parser</li></ul> |
-| **CL-SEN**<br>Chile Sistema Eléctrico Nacional | <ul><li>Data for `production` parser was delayed with 27.0 hours (expected max 22 hours)</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `price` parser</li></ul> |
+| **ES-CE**<br>Spain Ceuta | <ul><li>Data for `consumption` parser was delayed with 6.1 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.1 hours (expected max 4 hours)</li></ul> |
+| **ES-ML**<br>Spain Melilla | <ul><li>Data for `consumption` parser was delayed with 6.1 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 6.1 hours (expected max 4 hours)</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GP**<br>Guadeloupe | <ul><li>No recent data found for `price` parser</li></ul> |
-| **GR**<br>Greece | <ul><li>Data for `production` parser was delayed with 9.0 hours (expected max 9 hours)</li></ul> |
 | **IL**<br>Israel | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `price` parser</li></ul> |
 | **IN-EA**<br>India Eastern India | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
