@@ -1,10 +1,9 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 05 Aug 2025 06:00:51 +0000
+Last updated: Wed, 06 Aug 2025 06:00:54 +0000
 
 ### Zones with no recent electricity production data
 
-- **AU-NT** – Australia Northern Territory
 - **AW** – Aruba
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/7769'>**BB** – Barbados</a>
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3943'>**BY** – Belarus</a>
@@ -15,8 +14,10 @@ Last updated: Tue, 05 Aug 2025 06:00:51 +0000
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/4351'>**DK-BHM** – Denmark Bornholm</a>
 - **IL** – Israel
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6741'>**IN-DL** – ???</a>
+- **IN-EA** – India Eastern India
 - **IN-HP** – India Himachal Pradesh
 - **IN-MH** – ???
+- **IN-NO** – India Northern India
 - **PR** – Puerto Rico
 - **RU** – Russia
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/8308'>**TH** – Thailand</a>
@@ -39,6 +40,7 @@ Last updated: Tue, 05 Aug 2025 06:00:51 +0000
 | **CA-ON**<br>Canada Ontario | <ul><li>No recent data found for `price` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li><li>No recent data found for `gridAlerts` parser</li></ul> |
 | **CA-SK**<br>Canada Saskatchewan | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **CO**<br>Colombia | <ul><li>No recent data found for `price` parser</li></ul> |
+| **EE**<br>Estonia | <ul><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **FR-COR**<br>France Corsica | <ul><li>No recent data found for `price` parser</li></ul> |
 | **GB**<br>Great Britain | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **GF**<br>French Guiana | <ul><li>No recent data found for `price` parser</li></ul> |
