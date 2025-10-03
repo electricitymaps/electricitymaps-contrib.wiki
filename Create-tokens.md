@@ -48,6 +48,10 @@ Register at https://giris.epias.com.tr and confirm your email. The email is the 
 
 This API requires you to be signed up as a paying customer, and this documentation should be updated to reflect when and how development effort will need this.
 
+## OPENELECTRICITY_TOKEN
+
+Register at https://platform.openelectricity.org.au/ - You should be able to generate an API key with a set duration once registered.
+
 ## Environment variables no longer used
 
 This is a list of previously used environment variables that are no longer used.
