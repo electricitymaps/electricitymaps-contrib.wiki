@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Tue, 07 Oct 2025 06:00:50 +0000
+Last updated: Wed, 08 Oct 2025 06:00:43 +0000
 
 ### Zones with no recent electricity production data
 
@@ -11,8 +11,6 @@ Last updated: Tue, 07 Oct 2025 06:00:50 +0000
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/6741'>**IN-DL** – ???</a>
 - **IN-HP** – India Himachal Pradesh
 - **IN-MH** – ???
-- **IN-NE** – India North Eastern India
-- <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/4751'>**RO** – Romania</a>
 - **RU** – Russia
 - **TR** – Turkey
 - <a href='https://github.com/electricitymaps/electricitymaps-contrib/issues/3981'>**UA** – Ukraine</a>
@@ -56,16 +54,17 @@ Last updated: Tue, 07 Oct 2025 06:00:50 +0000
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
-| **RO**<br>Romania | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li></ul> |
+| **RO**<br>Romania | <ul><li>Data for `consumption` parser was delayed with 17.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 17.3 hours (expected max 6 hours)</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
+| **SE**<br>Sweden | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **SK**<br>Slovakia | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **TH**<br>Thailand | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **UA**<br>Ukraine | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **US-CAL-CISO**<br>USA CAISO | <ul><li>No recent data found for `gridAlerts` parser</li></ul> |
 | **US-CAR-SCEG**<br>USA South Carolina Electric & Gas Company | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
-| **US-CENT-SPA**<br>USA Southwestern Power Administration | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 48 hours)</li></ul> |
+| **US-CENT-SPA**<br>USA Southwestern Power Administration | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-CENT-SWPP**<br>USA Southwest Power Pool | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>No recent data found for `dayaheadLocationalMarginalPrice` parser</li><li>No recent data found for `gridAlerts` parser</li><li>No recent data found for `realtimeLocationalMarginalPrice` parser</li></ul> |
 | **US-FLA-FMPP**<br>USA Florida Municipal Power Pool | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-MIDA-PJM**<br>USA PJM Interconnection | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `gridAlerts` parser</li><li>No recent data found for `price` parser</li></ul> |
