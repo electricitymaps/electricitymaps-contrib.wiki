@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Wed, 08 Oct 2025 06:00:43 +0000
+Last updated: Thu, 09 Oct 2025 06:00:34 +0000
 
 ### Zones with no recent electricity production data
 
@@ -54,10 +54,8 @@ Last updated: Wed, 08 Oct 2025 06:00:43 +0000
 | **OM**<br>Oman | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **QA**<br>Qatar | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **RE**<br>Réunion | <ul><li>No recent data found for `price` parser</li></ul> |
-| **RO**<br>Romania | <ul><li>Data for `consumption` parser was delayed with 17.3 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 17.3 hours (expected max 6 hours)</li></ul> |
 | **RU**<br>Russia | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
 | **SA**<br>Saudi Arabia | <ul><li>No recent data found for `consumption` parser</li></ul> |
-| **SE**<br>Sweden | <ul><li>Data for `consumption` parser was delayed with 4.0 hours (expected max 4 hours)</li></ul> |
 | **SK**<br>Slovakia | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **TH**<br>Thailand | <ul><li>No recent data found for `price` parser</li></ul> |
 | **TR**<br>Turkey | <ul><li>No recent data found for `consumption` parser</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li><li>No recent data found for `price` parser</li><li>No recent data found for `productionPerModeForecast` parser</li></ul> |
@@ -68,6 +66,7 @@ Last updated: Wed, 08 Oct 2025 06:00:43 +0000
 | **US-CENT-SWPP**<br>USA Southwest Power Pool | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>No recent data found for `dayaheadLocationalMarginalPrice` parser</li><li>No recent data found for `gridAlerts` parser</li><li>No recent data found for `realtimeLocationalMarginalPrice` parser</li></ul> |
 | **US-FLA-FMPP**<br>USA Florida Municipal Power Pool | <ul><li>No recent data found for `consumptionForecast` parser</li></ul> |
 | **US-MIDA-PJM**<br>USA PJM Interconnection | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `gridAlerts` parser</li><li>No recent data found for `price` parser</li></ul> |
+| **US-MIDW-AECI**<br>USA Associated Electric Cooperative | <ul><li>Data for `production` parser was delayed with 50.0 hours (expected max 48 hours)</li></ul> |
 | **US-MIDW-MISO**<br>USA Midcontinent ISO | <ul><li>No recent data found for `gridAlerts` parser</li></ul> |
 | **US-NE-ISNE**<br>USA ISO New England | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>No recent data found for `gridAlerts` parser</li></ul> |
 | **US-NY-NYIS**<br>USA New York ISO | <ul><li>Data for `consumption` parser was delayed with 7.0 hours (expected max 4 hours)</li><li>No recent data found for `gridAlerts` parser</li></ul> |
