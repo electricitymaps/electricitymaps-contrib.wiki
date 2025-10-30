@@ -1,6 +1,6 @@
 The content here is auto-generated and frequently updated.
 
-Last updated: Thu, 30 Oct 2025 07:00:54 +0000
+Last updated: Thu, 30 Oct 2025 07:01:31 +0000
 
 ### Zones with no recent electricity production data
 
@@ -57,7 +57,7 @@ Last updated: Thu, 30 Oct 2025 07:00:54 +0000
 | **IN-WE**<br>India Western India | <ul><li>No recent data found for `consumption` parser</li></ul> |
 | **JP-KY**<br>Japan Kyūshū | <ul><li>No recent data found for `consumptionForecast` parser</li><li>No recent data found for `generationForecast` parser</li></ul> |
 | **JP-ON**<br>Japan Okinawa | <ul><li>No recent data found for `price` parser</li></ul> |
-| **KR**<br>South Korea | <ul><li>Data for `consumption` parser was delayed with 23.8 hours (expected max 4 hours)</li><li>Data for `price` parser was delayed with 16.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 23.7 hours (expected max 5 hours)</li></ul> |
+| **KR**<br>South Korea | <ul><li>Data for `consumption` parser was delayed with 23.9 hours (expected max 4 hours)</li><li>Data for `price` parser was delayed with 16.0 hours (expected max 4 hours)</li><li>Data for `production` parser was delayed with 23.7 hours (expected max 5 hours)</li></ul> |
 | **ME**<br>Montenegro | <ul><li>Data for `production` parser was delayed with 18.0 hours (expected max 6 hours)</li></ul> |
 | **MK**<br>North Macedonia | <ul><li>Data for `consumption` parser was delayed with 33.0 hours (expected max 24 hours)</li></ul> |
 | **MQ**<br>Martinique | <ul><li>No recent data found for `price` parser</li></ul> |
