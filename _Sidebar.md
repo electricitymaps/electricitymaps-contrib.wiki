@@ -11,7 +11,6 @@
     * [Technical requirements for parser data](https://github.com/electricityMap/electricitymap-contrib/wiki/Technical-requirements-for-parser-data)
     * [Building a new parser](https://github.com/electricityMap/electricitymap-contrib/wiki/Building-a-new-parser)
     * [Fixing a broken parser](https://github.com/electricityMap/electricitymap-contrib/wiki/Fixing-a-broken-parser)
-    * [Changes to the frontend](https://github.com/electricityMap/electricitymap-contrib/wiki/Changes-to-the-frontend)
     * [Translating the app](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Translating-electricitymaps.com)
     * [Getting API tokens](https://github.com/electricityMap/electricitymap-contrib/wiki/Create-tokens)
     * [Editing world geometries](https://github.com/electricitymap/electricitymap-contrib/wiki/Edit-world-geometries)
