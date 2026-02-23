@@ -7,13 +7,13 @@ It might also be a good idea to look through some old issues on [how other contr
 1. Set up your local [development environment](https://github.com/electricityMap/electricitymap-contrib/wiki/Set-up-local-environment)
 2. Ensure dependencies are installed:
    ```
-   poetry install -E parsers
+   uv sync -extra parsers
    ```
 2. From the root folder, use the `test_parser.py` command line utility:
 
    ```bash
-   poetry run test_parser FR price  # get latest price parser for France
-   poetry run test_parser FR  # defaults to production if no data type is given
+   uv run test_parser FR price  # get latest price parser for France
+   uv run test_parser FR  # defaults to production if no data type is given
    
    # test a specific datetime (parser needs to be able to fetch past datetimes)
    poetry run test_parser DE --target_datetime 2018-01-01T08:00
