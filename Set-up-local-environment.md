@@ -13,9 +13,9 @@
 
 You can now run a few different commands:
 ```
-poetry run lint # linting
-poetry run test # run unit tests
-poetry run check # run both linting and tests
+uv run lint # linting
+uv run test # run unit tests
+uv run check # run both linting and tests
 ```
 
 You might need to have `zlib` and `libjpeg` installed on your machine.
