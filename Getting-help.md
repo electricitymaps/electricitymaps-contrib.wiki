@@ -1,5 +1,5 @@
 ## If you're not sure how to get started
-Make sure to check out this Wiki and [discussions](https://github.com/tmrowco/electricitymap-contrib/discussions), we have tried to outline a lot of typical ways to contribute to the project. If not, feel free to ask a question in our Slack channel!
+Make sure to check out this Wiki and [discussions](https://github.com/tmrowco/electricitymap-contrib/discussions), we have tried to outline a lot of typical ways to contribute to the project.
 
 ## Trouble getting your setup working
 After reading the environment setup, and it's still not working. Check out [troubleshooting](m/tmrowco/electricitymap-contrib/wiki/Troubleshooting), then feel free to ask a question on Slack or open up a [new discussion](https://github.com/tmrowco/electricitymap-contrib/discussions).
