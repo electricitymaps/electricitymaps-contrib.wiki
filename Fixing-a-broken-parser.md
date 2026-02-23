@@ -16,8 +16,8 @@ It might also be a good idea to look through some old issues on [how other contr
    uv run test_parser FR  # defaults to production if no data type is given
    
    # test a specific datetime (parser needs to be able to fetch past datetimes)
-   poetry run test_parser DE --target_datetime 2018-01-01T08:00
-   poetry run test_parser "CH->FR" exchange # get the exchange data between Switzerland & France
+   uv run test_parser DE --target_datetime 2018-01-01T08:00
+   uv run test_parser "CH->FR" exchange # get the exchange data between Switzerland & France
    ```
 
 Many of the tests require API keys of the data or web service providers, and therefore fail with an error message like
