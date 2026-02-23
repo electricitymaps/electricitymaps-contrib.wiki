@@ -5,4 +5,4 @@ Make sure to check out this Wiki and [discussions](https://github.com/tmrowco/el
 After reading the environment setup, and it's still not working. Check out [troubleshooting](m/tmrowco/electricitymap-contrib/wiki/Troubleshooting), then feel free to open up a [new discussion](https://github.com/tmrowco/electricitymap-contrib/discussions).
 
 ## Trouble with the code
-The easiest way for getting other people to look at your code would be to open a draft pull request. We'd rather have one draft too many. Make sure to state exactly what your issue is, so it's easy for other contributors to help out. Opening a PR will automatically send a message in Slack.
+The easiest way for getting other people to look at your code would be to open a draft pull request. We'd rather have one draft too many. Make sure to state exactly what your issue is, so it's easy for other contributors to help out. Opening a PR will automatically notify the team.
