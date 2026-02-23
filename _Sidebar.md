@@ -29,7 +29,6 @@
     * [Time Slicer Average](https://github.com/electricitymap/electricitymap-contrib/wiki/Time-Slicer-Average)
     * [Real-Time](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Real%E2%80%90Time-Estimations)
     * [General Purpose Zone Development](https://github.com/electricitymaps/electricitymaps-contrib/wiki/General-Purpose-Zone-Development)
-* [Automatic data refetches](https://github.com/electricitymap/electricitymap-contrib/wiki/Automatic-data-refetches)
 ## Capacities
 * [Overview](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process)
     * [Automated updates](https://github.com/electricitymaps/electricitymaps-contrib/wiki/Capacity-update-process#the-zone-capacity-can-be-updated-automatically-)
