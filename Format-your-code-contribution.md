@@ -4,35 +4,16 @@ Automatic checks verify that the code you submit respect the defined format, and
 
 **We have nevertheless automated the formatting commands so that you can make your code compliant by simply running a single CLI command**. See below for details.
 
-## Python code formatting
-
-To check whether the python code inside contrib respects the formatting, run:
+To check whether the code inside contrib respects the formatting, run:
 
 ```bash
-poetry run lint
+uv run lint
 ```
 
 if it's not the case, fix it up by running:
 
 ```bash
-poetry run format
+uv run format
 ```
 
 And voila 🪄
-
-## JS code formatting
-
-To manually format and lint things, use
-
-```bash
-yarn lint --fix 
-```
-
-Or add the following setting if using VSCode:
-```
-"editor.codeActionsOnSave": {
-  "source.fixAll.eslint": true
-}
-```
-
-If prettier fails on the automatic test, it is often resolved by running yarn lint --fix
